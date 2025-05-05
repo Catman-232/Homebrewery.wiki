@@ -45,6 +45,6 @@ head.png will also be used for ear, if you don't provide ear.png.*\
 body.png, leg.png, head.png, tail.png and ear.png will be used for body, leg, head, tail and ear respectively.\
 head.png will also be used for hair, if you don't provide hair.png.*\
 \
-![Showing the custom Skin part in-game](../raw/main/User%20Manual%20Images/MakeSkin/05.png)\
+![Showing the custom Skin part in-game](../raw/main/User%20Manual%20Images/MakeSkin/04.png)\
 **The colour slider applies a simple Hue Shift on the texture.**
 *The actual colour scale on the bar is a representation of what the vanilla skin texture colour would vaguely be. So for Poons, a light orangey/brown kinda colour is the start point for the control dot.*
