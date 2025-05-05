@@ -6,15 +6,15 @@ Made through sheer force of will by Catman, with internal art content and some p
 
 Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, Stoingularity.
 
-### Table of Contents:
-* [How to install with Thunderstore / r2Modman](./How-do-I-make-a-content-pack-mod%3F)
+**Table of Contents:**
+* [How to install with Thunderstore / r2Modman](./How-to-install-with-r2Modman-or-Thunderstore-Mod-Manager)
 * [How to install manually](./How-to-install-manually)
 * [How to install content packs manually](./How-to-install-content-packs-manually)
 * [What does this mod even do?](#what-does-this-mod-even-do)
 * [How do I get the custom items?](#how-do-i-get-the-custom-items)
   - **[WARNING! DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!](#storage-warning)**
-  * How do I make a content pack mod?
-    * How do I make an item/part?
+  * [How do I make a content pack mod?](./How-do-I-make-a-content-pack-mod%3F)
+    * [How do I make an item/part?](#how-do-i-make-an-itempart)
     * How do I make Mouths?
     * How do I make Byrdle Beak textures?
     * How do I make Eyes?
@@ -72,3 +72,32 @@ I have also stocked him with the vanilla dyes, for convenience. You’ll want on
 > [!CAUTION]
 > <a name="storage-warning"></a>DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!\
 The game does not do anything about items it cannot find in its item Dictionary, but seemingly those missing items still exist as junk data which can cause you to lose items when you try to put things into your storage boxes. This can happen if a mod item has its name changed, is removed from your installation, or you uninstall the mod entirely. So PLEASE don’t store the mod items, you hardly need to bother when you can get them free, in unlimited quantity at any time from Skrit!
+
+## How do I make an item/part?
+As of writing this you can make the following things using Homebrewery:
+* Capes
+* Chestpieces
+* Helms
+* Leggings
+* Shields
+* Dyes
+* Consumables (Items you can eat)
+* Trade Items
+* Eyes
+* Mouths
+* Byrdle Beak textures (Special implementation)
+* Skins
+
+I have created a template item folder for each of the items the mod handles, you can find it in the mod’s own HomebreweryFiles folder. Pictured is the manual install. *Check the How to Install sections for directions on how to get here, if you don’t know!*/
+![Homebrewery Shop UI opened](../raw/main/User%20Manual%20Images/MakeAnything/01.png)\
+![Homebrewery Shop UI opened](../raw/main/User%20Manual%20Images/MakeAnything/02.png)\
+I will obviously be working on adding more to the list, and guides for each will be added here when they are implemented!
+
+Here’s some custom things I would like to implement in the near to far future:
+* Weapon skins - clone an existing weapon for its stats and alter its physical appearance
+* NPC Texture sets and model swaps as outfits you can ask them to change between
+* Extras for all of the mesh related character parts, hair, ears, tails, horns etc
+* Custom races
+* Custom classes
+* Custom weapon types with their own animations
+* Custom skills with custom animations
