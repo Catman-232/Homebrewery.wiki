@@ -35,18 +35,18 @@ HB has a **hotkey to reload existing textures and items, and attempt to import n
 
 HB adds an **extra dialogue option to Skrit** to enable you to acquire custom items, as long as you’ve spoken to him once before, you’ll see the new option. All the items should be free, even the vanilla dyes, which I sneaked into the list as well! 
 
-HB enables you to **mess with the eyes and mouth states** in the **character creation, character select and vanity mirror** UIs using hotkeys. You can use this to preview what custom eyes and mouth parts look like without having to wonder what action causes the character to use a specific state naturally, I think one of them never gets used anyway.
-Control for Mouth:
+HB enables you to **mess with the eyes and mouth states** in the **character creation, character select and vanity mirror** UIs using hotkeys. You can use this to preview what custom eyes and mouth parts look like without having to wonder what action causes the character to use a specific state naturally, I think one of them never gets used anyway.\
+Control for Mouth:\
 **F** - Open
 
-Controls for eyes:
-**E** - Closed
-**Q** - Pissed
-**R** - Hurt
-**W** - Up
-**S** - Down
-**A** - Left
-**D** - Right
+Controls for eyes:\
+**E** - Closed\
+**Q** - Pissed\
+**R** - Hurt\
+**W** - Up\
+**S** - Down\
+**A** - Left\
+**D** - Right\
 (Left and Right end up mirrored when the Mirror Body option is toggled on)
 
 HB **forces the vanity mirror UI to think you always have three Illusion Crystals**, effectively making it free to use. This is because the nature of the mod will likely cause your character to sometimes look different when you have added or removed custom parts, so I figured it should be free and easy to alter your appearance.
