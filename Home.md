@@ -1,5 +1,5 @@
 # Homebrewery 2.6.47 User Manual
-![Homebrewery's Logo](https://github.com/Catman-232/Homebrewery/blob/d8762766d9c1b507e94a3bfeae999bd3ff61607e/icon.png)\
+![Homebrewery's Logo](../../raw/main/icon.png)\
 "*How do I work this?*"\
 Made through sheer force of will by Catman, with internal art content and some parts by Remedy (like that sweet logo up there), and inclusions of parts/items made by Saucy Goblin, Jaytwoster, Zoé, Cowpy, Kiruex and Descen.\
 *<sub>(and some totally serious programmer art parts/items by myself!)</sub>*
@@ -7,26 +7,26 @@ Made through sheer force of will by Catman, with internal art content and some p
 Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, Stoingularity.
 
 ### Table of Contents:
-* How to install with Thunderstore / r2Modman
-* How to install - Manually
-* How to install content packs manually
+* [How to install with Thunderstore / r2Modman](../How-do-I-make-a-content-pack-mod%3F)
+* [How to install - Manually](../How-to-install-‐-Manually)
+* [How to install content packs manually](../How-to-install-content-packs-manually)
 * [What does this mod even do?](#what-does-this-mod-even-do)
 * [How do I get the custom items?](#how-do-i-get-the-custom-items)
   - **[WARNING! DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!](#storage-warning)**
-* How do I make a content pack mod?
-  * How do I make an item/part?
-  * How do I make Mouths?
-  * How do I make Byrdle Beak textures?
-  * How do I make Eyes?
-  * How do I make Skins?
-  * How do I make a Dye?
-    - **WARNING! Important Things to note about Custom Dyes!**
-  * How do I make a Shield?
-  * How do I make a Helm?
-  * How do I make Leggings?
-  * How do I make a Chestpiece?
-  * How do I make Consumable items?
-  * How do I make Trade Item items?
+  * How do I make a content pack mod?
+    * How do I make an item/part?
+    * How do I make Mouths?
+    * How do I make Byrdle Beak textures?
+    * How do I make Eyes?
+    * How do I make Skins?
+    * How do I make a Dye?
+      - **WARNING! Important Things to note about Custom Dyes!**
+    * How do I make a Shield?
+    * How do I make a Helm?
+    * How do I make Leggings?
+    * How do I make a Chestpiece?
+    * How do I make Consumable items?
+    * How do I make Trade Item items?
 
 ## What does this mod even do?
 Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race’s parts to every other race**, so you can use skins, eyes, mouths and hairs from the other races. I did try to make the mod copy all the kind of mesh parts but so far only Hair actually worked, but it is also subject to disjoint jank since the meshes are set at the height to fit the scale of the races they are for. I will try to fix this eventually.
