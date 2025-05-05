@@ -7,7 +7,7 @@
 3. Put one or two PNG images in the folder, ideally 128px width by 128px height, since that seems to work out nicest in-game. Any resolution above 9x9px is allowed but aim to stick to this 1:1 aspect ratio for the best results.\
 \
 The images must be named as follows:\
-“**beak**” <sub>*or “closed” because it's technically using a mouth texture group, but please don't name it closed lmao*</sub>\
+"**beak**" <sub>*or "closed" because it's technically using a mouth texture group, but please don't name it closed lmao*</sub>\
 "**open**" or "**opened**" (Optional for if you want a different texture when it is open)\
 ![Inside the part folder, highlighting the two PNGs](../raw/main/User%20Manual%20Images/MakeBeak/03.png)\
 \
