@@ -6,7 +6,7 @@ HB checks the **BepInEx > plugins** folder in the location it would be in, so th
 ![BepInEx plugins folder](../raw/main/User%20Manual%20Images/MakeContentPack/01.png)\
 *In this case I am using the game directory BepInEx, this is the place you'll be working in if you're a manual install user.*
 
-2. Make a folder, name it something smart like: ‘your username'-'name of the thing'\
+2. Make a folder, name it something smart like: ``'your username'-'name of the thing'``\
 ![Making a new folder](../raw/main/User%20Manual%20Images/MakeContentPack/02.png)\
 ![Naming the new folder](../raw/main/User%20Manual%20Images/MakeContentPack/03.png)
 
