@@ -7,9 +7,9 @@ Made through sheer force of will by Catman, with internal art content and some p
 Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, Stoingularity.
 
 ### Table of Contents:
-* [How to install with Thunderstore / r2Modman](../How-do-I-make-a-content-pack-mod%3F)
-* [How to install manually](../How-to-install-manually)
-* [How to install content packs manually](../How-to-install-content-packs-manually)
+* [How to install with Thunderstore / r2Modman](./How-do-I-make-a-content-pack-mod%3F)
+* [How to install manually](./How-to-install-manually)
+* [How to install content packs manually](./How-to-install-content-packs-manually)
 * [What does this mod even do?](#what-does-this-mod-even-do)
 * [How do I get the custom items?](#how-do-i-get-the-custom-items)
   - **[WARNING! DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!](#storage-warning)**
