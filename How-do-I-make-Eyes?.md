@@ -18,7 +18,7 @@ The eight images must be named as follows:\
 "**left**"\
 "**right**"\
 ![Inside the part folder, highlighting all the PNGs](../raw/main/User%20Manual%20Images/MakeEyes/03.png)\
-Please pay no attention to the fact that I accidentally made left and right the wrong directions...\
+*<sup>Please pay no attention to the fact that I accidentally made left and right the wrong directions...</sup>*\
 \
 You **MUST** have a **center** / **centre** / **open** / **opened** PNG for the Eyes to be valid and be imported to the game!\
 For any image you don't provide, the mod will use the **center** / **centre** / **open** / **opened** PNG as a filler.\
