@@ -57,17 +57,17 @@ HB patches the game’s blink animation method to make it actually set the eyes 
 
 ## How do I get the custom items?
 Pay a visit to Skrit, around the back of Sally’s shop.\
-![Screenshot of Skrit (Gambler)](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/HowToGetItems/01.png)
+![Screenshot of Skrit (Gambler)](../raw/main/User%20Manual%20Images/HowToGetItems/01.png)
 
 When you talk to him (except for the first time) you will see this extra dialogue option.\
-![Skrit's main dialogue, highlighting Homebrewery selection](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/HowToGetItems/02.png)
+![Skrit's main dialogue, highlighting Homebrewery selection](../raw/main/User%20Manual%20Images/HowToGetItems/02.png)
 
 This opens a new shop screen for you to get unlimited custom items for free!\
-![Homebrewery Shop UI opened](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/HowToGetItems/03.png)\
+![Homebrewery Shop UI opened](../raw/main/User%20Manual%20Images/HowToGetItems/03.png)\
 In the dialogue options next to his textbox you should see “next” and “previous” buttons you can now use to go through pages of the shop items rather than the previous bodge implementation of the huge scrolling list that didn’t fit the UI at all.
 
 I have also stocked him with the vanilla dyes, for convenience. You’ll want one of these in case you uninstall Homebrewery while you are still using a custom dye - proper explanation about that can be found in the dye guide.\
-![Free vanilla dyes in the shop](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/HowToGetItems/04.png)
+![Free vanilla dyes in the shop](../raw/main/User%20Manual%20Images/HowToGetItems/04.png)
 
 > [!CAUTION]
 > <a name="storage-warning"></a>DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!\
