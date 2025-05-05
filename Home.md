@@ -17,8 +17,8 @@ Also thanks to all of these cool duders for helping out in some way, shape or fo
     * [How do I make an item/part?](#how-do-i-make-an-itempart)
     * [How do I make Mouths?](./How-do-I-make-Mouths%3F)
     * [How do I make Byrdle Beak textures?](./How-do-I-make-Byrdle-Beak-textures%3F)
-    * How do I make Eyes?
-    * How do I make Skins?
+    * [How do I make Eyes?](./How-do-I-make-Eyes%3F)
+    * [How do I make Skins?](./How-do-I-make-Skins%3F)
     * How do I make a Dye?
       - **WARNING! Important Things to note about Custom Dyes!**
     * How do I make a Shield?
@@ -83,10 +83,10 @@ As of writing this you can make the following things using Homebrewery:
 * Dyes
 * Consumables (Items you can eat)
 * Trade Items
-* Eyes
+* [Eyes](./How-do-I-make-Eyes%3F)
 * [Mouths](./How-do-I-make-Mouths%3F)
 * [Byrdle Beak textures](./How-do-I-make-Byrdle-Beak-textures%3F)
-* Skins
+* [Skins](./How-do-I-make-Skins%3F)
 
 I have created a template item folder for each of the items the mod handles, you can find it in the mod's own HomebreweryFiles folder. Pictured is the manual install. *Check the How to Install sections for directions on how to get here, if you don't know!*\
 ![HomebreweryFiles folder, highlighting the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/01.png)\
