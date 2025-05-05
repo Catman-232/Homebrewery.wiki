@@ -8,7 +8,7 @@ Also thanks to all of these cool duders for helping out in some way, shape or fo
 
 ### Table of Contents:
 * [How to install with Thunderstore / r2Modman](../How-do-I-make-a-content-pack-mod%3F)
-* [How to install - Manually](../How-to-install-Manually)
+* [How to install manually](../How-to-install-manually)
 * [How to install content packs manually](../How-to-install-content-packs-manually)
 * [What does this mod even do?](#what-does-this-mod-even-do)
 * [How do I get the custom items?](#how-do-i-get-the-custom-items)
