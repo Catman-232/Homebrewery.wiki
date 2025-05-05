@@ -1,5 +1,5 @@
 # Homebrewery 2.6.47 User Manual
-![Homebrewery's Logo](../../raw/main/icon.png)\
+![Homebrewery's Logo](../raw/main/icon.png)\
 "*How do I work this?*"\
 Made through sheer force of will by Catman, with internal art content and some parts by Remedy (like that sweet logo up there), and inclusions of parts/items made by Saucy Goblin, Jaytwoster, Zoé, Cowpy, Kiruex and Descen.\
 *<sub>(and some totally serious programmer art parts/items by myself!)</sub>*
