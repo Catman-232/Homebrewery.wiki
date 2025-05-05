@@ -2,7 +2,7 @@
 ![Homebrewery's Logo](../raw/main/icon.png)\
 "*How do I work this?*"\
 Made through sheer force of will by Catman, with internal art content and some parts by Remedy (like that sweet logo up there), and inclusions of parts/items made by Saucy Goblin, Jaytwoster, Zoé, Cowpy, Kiruex and Descen.\
-*<sub>(and some totally serious programmer art parts/items by myself!)</sub>*
+*<sup>(and some totally serious programmer art parts/items by myself!)</sup>*
 
 Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, Stoingularity.
 
