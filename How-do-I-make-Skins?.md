@@ -39,7 +39,7 @@ tail.png will also be used for hair, if you don't provide hair.png.*\
 *Essentially:\
 body.png, leg.png, head.png, tail.png and hair.png will be used for body, leg, head, tail and hair respectively.\
 head.png will also be used for ear, if you don't provide ear.png.*\
-
+\
 **Chang** - All of the vanilla options for Chang use Head textures for the Hair, but only two of them actually share the Head texture to the Hair. None-the-less, the mod will share the Head image to the Hair, if you do not provide a Hair image.\
 *Essentially:\
 body.png, leg.png, head.png, tail.png and ear.png will be used for body, leg, head, tail and ear respectively.\
