@@ -67,10 +67,10 @@ This opens a new shop screen for you to get unlimited custom items for free!\
 In the dialogue options next to his textbox you should see “next” and “previous” buttons you can now use to go through pages of the shop items rather than the previous bodge implementation of the huge scrolling list that didn’t fit the UI at all.
 
 I have also stocked him with the vanilla dyes, for convenience. You’ll want one of these in case you uninstall Homebrewery while you are still using a custom dye - proper explanation about that can be found in the dye guide.\
-![Free vanilla dyes in the shop](../raw/main/User%20Manual%20Images/HowToGetItems/04.png)
-
+![Free vanilla dyes in the shop](../raw/main/User%20Manual%20Images/HowToGetItems/04.png)\
+<a name="storage-warning"></a>
 > [!CAUTION]
-> <a name="storage-warning"></a>DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!\
+> DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!\
 The game does not do anything about items it cannot find in its item Dictionary, but seemingly those missing items still exist as junk data which can cause you to lose items when you try to put things into your storage boxes. This can happen if a mod item has its name changed, is removed from your installation, or you uninstall the mod entirely. So PLEASE don’t store the mod items, you hardly need to bother when you can get them free, in unlimited quantity at any time from Skrit!
 
 ## How do I make an item/part?
@@ -88,7 +88,7 @@ As of writing this you can make the following things using Homebrewery:
 * Byrdle Beak textures (Special implementation)
 * Skins
 
-I have created a template item folder for each of the items the mod handles, you can find it in the mod’s own HomebreweryFiles folder. Pictured is the manual install. *Check the How to Install sections for directions on how to get here, if you don’t know!*/
+I have created a template item folder for each of the items the mod handles, you can find it in the mod’s own HomebreweryFiles folder. Pictured is the manual install. *Check the How to Install sections for directions on how to get here, if you don’t know!*\
 ![Homebrewery Shop UI opened](../raw/main/User%20Manual%20Images/MakeAnything/01.png)\
 ![Homebrewery Shop UI opened](../raw/main/User%20Manual%20Images/MakeAnything/02.png)\
 I will obviously be working on adding more to the list, and guides for each will be added here when they are implemented!
