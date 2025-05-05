@@ -4,19 +4,19 @@
 ![BepInEx install example](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/01.png)
 
 2. Download Homebrewery from the Manual Download button on Thunderstore.\
-![Thunderstore manual download button](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/02.png)
-
+![Thunderstore manual download button](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/02.png)\
+\
 The contents of the Zip should be as they are in this image\
 ![Homebrewery Zip contents](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/03.png)
 
 3. Go to ATLYSS > BepInEx > plugins\
 ![Install location path](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/04.png)\
 Cut/paste the zip into there.\
-![Homebrewery Zip dropped in the plugins folder](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/05.png)
-
+![Homebrewery Zip dropped in the plugins folder](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/05.png)\
+\
 Unzip it to create a folder with the same name as the zip. Windows Explorer might do that automatically anyway, but if you use 7-zip like I do then there’s a context menu shortcut for that as shown below.\
-![7-zip context menu shortcut](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/06.png)
-
+![7-zip context menu shortcut](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/06.png)\
+\
 Here it is installed in the BepInEx > plugins folder alongside Slap’s Drag n Drop Texture Swapper\
 ![Homebrewery installed example](https://github.com/Catman-232/Homebrewery/blob/main/User%20Manual%20Images/ManualMethod/07.png)\
 And inside it:\
