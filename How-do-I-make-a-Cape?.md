@@ -31,8 +31,8 @@ Rename the folder to something smart like ``'your username'_Cape_'name of the th
 
 Edit the text within the speech marks ("") to change the text the item displays in-game.
 ```json
-"_itemName": "This text is the Cape's display name",
-"_itemDescription": "This text goes in the space beneath the Cape's name"
+"_itemName": "Very Cool Cape",
+"_itemDescription": "This Cape is very cool!"
 ```
 
 **_capeMesh** designates what <ins>Mesh</ins> the Cape will display in-game. <a name="capemesh"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Capes)
