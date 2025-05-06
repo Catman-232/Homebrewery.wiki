@@ -12,21 +12,22 @@ Also thanks to all of these cool duders for helping out in some way, shape or fo
 * [How to install content packs manually](./How-to-install-content-packs-manually)
 * [What does this mod even do?](#what-does-this-mod-even-do)
 * [How do I get the custom items?](#how-do-i-get-the-custom-items)
-  - **[WARNING! DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!](#storage-warning)**
+  - **[WARNING! DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!](#do-not-store-or-leave-mod-items-in-your-storage)**
   * [How do I make a content pack mod?](./How-do-I-make-a-content-pack-mod%3F)
     * [How do I make an item/part?](#how-do-i-make-an-itempart)
     * [How do I make Mouths?](./How-do-I-make-Mouths%3F)
     * [How do I make Byrdle Beak textures?](./How-do-I-make-Byrdle-Beak-textures%3F)
     * [How do I make Eyes?](./How-do-I-make-Eyes%3F)
     * [How do I make Skins?](./How-do-I-make-Skins%3F)
-    * How do I make a Dye?
-      - **WARNING! Important Things to note about Custom Dyes!**
-    * How do I make a Shield?
-    * How do I make a Helm?
-    * How do I make Leggings?
-    * How do I make a Chestpiece?
-    * How do I make Consumable items?
-    * How do I make Trade Item items?
+    * [How do I make a Dye?](./How-do-I-make-a-Dye%3F)
+      - **[WARNING! Important Things to note about Custom Dyes!](./How-do-I-make-a-Dye%3F#important-things-to-note-about-custom-dyes)**
+    * [How do I make a Cape?](./How-do-I-make-a-Cape%3F)    
+    * [How do I make a Shield?](./How-do-I-make-a-Shield%3F)
+    * [How do I make a Helm?](./How-do-I-make-a-Helm%3F)
+    * [How do I make Leggings?](./How-do-I-make-a-Leggings%3F)
+    * [How do I make a Chestpiece?](./How-do-I-make-a-Chestpiece%3F)
+    * [How do I make Consumable items?](./How-do-I-make-Consumable-items%3F)
+    * [How do I make Trade Item items?](./How-do-I-make-Trade-Item-items%3F)
 
 ## What does this mod even do?
 Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race's parts to every other race**, so you can use skins, eyes, mouths and hairs from the other races. I did try to make the mod copy all the kind of mesh parts but so far only Hair actually worked, but it is also subject to disjoint jank since the meshes are set at the height to fit the scale of the races they are for. I will try to fix this eventually.
@@ -67,22 +68,22 @@ This opens a new shop screen for you to get unlimited custom items for free!\
 In the dialogue options next to his textbox you should see "next" and "previous" buttons you can now use to go through pages of the shop items rather than the previous bodge implementation of the huge scrolling list that didn't fit the UI at all.
 
 I have also stocked him with the vanilla dyes, for convenience. You'll want one of these in case you uninstall Homebrewery while you are still using a custom dye - proper explanation about that can be found in the dye guide.\
-![Free vanilla dyes in the shop](../raw/main/User%20Manual%20Images/HowToGetItems/04.png)\
-<a name="storage-warning"></a>
+![Free vanilla dyes in the shop](../raw/main/User%20Manual%20Images/HowToGetItems/04.png)
+
 > [!CAUTION]
-> DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!\
-The game does not do anything about items it cannot find in its item Dictionary, but seemingly those missing items still exist as junk data which can cause you to lose items when you try to put things into your storage boxes. This can happen if a mod item has its name changed, is removed from your installation, or you uninstall the mod entirely. So PLEASE don't store the mod items, you hardly need to bother when you can get them free, in unlimited quantity at any time from Skrit!
+>### DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!
+>The game does not do anything about items it cannot find in its item Dictionary, but seemingly those missing items still exist as junk data which can cause you to lose items when you try to put things into your storage boxes. This can happen if a mod item has its name changed, is removed from your installation, or you uninstall the mod entirely. So PLEASE don't store the mod items, you hardly need to bother when you can get them free, in unlimited quantity at any time from Skrit!
 
 ## How do I make an item/part?
 As of writing this you can make the following things using Homebrewery:
-* Capes
-* Chestpieces
-* Helms
-* Leggings
-* Shields
-* Dyes
-* Consumables (Items you can eat)
-* Trade Items
+* [Capes](./How-do-I-make-a-Cape%3F)
+* [Chestpieces](./How-do-I-make-a-Chestpiece%3F)
+* [Helms](./How-do-I-make-a-Helm%3F)
+* [Leggings](./How-do-I-make-a-Leggings%3F)
+* [Shields](./How-do-I-make-a-Shield%3F)
+* [Dyes](./How-do-I-make-a-Dye%3F)
+* [Consumables](./How-do-I-make-Cosnumable-items%3F)
+* [Trade Items](./How-do-I-make-Trade-Item-items%3F)
 * [Eyes](./How-do-I-make-Eyes%3F)
 * [Mouths](./How-do-I-make-Mouths%3F)
 * [Byrdle Beak textures](./How-do-I-make-Byrdle-Beak-textures%3F)
