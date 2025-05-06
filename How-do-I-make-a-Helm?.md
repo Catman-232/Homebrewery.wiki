@@ -41,7 +41,7 @@ Edit the text within the speech marks ("") to change the text the item displays 
 "_itemDescription": "This Helm is Very Cool"
 ```
 
-**_helmRender** designates what <ins>ScriptableArmorRender</ins> the Helm displays in-game. [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Helms)\
+**_helmRender** designates what <ins>ScriptableArmorRender</ins> the Helm displays in-game. <a name="helmrender"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Helms)\
 *There is however a special use case here for Halo type helms.*
 ```json
 "_helmRender": "wizardHat01",
@@ -49,7 +49,7 @@ Edit the text within the speech marks ("") to change the text the item displays 
 
 When you set **_helmRender** to "**halo**" or "**halo_01**", the mod will expect a mesh in **_helmOverrideMesh**, because the game handles all the Halo type Helms that way.
 
-**_helmOverrideMesh** designates what <ins>Mesh</ins> the helm will actually display, which is used by all the Halo type helms as what floats above the character's head. [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Halos)
+**_helmOverrideMesh** designates what <ins>Mesh</ins> the helm will actually display, which is used by all the Halo type helms as what floats above the character's head. <a name="helmoverridemesh"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Halos)
 ```json
 "_helmOverrideMesh": "",
 ```
