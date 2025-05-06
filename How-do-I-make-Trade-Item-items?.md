@@ -27,7 +27,7 @@ Edit the text within the speech marks ("") to change the text the item displays 
 "_itemDescription": "This Trade Item is Very Cool!",
 ```
 
-"**extra**" is an optional property that serves the purpose of enabling effects to the item, this isn't as fancy as Consumable item effects since you can't really 'use' Trade Items, but there are still things that can work for both types of items. You can use more than one by separating the keywords with commas! I have to mostly code these manually, so <a name="extra"></a> [here is the list of the keywords and their effects.](./Consumable-Item-Extra-Effects#effects-that-can-also-be-applied-to-trade-items)
+"**extra**" is an optional property that serves the purpose of adding effects to the item, this isn't as fancy as Consumable item effects since you can't really 'use' Trade Items, but there are still things that can work for both types of items. You can use more than one by separating the keywords with commas! I have to mostly code these manually, so <a name="extra"></a> [here is the list of the keywords and their effects.](./Consumable-Item-Extra-Effects#effects-that-can-also-be-applied-to-trade-items)
 ```json
 "extra": "fragile",
 ```
