@@ -142,7 +142,7 @@ The game generally uses green colours for the 0 point of Hue shift, so you can u
 ```
 
 And here we are:\
-![The item's tooltip in-game](../raw/main/User%20Manual%20Images/MakeLegs/16.png)\
-![The drop item visuals](../raw/main/User%20Manual%20Images/MakeLegs/17.png)
-![Wearing the item](../raw/main/User%20Manual%20Images/MakeLegs/18.png)\
+![The item's tooltip in-game](../raw/main/User%20Manual%20Images/MakeChest/16.png)\
+![The drop item visuals](../raw/main/User%20Manual%20Images/MakeChest/17.png)
+![Wearing the item](../raw/main/User%20Manual%20Images/MakeChest/18.png)\
 *Note that the drop item model will not display the extra mesh parts except the robeSkirt part, using the armor texture for both the torso and the skirt.*
