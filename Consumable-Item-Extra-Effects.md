@@ -1,3 +1,4 @@
+[Shortcut back to Consumables "extra"](./How-do-I-make-Consumable-items%3F#extra)
 ### "hurt"
 Does a tiny self-damage effect with the large blood splatter from the Gash ability.
 
@@ -91,6 +92,7 @@ As above but for shrinking.
 *This doesn't work for the height and width ones though since the game doesn't really look at any values beyond the slider itself and it rescales the player object rather than editing a shapekey, so to reset those you just have to edit something minor about your character to get the mirror to let you apply and restore your scale. I will work on making an item that can do this automatically.*
 
 # Effects that can also be applied to Trade Items
+[Shortcut back to Trade Items "extra"](./How-do-I-make-Trade-Item-items%3F#extra)
 ### "fragile"
 The item will poof into dust when you try to drop it, other players can see this effect happen.
 
