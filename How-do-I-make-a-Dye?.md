@@ -63,11 +63,11 @@ Here's "**_contrast**" set to 1.8, and then 0.2\
 ![The chestpiece with the dye's Contrast set to 1.8](../raw/main/User%20Manual%20Images/MakeDye/13.png)\
 ![The chestpiece with the dye's Contrast set to 0.2](../raw/main/User%20Manual%20Images/MakeDye/14.png)
 
-Whatever values you want the dye to use, put them into the item's param.txt
-Just keep them within the ranges:
-Hue: -360 to 360
-Saturation: 0 to 2
-Brightness: -1 to 1
+Whatever values you want the dye to use, put them into the item's param.txt\
+Just keep them within the ranges:\
+Hue: -360 to 360\
+Saturation: 0 to 2\
+Brightness: -1 to 1\
 Contrast: 0 to 2
 ```json
 "_dyeParams": {
