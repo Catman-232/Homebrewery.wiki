@@ -13,6 +13,7 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ![cape02](../raw/main/User%20Manual%20Images/ModelRefs/cape02.png)
 
 ## Collars
+[Shortcut back to neckCollarMesh](./How-do-I-make-a-Chestpiece%3F#neckcollarmesh)
 ### _collar_00
 ![_collar_00](../raw/main/User%20Manual%20Images/ModelRefs/_collar_00.png)
 
@@ -38,6 +39,7 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ![warlockArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/warlockArmor_collar.png)
 
 ## Shoulderpads
+[Shortcut back to shoulderpadMesh](./How-do-I-make-a-Chestpiece%3F#shoulderpad)
 ### _shoulderpad_00
 ![_shoulderpad_00](../raw/main/User%20Manual%20Images/ModelRefs/_shoulderpad_00.png)
 
@@ -52,7 +54,8 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ![shoulderpad_pad01](../raw/main/User%20Manual%20Images/ModelRefs/shoulderpad_pad01.png)
 
 ## Halos
-These meshes are used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property.
+These meshes are used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property.\
+[Shortcut back to helmOverrideMesh](./How-do-I-make-a-Helm%3F#helmoverridemesh)
 ### _helm_halo_00
 ![_helm_halo_00](../raw/main/User%20Manual%20Images/ModelRefs/_helm_halo_00.png)
 
@@ -87,6 +90,7 @@ These meshes are used in the _helmOverrideMesh field by Helms that have "halo" a
 ![_helm_halo_09](../raw/main/User%20Manual%20Images/ModelRefs/_helm_halo_09.png)
 
 ## Shields
+[Shortcut back to shieldMesh](./How-do-I-make-a-Shield%3F#shieldmesh)
 ### _shield_01
 ![_shield_01](../raw/main/User%20Manual%20Images/ModelRefs/_shield_01.png)
 
@@ -108,6 +112,7 @@ These meshes are used in the _helmOverrideMesh field by Helms that have "halo" a
 # ScriptableArmorRenders
 These parts are all **ScriptableArmorRender** type, they will work in **any field that requires a ScriptableArmorRender**. They **will not** work where a **Mesh** is expected.
 ## Chestrenders
+[Shortcut back to chestRenderDisplay](./How-do-I-make-a-Chestpiece%3F#chestrender)
 ### chestpads01
 ![chestpads01](../raw/main/User%20Manual%20Images/ModelRefs/chestpads01.png)
 
@@ -133,10 +138,12 @@ These parts are all **ScriptableArmorRender** type, they will work in **any fiel
 ![chestVest01](../raw/main/User%20Manual%20Images/ModelRefs/chestVest01.png)
 
 ## Robeskirts
+[Shortcut back to robeSkirtRender](./How-do-I-make-a-Chestpiece%3F#robeskirt)
 ### robeSkirt01
 ![robeSkirt01](../raw/main/User%20Manual%20Images/ModelRefs/robeSkirt01.png)
 
 ## Armcuffs
+[Shortcut back to armCuffRender](./How-do-I-make-a-Chestpiece%3F#armcuff)
 ### armCuff01
 ![armCuff01](../raw/main/User%20Manual%20Images/ModelRefs/armCuff01.png)
 
@@ -147,6 +154,7 @@ These parts are all **ScriptableArmorRender** type, they will work in **any fiel
 ![armCuff03](../raw/main/User%20Manual%20Images/ModelRefs/armCuff03.png)
 
 ## Helms
+[Shortcut back to helmRenderDisplay](./How-do-I-make-a-Helm%3F#helmrender)
 ### crown
 *Seems to be nothing, maybe unfinished or forgotten?*\
 ![crown](../raw/main/User%20Manual%20Images/ModelRefs/crown.png)
@@ -170,6 +178,7 @@ These parts are all **ScriptableArmorRender** type, they will work in **any fiel
 ![wizardHat01](../raw/main/User%20Manual%20Images/ModelRefs/wizardHat01.png)
 
 ## Legpieces
+[Shortcut back to legPieceRender](./How-do-I-make-a-Helm%3F#legpiecerender)
 ### beltSash01
 ![beltSash01](../raw/main/User%20Manual%20Images/ModelRefs/beltSash01.png)
 
