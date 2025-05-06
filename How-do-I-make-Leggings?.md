@@ -40,7 +40,7 @@ Edit the text within the speech marks ("") to change the text the item displays 
 "_itemDescription": "This Leggings is Very Cool!"
 ```
 
-**_legPieceRender_01**, **_legPieceRender_02**, **_legPieceRender_03 **and **_legPieceRender_04 **designate what <ins>ScriptableArmorRender</ins> the Leggings display in-game. They all do the same thing, you just get four to play with, you don't have to use all of them, in fact, if I remember correctly the game itself has no Leggings items that actually use more than two at once. <a name="legpiecerender"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Leggings)
+**_legPieceRender_01**, **_legPieceRender_02**, **_legPieceRender_03** and **_legPieceRender_04** designate what <ins>ScriptableArmorRender</ins> the Leggings display in-game. They all do the same thing, you just get four to play with, you don't have to use all of them, in fact, if I remember correctly the game itself has no Leggings items that actually use more than two at once. <a name="legpiecerender"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Legpieces)
 ```json
 "_legPieceRender_01": "legPads01",
 "_legPieceRender_02": "legPads04",
