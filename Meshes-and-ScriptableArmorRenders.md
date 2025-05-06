@@ -178,7 +178,7 @@ These parts are all **ScriptableArmorRender** type, they will work in **any fiel
 ![wizardHat01](../raw/main/User%20Manual%20Images/ModelRefs/wizardHat01.png)
 
 ## Legpieces
-[Shortcut back to legPieceRender](./How-do-I-make-a-Helm%3F#legpiecerender)
+[Shortcut back to legPieceRender](./How-do-I-make-a-Leggings%3F#legpiecerender)
 ### beltSash01
 ![beltSash01](../raw/main/User%20Manual%20Images/ModelRefs/beltSash01.png)
 
