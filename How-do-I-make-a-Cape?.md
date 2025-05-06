@@ -35,7 +35,7 @@ Edit the text within the speech marks ("") to change the text the item displays 
 "_itemDescription": "This text goes in the space beneath the Cape's name"
 ```
 
-**_capeMesh** designates what __Mesh__ the Cape will display in-game. <a name="capemesh"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Capes)
+**_capeMesh** designates what <ins>Mesh</ins> the Cape will display in-game. <a name="capemesh"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Capes)
 ```json
 "_capeMesh": "cape01",
 ```
