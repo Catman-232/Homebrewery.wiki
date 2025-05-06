@@ -84,7 +84,7 @@ The game generally uses green colours for the 0 point of Hue shift, so you can u
 ```
 
 And here we are:\
-![The item's tooltip in-game](../raw/main/User%20Manual%20Images/MakeCape/08.png)\
-![The drop item visuals](../raw/main/User%20Manual%20Images/MakeCape/09.png)
-![Wearing the item](../raw/main/User%20Manual%20Images/MakeCape/10.png)\
+![The item's tooltip in-game](../raw/main/User%20Manual%20Images/MakeLegs/08.png)\
+![The drop item visuals](../raw/main/User%20Manual%20Images/MakeLegs/09.png)
+![Wearing the item](../raw/main/User%20Manual%20Images/MakeLegs/10.png)\
 *Note that the drop item model will not display the extra mesh parts, just the legs and their texture.*
