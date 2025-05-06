@@ -34,7 +34,7 @@ Edit the text within the speech marks ("") to change the text the item displays 
 "_itemDescription": "This Shield is Very Cool!"
 ```
 
-**_shieldMesh** designates what <ins>Mesh</ins> the Cape will display in-game. <a name="capemesh"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Shields)
+**_shieldMesh** designates what <ins>Mesh</ins> the Cape will display in-game. <a name="shieldmesh"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Shields)
 ```json
 "_shieldMesh": "_shield_01",
 ```
