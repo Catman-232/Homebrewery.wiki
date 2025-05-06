@@ -5,6 +5,7 @@ All of these screenshots are of items I made purely for this purpose, and I have
 # Meshes
 These parts are all **Mesh** type, they will work in **any field that requires a Mesh**. They **will not** work where a **ScriptableArmorRender** is expected.
 ## Capes
+[Shortcut back to capeMesh](./How-do-I-make-a-Cape%3F#capemesh)
 ### cape01
 ![cape01](../raw/main/User%20Manual%20Images/ModelRefs/cape01.png)
 
@@ -43,12 +44,12 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ### _shoulderpad_01
 ![_shoulderpad_01](../raw/main/User%20Manual%20Images/ModelRefs/_shoulderpad_01.png)
 
-### _shoiulderpad_pad02
+### shoiulderpad_pad02
 *Take note of the spelling error in the name*\
-![_shoiulderpad_pad02](../raw/main/User%20Manual%20Images/ModelRefs/_shoiulderpad_pad02.png)
+![shoiulderpad_pad02](../raw/main/User%20Manual%20Images/ModelRefs/shoiulderpad_pad02.png)
 
-### _shoulderpad_pad01
-![_shoulderpad_pad01](../raw/main/User%20Manual%20Images/ModelRefs/_shoulderpad_pad01.png)
+### shoulderpad_pad01
+![shoulderpad_pad01](../raw/main/User%20Manual%20Images/ModelRefs/shoulderpad_pad01.png)
 
 ## Halos
 These meshes are used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property.
