@@ -57,7 +57,8 @@ So for example:\
 
 Hair is Mesh type but I handle them more like ScriptableArmorRender, your file does not strictly require a model for all five races. The models present will be imported and added as a custom Hair for whatever races the models are named for (same way as shown for ScriptableArmorRender above). So you can make a Hair for just one or two races if you want. Just note that whatever is imported from the same file is named as the same Hair, you can make adjustments to the models to suit each race if you want to. Unfortunately Hair meshes need to be offset from the world origin point to about the height of each race, you can see this in the picture above which was a very simple mohawk. I'd reccomend importing that into Blender to use as reference for the positions and scale!
 
-How do you actually do that though? I don't know if there's any version specifics to this but I've been using Blender 4.1, which was the latest when I got it a while back for figuring out RE Engine modding. You can import a glb via ``File > Import > glTF 2.0 (.glb/.gltf)``\
+### How do you actually do it though?
+I don't know if there's any version specifics to this but I've been using Blender 4.1, which was the latest when I got it a while back for figuring out RE Engine modding. You can import a glb via ``File > Import > glTF 2.0 (.glb/.gltf)``\
 ![image](https://github.com/user-attachments/assets/0371f226-6ee9-418a-9841-b9149e9b00b3)\
 I can't teach you how to use Blender, but there are a billion tutorials about it to be found. But I will say that to check out your model's UV unwrap for previewing a texture, you go to the UV Editing tab.\
 ![image](https://github.com/user-attachments/assets/aa51d2bf-81fd-439a-aef9-1f1cffcbc117)\
@@ -103,6 +104,6 @@ This will save these following settings with your ``.blend`` project file, so yo
 
 Uncheck Animation, then open the Data section and uncheck Shape Keys and Skinning, since you won't be using these aspects anyway and maybe there's no data of such in the scene regardless but it doesn't hurt to min-max this just in-case to keep the file size smaller. Then go into Material and set Materials to No Export.\
 ![image](https://github.com/user-attachments/assets/1e3a6282-d15b-46d1-9234-7cfaeb13071d)\
-Homebrewery doesn't need these Materials in the file since the game is setting them onto the models anyway, so embedded textures would be unused and be a potentially large waste of file space. **Your custom textures go with the custom items that use theses custom meshes.**
+Homebrewery doesn't need these Materials in the file since the game is setting them onto the models anyway, so embedded textures would be unused and be a potentially large waste of file space. **Your custom textures go with the custom items that use these custom meshes.**
 
 Hopefully that covers everything, if I missed something, feel free to complain to me about it on Discord. Sorry it's not very structured, this is just so much to cover, it's a bit overwhelming, and I'm hardly even done with investigating how to use this stuff myself anyway.
