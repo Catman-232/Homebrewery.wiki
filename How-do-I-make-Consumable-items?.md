@@ -28,9 +28,9 @@ Edit the text within the speech marks ("") to change the text the item displays 
 "_itemDescription": "This Consumable is Very Cool!",
 ```
 
-"**extra**" is an optional property that serves the purpose of enabling effects upon consumption. You can use more than one by separating the keywords with commas! I have to mostly code these manually, so <a name="extra"></a> [here is the list of the keywords and their effects.](./Consumable-Item-Extra-Effects)
+"**extra**" is an optional property that serves the purpose of enabling effects upon consumption. You can use more than one by separating the keywords with commas! (but no spaces) I have to mostly code these manually, so <a name="extra"></a> [here is the list of the keywords and their effects.](./Consumable-Item-Extra-Effects)
 ```json
-"extra": "cold",
+"extra": "cold,spicy",
 ```
 "**food**" is an optional property that sets how much of your food capacity the item takes up when you eat it, any custom consumable without this property set has it defaulted to 2. Your capacity is 5 and it drains back to 0 at a rate of about 1 per 60 seconds. If you think this is silly or inconvenient and want to bypass it entirely, there is a config option ``BypassFoodCapacity`` which will allow you to always eat Homebrewery consumables.
 ```json
