@@ -1,4 +1,4 @@
-[**Homebrewery on Thunderstore**](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)
+[**Homebrewery on Thunderstore**\![Homebrewery's Logo](../raw/main/icon.png)\](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)
 
 ![Homebrewery's Logo](../raw/main/icon.png)\
 "*How do I work this?*"\
