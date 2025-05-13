@@ -1,0 +1,2 @@
+You're probably looking for [https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual](https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual)\
+Github doesn't let you change what the Home page is called!
