@@ -1,4 +1,4 @@
-[Homebrewery on Thunderstore](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)
+[Homebrewery on Thunderstore](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)\
 ![Homebrewery's Logo](../raw/main/icon.png)\
 "*How do I work this?*"\
 Made through sheer force of will by Catman, with internal art content and some parts by Remedy (like that sweet logo up there), and inclusions of parts/items made by Saucy Goblin, Jaytwoster, Zoé, Cowpy, Kiruex and Descen.\
