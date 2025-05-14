@@ -7,7 +7,7 @@
 Rename the folder to something smart like ``'your username'_Chestpiece_'name of the thing'``\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeChest/03.png)
 
-3. Inside the folder you will see **armor.png**, **icon.png**, **chestRender.png**, **neckCollar.png**, **robeSkirt.png**, **shoulderpad.png** and **param.txt**\
+3. Inside the folder you will see **armor.png**, **icon.png**, **chestRender.png**, **neckCollar.png**, **robeSkirt.png**, **shoulderpad.png**, **boobOverride.png** and **param.txt**\
 ![Inside the item folder, highlighting all the files](../raw/main/User%20Manual%20Images/MakeChest/04.png)\
 **icon.png** is a 32x32px sprite you can use to represent the item however you like, perhaps try to take a screenshot of the item and crop it out to look sort of like the vanilla item icons?\
 \
