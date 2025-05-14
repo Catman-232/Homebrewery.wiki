@@ -54,7 +54,7 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ![shoulderpad_pad01](../raw/main/User%20Manual%20Images/ModelRefs/shoulderpad_pad01.png)
 
 ### vikingArmor_shoulderPad
-![shoulderpad_pad01](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_shoulderPad.png)
+![vikingArmor_shoulderPad](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_shoulderPad.png)
 
 ## Halos
 These meshes are used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property.\
