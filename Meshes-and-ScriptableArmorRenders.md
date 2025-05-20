@@ -163,22 +163,27 @@ These parts are all **ScriptableArmorRender** type, they will work in **any fiel
 ![crown](../raw/main/User%20Manual%20Images/ModelRefs/crown.png)
 
 ### direHelm
-![direHelm](../raw/main/User%20Manual%20Images/ModelRefs/direHelm.png)
+![direHelm](../raw/main/User%20Manual%20Images/ModelRefs/direHelm.png)\
+Items using this should have a blendHelmValue of 80.4
 
 ### festiveHat
-![festiveHat](../raw/main/User%20Manual%20Images/ModelRefs/festiveHat.png)
+![festiveHat](../raw/main/User%20Manual%20Images/ModelRefs/festiveHat.png)\
+Items using this should have a blendHelmValue of 80.4
 
 ### glasses01
 ![glasses01](../raw/main/User%20Manual%20Images/ModelRefs/glasses01.png)
 
 ### hood01
-![hood01](../raw/main/User%20Manual%20Images/ModelRefs/hood01.png)
+![hood01](../raw/main/User%20Manual%20Images/ModelRefs/hood01.png)\
+Items using this should have a blendHelmValue of 73.2
 
 ### nubCap
-![nubCap](../raw/main/User%20Manual%20Images/ModelRefs/nubCap.png)
+![nubCap](../raw/main/User%20Manual%20Images/ModelRefs/nubCap.png)\
+Items using this should have a blendHelmValue of 100.0
 
 ### wizardHat01
-![wizardHat01](../raw/main/User%20Manual%20Images/ModelRefs/wizardHat01.png)
+![wizardHat01](../raw/main/User%20Manual%20Images/ModelRefs/wizardHat01.png)\
+Items using this should have a blendHelmValue of 44.4
 
 ## Legpieces
 [Shortcut back to legPieceRender](./How-do-I-make-Leggings%3F#legpiecerender)
