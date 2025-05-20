@@ -55,8 +55,7 @@ When you set **_helmRender** to "**halo**" or "**halo_01**", the mod will expect
 ```
 *Blank in this case since the template item is not a Halo type helm. If it was, an example would be _helmRender set to "halo" and _helmOverrideMesh set to "_helm_halo_00".*
 
-**_blendHelmValue** does nothing??? I could not tell from testing values or looking at the decompiled source code what this property is actually supposed to affect, it might be something left over from a removed feature or maybe something not actually implemented yet, who knows?
-The template item has it set to 44.4, since that is the value that the vanilla item Wizard Hat uses. You might as well just leave it alone.
+**_blendHelmValue** turned out to be an override for the shapekey of the Byrdle's back of head feather spiky bits, it goes from 0.0 to 100.0, where 100 is squashed down flat. The template item has it set to 44.4, since that is the value that the vanilla item Wizard Hat uses. You'll want to edit it to match what a vanilla item using the same ArmorRender is using, I'll add this info to their list.
 ```json
 "_blendHelmValue": 44.4,
 ```
