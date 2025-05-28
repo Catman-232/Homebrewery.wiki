@@ -40,6 +40,7 @@ And that's where you put the glb file.\
 It does not currently matter what the glb file is called, the name is taken from the folder name, which is also similar to how I handle naming parts.
 
 Mesh type only needs one model in your file, it can be named whatever, doesn't matter. To refer to it in a custom gear, you fill in the text string with the name of the source folder (the mod folder name) plus ``"-Mesh-"`` plus the name of the folder that the glb file is in.\
+(For the ones that come with Homebrewery itself, use "Catman-Homebrewery")\
 So for example:\
 ``Catman-Homebrewery-Mesh-CoolMesh`` (The cone that the Cone of Shame Halo Helm uses)\
 Good luck figuring out the right scale and placement though, they are probably all world origin based at least, but the collar and the wings cape couldn't be any further apart in scale. I will hopefully get some more example items implemented over time to serve as good reference for the placement and scales neccesary for each field.
@@ -51,6 +52,7 @@ So far I have only made a helmRender one, so the Bunhost Ears exist as a referen
 Any tweaks you make, you need to remember to apply the transforms to it.
 
 To refer to it in a custom gear, you fill in the text string with the name of the source folder (the mod folder name) plus ``"-ArmorRender-"`` plus the name of the folder that the glb file is in.\
+(For the ones that come with Homebrewery itself, use "Catman-Homebrewery")\
 So for example:\
 ``Catman-Homebrewery-ArmorRender-BunhostEars``\
 ``katzenjugen-Durendal_Eyes_And_Equipment-ArmorRender-Antennae``
