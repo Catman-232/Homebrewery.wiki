@@ -41,7 +41,7 @@ It does not currently matter what the glb file is called, the name is taken from
 
 Mesh type only needs one model in your file, it can be named whatever, doesn't matter. To refer to it in a custom gear, you fill in the text string with the name of the source folder (the mod folder name) plus ``"-Mesh-"`` plus the name of the folder that the glb file is in.\
 So for example:\
-``Catman232-Homebrewery-Mesh-CoolMesh`` (The cone that the Cone of Shame Halo Helm uses)\
+``Catman-Homebrewery-Mesh-CoolMesh`` (The cone that the Cone of Shame Halo Helm uses)\
 Good luck figuring out the right scale and placement though, they are probably all world origin based at least, but the collar and the wings cape couldn't be any further apart in scale. I will hopefully get some more example items implemented over time to serve as good reference for the placement and scales neccesary for each field.
 
 ScriptableArmorRender type MUST contain five models, named after each race, and by that I mean this name, not the collection name above it.\
@@ -52,7 +52,7 @@ Any tweaks you make, you need to remember to apply the transforms to it.
 
 To refer to it in a custom gear, you fill in the text string with the name of the source folder (the mod folder name) plus ``"-ArmorRender-"`` plus the name of the folder that the glb file is in.\
 So for example:\
-``Catman232-Homebrewery-ArmorRender-BunhostEars``\
+``Catman-Homebrewery-ArmorRender-BunhostEars``\
 ``katzenjugen-Durendal_Eyes_And_Equipment-ArmorRender-Antennae``
 
 Hair is Mesh type but I handle them more like ScriptableArmorRender, your file does not strictly require a model for all five races. The models present will be imported and added as a custom Hair for whatever races the models are named for (same way as shown for ScriptableArmorRender above). So you can make a Hair for just one or two races if you want. Just note that whatever is imported from the same file is named as the same Hair, you can make adjustments to the models to suit each race if you want to. Unfortunately Hair meshes need to be offset from the world origin point to about the height of each race, you can see this in the picture above which was a very simple mohawk. I'd reccomend importing that into Blender to use as reference for the positions and scale!
