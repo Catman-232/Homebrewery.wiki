@@ -25,7 +25,7 @@ Also thanks to all of these cool duders for helping out in some way, shape or fo
   * [How do I make a Cape?](./How-do-I-make-a-Cape%3F)    
   * [How do I make a Shield?](./How-do-I-make-a-Shield%3F)
   * [How do I make a Helm?](./How-do-I-make-a-Helm%3F)
-  * [How do I make Leggings?](./How-do-I-make-a-Leggings%3F)
+  * [How do I make Leggings?](./How-do-I-make-Leggings%3F)
   * [How do I make a Chestpiece?](./How-do-I-make-a-Chestpiece%3F)
   * [How do I make Consumable items?](./How-do-I-make-Consumable-items%3F)
   * [How do I make Trade Item items?](./How-do-I-make-Trade-Item-items%3F)
