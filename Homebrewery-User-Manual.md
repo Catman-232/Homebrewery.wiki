@@ -83,7 +83,7 @@ As of writing this you can make the following things using Homebrewery:
 * [Leggings](./How-do-I-make-Leggings%3F)
 * [Shields](./How-do-I-make-a-Shield%3F)
 * [Dyes](./How-do-I-make-a-Dye%3F)
-* [Consumables](./How-do-I-make-Cosnumable-items%3F)
+* [Consumables](./How-do-I-make-Consumable-items%3F)
 * [Trade Items](./How-do-I-make-Trade-Item-items%3F)
 * [Eyes](./How-do-I-make-Eyes%3F)
 * [Mouths](./How-do-I-make-Mouths%3F)
