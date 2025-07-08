@@ -51,7 +51,7 @@ Chestrender ones seem to have been condensed into:
 
 Chestpieces have a NEW field called _hipMesh, there are two ArmorRenders named for it called:
 - ``hipMesh_00``
-- ``hipMesh_01` (The Fuguefall Duster uses this)
+- ``hipMesh_01`` (The Fuguefall Duster uses this)
 
 Legpiece ones seem to have been condensed into:
 - ``belt_00`` (One item I found using it so far had the texture for it named ``beltSash01_tex01``)
