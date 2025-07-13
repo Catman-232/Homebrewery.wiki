@@ -1,4 +1,4 @@
-Sorry it took me so long to get around to this, I'm sure you may understand how much of a drag it is to have to get hundreds of screenshots of all the different model parts in the game.
+Please note that as of version 72025.a3, many of these have changed name or been removed entirely, and I am pretty swamped with life and fixing the mod being broken or otherwise non-functional in key areas to be able to go through this documentation just yet. Sorry!
 
 All of these screenshots are of items I made purely for this purpose, and I have turned them into a content pack you can get here: [HB Reference Items Pack | Thunderstore](https://thunderstore.io/c/atlyss/p/Catman232/HB_Reference_Items_Pack/)
 
