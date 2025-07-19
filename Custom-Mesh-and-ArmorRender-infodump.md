@@ -15,7 +15,7 @@ Fields that are ScriptableArmorRender:
 - ``_robeSkirtRender``
 - ``_armCuffRender``
 - ``_helmRender``
-- ``_legPieceRender_01``, ``_02``, , ``_03`` and , ``_04``
+- ``_legPieceRender_01``, ``_02``, ``_03`` and ``_04``
 
 Fields that are just Mesh:
 - ``_capeMesh``
