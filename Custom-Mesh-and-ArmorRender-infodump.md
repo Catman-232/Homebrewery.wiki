@@ -23,7 +23,7 @@ Fields that are just Mesh:
 - ``_shoulderpadMesh``
 - ``_helmOverrideMesh``
 - ``_shieldMesh``
-- ``weaponMesh`` (Custom weapons currently not implemented in HB yet, working towards it!)
+- ``weaponMesh``
 - Hair is also a Mesh type but I am handling the models from files more like ScriptableArmorRender for convenience, you'll hopefully understand why.
 
 It is difficult to figure out the correct way to set these out because many of the fields have strange game-level scaling applied to them, which results in them being massive in-game unless they are made extremely tiny in the viewport, the cape is a good example of this, and I think it also had to be mirrored on one axis too. Very strange. Here's all of them together for comparison sake.\
