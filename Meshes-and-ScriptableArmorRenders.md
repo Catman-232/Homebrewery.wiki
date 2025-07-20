@@ -24,14 +24,14 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ![_collar_ballCollar](../raw/main/User%20Manual%20Images/ModelRefs/_collar_ballCollar.png)
 
 ### maidArmor_collar
-Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.
+Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.\
 ![maidArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/maidArmor_collar.png)
 
 ### mysticArmor_collar
 ![mysticArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/mysticArmor_collar.png)
 
 ### thiefArmor_collar
-Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.
+Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.\
 ![thiefArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/thiefArmor_collar.png)
 
 ### vikingArmor_collar
@@ -39,7 +39,7 @@ Was called ``vikingArmor_collar`` in 1.6.2b. Might need a new picture.
 ![vikingArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_collar.png)
 
 ### warlockArmor_collar
-Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.
+Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.\
 ![warlockArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/warlockArmor_collar.png)
 
 ## Shoulderpads
@@ -60,7 +60,7 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 ### vikingArmor_shoulderPad
 ![vikingArmor_shoulderPad](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_shoulderPad.png)
 
-## Halos
+## _helmOverrideMesh (Previously just "Halos")
 These meshes are used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property.\
 [Shortcut back to helmOverrideMesh](./How-do-I-make-a-Helm%3F#helmoverridemesh)
 ### _helm_halo_00
@@ -96,6 +96,9 @@ These meshes are used in the _helmOverrideMesh field by Helms that have "halo" a
 ### _helm_halo_09
 ![_helm_halo_09](../raw/main/User%20Manual%20Images/ModelRefs/_helm_halo_09.png)
 
+### helm_bumpHat
+![helm_bumpHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_bumpHat.png)
+
 ## Shields
 [Shortcut back to shieldMesh](./How-do-I-make-a-Shield%3F#shieldmesh)
 ### _shield_01
@@ -121,61 +124,74 @@ These parts are all **ScriptableArmorRender** type, they will work in **any fiel
 ## Chestrenders
 [Shortcut back to chestRenderDisplay](./How-do-I-make-a-Chestpiece%3F#chestrender)
 ### chestpads01
-Removed in 72025.a4. HB will be reimplementing it eventually.
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![chestpads01](../raw/main/User%20Manual%20Images/ModelRefs/chestpads01.png)
 
 ### chestpiece01
-Removed in 72025.a4. HB will be reimplementing it eventually.
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![chestpiece01](../raw/main/User%20Manual%20Images/ModelRefs/chestpiece01.png)
 
 ### chestpiece02
-Removed in 72025.a4. HB will be reimplementing it eventually.
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![chestpiece02](../raw/main/User%20Manual%20Images/ModelRefs/chestpiece02.png)
 
 ### chestMesh_00
-Was called ``chestpiece03`` in 1.6.2b.
+Was called ``chestpiece03`` in 1.6.2b.\
 ![chestpiece03](../raw/main/User%20Manual%20Images/ModelRefs/chestpiece03.png)
 
 ### chestTabard01
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![chestTabard01](../raw/main/User%20Manual%20Images/ModelRefs/chestTabard01.png)
 
-### chestTabard02
-![chestTabard02](../raw/main/User%20Manual%20Images/ModelRefs/chestTabard02.png)
+### chestTabard_00
+Was called ``chestTabard02`` in 1.6.2b.
+![chestTabard_00](../raw/main/User%20Manual%20Images/ModelRefs/chestTabard02.png)
 
-### chestTabard03
-![chestTabard03](../raw/main/User%20Manual%20Images/ModelRefs/chestTabard03.png)
+### chestTabard_01
+Was called ``chestTabard03`` in 1.6.2b.
+![chestTabard_01](../raw/main/User%20Manual%20Images/ModelRefs/chestTabard03.png)
 
 ### chestVest01
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![chestVest01](../raw/main/User%20Manual%20Images/ModelRefs/chestVest01.png)
 
 ## Robeskirts
 [Shortcut back to robeSkirtRender](./How-do-I-make-a-Chestpiece%3F#robeskirt)
 ### robeSkirt
-Was called ``robeSkirt01`` in 1.6.2b.
+Was called ``robeSkirt01`` in 1.6.2b.\
 ![robeSkirt](../raw/main/User%20Manual%20Images/ModelRefs/robeSkirt01.png)
 
 ## Hipmeshes
 [Shortcut back to hipMeshDisplay](./How-do-I-make-a-Chestpiece%3F#hipmeshdisplay)
 ### hipMesh_00
-Was called ``legPads03`` in 1.6.2b.
+Was called ``legPads03`` in 1.6.2b.\
 ![hipMesh_00](../raw/main/User%20Manual%20Images/ModelRefs/legPads03.png)
+
+### hipMesh_01
+Added in 72025.a4. NEEDS A PICTURE.\
+![hipMesh_01](../raw/main/User%20Manual%20Images/ModelRefs/hipMesh_01.png)
 
 ## Armcuffs
 [Shortcut back to armCuffRender](./How-do-I-make-a-Chestpiece%3F#armcuff)
 ### armCuffs_00
-Was called ``armCuff01`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS A NEW PICTURE.
+Was called ``armCuff01`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS A NEW PICTURE.\
 ![armCuffs_00](../raw/main/User%20Manual%20Images/ModelRefs/armCuff01.png)
 
 ### armCuffs_01
-Was called ``armCuff02`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS A NEW PICTURE.
+Was called ``armCuff02`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS A NEW PICTURE.\
 ![armCuffs_01](../raw/main/User%20Manual%20Images/ModelRefs/armCuff02.png)
 
 ### armCuffs_02
-Was called ``armCuff03`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS A NEW PICTURE.
+Was called ``armCuff03`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS A NEW PICTURE.\
 ![armCuffs_02](../raw/main/User%20Manual%20Images/ModelRefs/armCuff03.png)
 
 ## Helms
 [Shortcut back to helmRenderDisplay](./How-do-I-make-a-Helm%3F#helmrender)
+### carbuncleHat
+Added in 72025.a4. NEEDS A PICTURE.\
+![carbuncleHat](../raw/main/User%20Manual%20Images/ModelRefs/carbuncleHat.png)\
+Items using this should have a blendHelmValue of XX
+
 ### crown
 *Seems to be nothing, maybe unfinished or forgotten?*\
 ![crown](../raw/main/User%20Manual%20Images/ModelRefs/crown.png)
@@ -187,6 +203,11 @@ Items using this should have a blendHelmValue of 80.4
 ### festiveHat
 ![festiveHat](../raw/main/User%20Manual%20Images/ModelRefs/festiveHat.png)\
 Items using this should have a blendHelmValue of 80.4
+
+### fullHelm
+Added in 72025.a4. NEEDS A PICTURE.\
+![fullHelm](../raw/main/User%20Manual%20Images/ModelRefs/fullHelm.png)\
+Items using this should have a blendHelmValue of XX
 
 ### glasses01
 ![glasses01](../raw/main/User%20Manual%20Images/ModelRefs/glasses01.png)
@@ -207,30 +228,37 @@ Items using this should have a blendHelmValue of 44.4
 ## Legpieces
 [Shortcut back to legPieceRender](./How-do-I-make-Leggings%3F#legpiecerender)
 ### beltSash01
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![beltSash01](../raw/main/User%20Manual%20Images/ModelRefs/beltSash01.png)
 
-### beltSash02
-![beltSash02](../raw/main/User%20Manual%20Images/ModelRefs/beltSash02.png)
+### belt_00
+Was called ``beltSash02`` in 1.6.2b.\
+![belt_00](../raw/main/User%20Manual%20Images/ModelRefs/beltSash02.png)
 
 ### legCuffs01
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![legCuffs01](../raw/main/User%20Manual%20Images/ModelRefs/legCuffs01.png)
 
 ### legCuffs02
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![legCuffs02](../raw/main/User%20Manual%20Images/ModelRefs/legCuffs02.png)
 
 ### legCuffs_00
-Was called ``legCuffs03`` in 1.6.2b.
+Was called ``legCuffs03`` in 1.6.2b.\
 ![legCuffs_00](../raw/main/User%20Manual%20Images/ModelRefs/legCuffs03.png)
 
 ### legPads01
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![legPads01](../raw/main/User%20Manual%20Images/ModelRefs/legPads01.png)
 
 ### legPads02
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![legPads02](../raw/main/User%20Manual%20Images/ModelRefs/legPads02.png)
 
 ### legPads04
+Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![legPads04](../raw/main/User%20Manual%20Images/ModelRefs/legPads04.png)
 
 ### legCuffs_01
-Was called ``shinPads01`` in 1.6.2b. The UV layout was changed in 72025.a4!
+Was called ``shinPads01`` in 1.6.2b. The UV layout was changed in 72025.a4!\
 ![legCuffs_01](../raw/main/User%20Manual%20Images/ModelRefs/shinPads01.png)
