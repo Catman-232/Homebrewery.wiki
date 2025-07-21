@@ -11,7 +11,7 @@ Click on Manual Download!\
 3. When it's installed, open it and you'll be met with a list of all the games that have lists of mods on Thunderstore. Scroll down to find Atlyss or use the search bar at the top. Click on Select game, or click Set as default - which will make r2Modman skip this page next time and go straight to the profiles page.\
 ![r2Modman games list, hovering over ATLYSS](../raw/main/User%20Manual%20Images/GetModMan/04.png)
 
-4. The profile selection list lets you create extra profiles in case you sometimes wanted different sets of mods, you don't need to make a profile for playing the game without mods, there is always an option to launch the game unmodded anyway! If you don't need any of that, you can just use the Default profile, click on Selecte profile to go to the Mods list screen.
+4. The profile selection list lets you create extra profiles in case you sometimes wanted different sets of mods, you don't need to make a profile for playing the game without mods, there is always an option to launch the game unmodded anyway! If you don't need any of that, you can just use the Default profile, click on Select profile to go to the Mods list screen.
 ![r2Modman profile list, showing Default](../raw/main/User%20Manual%20Images/GetModMan/05.png)
 
 5. This is where the mod manager will list what mods you have, on the left side there are the buttons to launch the game modded or vanilla, under them is this screen's button and the Online page, which is where you will find the listings from the Thunderstore website.
@@ -28,9 +28,9 @@ It will ask what version you want to download, there's rarely any reason to ever
 
 8. Just before the game launches, a CMD window will appear, this is the BepInEx console log output window. Do not close it accidentally or on purpose, it is attached to the game and will force close the game when it is closed! Exceptions, errors and warnings will be logged in here to notify when things have gone wrong, or just a lot of spam of mods doing their job.
 ![The BepInEx console log window above the game loading in the background](../raw/main/User%20Manual%20Images/GetModMan/11.png)\
-The contents of this output is all saved to a file called LogOutput.log, and if you have a problem with the game and/or mods, you will likely be asked to send it. I don't need to bother showing where to find it since r2Modman has a shortcut to copy the contents with Discord formatting anything that you can just paste as a message, so go to r2Modman's settings page, click on the Debugging tab and then click ``Copy log file contents to clipboard``.\
-![r2Modman settings page, debugging tab, hovering copy log file button](../raw/main/User%20Manual%20Images/GetModMan/12.png)
-
+The contents of this output is all saved to a file called LogOutput.log, and if you have a problem with the game and/or mods, you will likely be asked to send it. I don't need to bother showing where to find it since r2Modman has a shortcut to copy the contents with Discord formatting that you can just paste as a message, so go to r2Modman's settings page, click on the Debugging tab and then click "Copy log file contents to clipboard".\
+![r2Modman settings page, debugging tab, hovering copy log file button](../raw/main/User%20Manual%20Images/GetModMan/12.png)\
+\
 If you post this in a Discord server that has Pawsy in it, your log file will be automatically parsed and checked for major exceptions, which can be helpful for quickly determining any issues.\
 ![Posting the log file contents in Discord](../raw/main/User%20Manual%20Images/GetModMan/13.png)\
 ![Pawsy responding to it](../raw/main/User%20Manual%20Images/GetModMan/14.png)
