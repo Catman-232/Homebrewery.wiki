@@ -18,6 +18,9 @@ Click on Manual Download!\
 ![Empty mod list screen](../raw/main/User%20Manual%20Images/GetModMan/06.png)\
 ![Online mod list screen](../raw/main/User%20Manual%20Images/GetModMan/07.png)
 
+If you're looking for the _goodies_, click on Filter, and then toggle on Allow NSFW
+![Filter mod categories overlay](../raw/main/User%20Manual%20Images/GetModMan/07b.png)
+
 6. Click on a mod listing to open the side-popup for it, here you can see the info about the mod from the README, CHANGELOG and a list of the dependencies for the mod. When you click download, r2Modman will automatically also grab those dependencies for you.
 ![Looking at Homebrewery's mod info](../raw/main/User%20Manual%20Images/GetModMan/08.png)\
 It will ask what version you want to download, there's rarely any reason to ever not just pick the latest version, which it will have selected by default.\
