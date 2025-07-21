@@ -16,8 +16,8 @@ Click on Manual Download!\
 
 5. This is where the mod manager will list what mods you have, on the left side there are the buttons to launch the game modded or vanilla, under them is this screen's button and the Online page, which is where you will find the listings from the Thunderstore website.
 ![Empty mod list screen](../raw/main/User%20Manual%20Images/GetModMan/06.png)\
-![Online mod list screen](../raw/main/User%20Manual%20Images/GetModMan/07.png)
-
+![Online mod list screen](../raw/main/User%20Manual%20Images/GetModMan/07.png)\
+\
 If you're looking for the _goodies_, click on Filter, and then toggle on Allow NSFW
 ![Filter mod categories overlay](../raw/main/User%20Manual%20Images/GetModMan/07b.png)
 
