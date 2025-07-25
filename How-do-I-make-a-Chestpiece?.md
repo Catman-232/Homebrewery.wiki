@@ -7,7 +7,7 @@
 Rename the folder to something smart like ``'your username'_Chestpiece_'name of the thing'``\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeChest/03.png)
 
-3. Inside the folder you will see **armor.png**, **icon.png**, **chestRender.png**, **neckCollar.png**, **robeSkirt.png**, **shoulderpad.png**, **boobOverride.png** and **param.txt**\
+3. Inside the folder you will see **armor.png**, **icon.png**, **chestRender.png**, **neckCollar.png**, **robeSkirt.png**, **shoulderpad.png**, **hipMesh.png**, **boobOverride.png** and **param.txt**\
 ![Inside the item folder, highlighting all the files](../raw/main/User%20Manual%20Images/MakeChest/04.png)\
 **icon.png** is a 32x32px sprite you can use to represent the item however you like, perhaps try to take a screenshot of the item and crop it out to look sort of like the vanilla item icons?\
 \
@@ -28,12 +28,13 @@ Rename the folder to something smart like ``'your username'_Chestpiece_'name of 
   "_lockBoobs": false,
   "_disableJiggleBoobBones": false,
   "_neckCollarMesh": "_collar_01",
-  "_chestRenderDisplay": "chestVest01",
-  "_robeSkirtRender": "robeSkirt01",
-  "_armCuffRender": "armCuff01",
+  "_chestRenderDisplay": "chestMesh_00",
+  "_robeSkirtRender": "robeSkirt",
+  "_armCuffRender": "armCuffs_00",
   "_textureArms": true,
   "_shoulderPadDisplayType": 1,
   "_shoulderpadMesh": "shoulderpad_pad01",
+  "_hipMesh": "hipMesh_01",
   "_canDyeArmor": false,
   "_colorAdjustParams": {
     "_hue": 0.0,
@@ -74,15 +75,15 @@ This mesh is textured by **neckCollar.png**. It is 64x64px.\
 
 **_chestRenderDisplay** designates what <ins>ScriptableArmorRender</ins> displays in-game as what could be considered the major part of the Chestpiece, one of them is a breastplate, some are tabards, one is sorta like a waistband wrap. Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="chestrender"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Chestrenders)
 ```json
-"_chestRenderDisplay": "chestVest01",
+"_chestRenderDisplay": "chestMesh_00",
 ```
 
 This mesh is textured by **chestRender.png**. It is 64x64px.\
 ![Inside the item folder, highlighting chestRender PNG](../raw/main/User%20Manual%20Images/MakeChest/09.png)
 
-**_robeSkirtRender** designates a skirt / robe / gown <ins>ScriptableArmorRender</ins> over the legs, currently there is only one of these in the game, called "robeSkirt01". Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="robeskirt"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Robeskirts)
+**_robeSkirtRender** designates a skirt / robe / gown <ins>ScriptableArmorRender</ins> over the legs, currently there is only one of these in the game, called "robeSkirt". Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="robeskirt"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Robeskirts)
 ```json
-"_robeSkirtRender": "robeSkirt01",
+"_robeSkirtRender": "robeSkirt",
 ```
 
 *When using this field, the game will hide the legs part of the body mesh to prevent them from clipping through the skirt, which unfortunately means making the skirt shorter with transparency may not look very good. You can add it as a legPiece part for a Leggings mind you, and that won't hide the legs, just make sure you remember the texture has to be named legPieceX!*\
@@ -123,6 +124,14 @@ The appropriate values for the property are:\
 
 This mesh is textured by **shoulderpad.png**. It is 64x64px.\
 ![Inside the item folder, highlighting shoulderpad PNG](../raw/main/User%20Manual%20Images/MakeChest/15.png)
+
+**_hipMesh** designates what <ins>ScriptableArmorRender</ins> the part around the waist displays in-game. Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="hipmesh"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#hipMesh)
+```json
+"_hipMesh": "hipMesh_01",
+```
+
+This mesh is textured by **hipMesh.png**. It is 64x64px.\
+![Inside the item folder, highlighting neckCollar PNG](../raw/main/User%20Manual%20Images/MakeChest/hipMesh.png)
 
 **_canDyeArmor** is a boolean (true / false) which, well, sets whether the armor is affected by your Dye color or not. You don't dye the items in this game, rather you set your character's dye colour, which is used on any gear that is dyeable. If your texture features a very colour specific design then you might want to keep this as false, however there is some tech to be found with the next property...
 ```json
