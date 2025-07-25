@@ -125,7 +125,7 @@ The appropriate values for the property are:\
 This mesh is textured by **shoulderpad.png**. It is 64x64px.\
 ![Inside the item folder, highlighting shoulderpad PNG](../raw/main/User%20Manual%20Images/MakeChest/15.png)
 
-**_hipMesh** designates what <ins>ScriptableArmorRender</ins> the part around the waist displays in-game. Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="hipmesh"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#hipMesh)
+**_hipMesh** designates what <ins>ScriptableArmorRender</ins> the part around the waist displays in-game. Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="hipmeshdisplay"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#hipmeshes)
 ```json
 "_hipMesh": "hipMesh_01",
 ```
