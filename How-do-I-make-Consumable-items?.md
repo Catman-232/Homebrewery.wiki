@@ -61,8 +61,8 @@ Edit the text within the speech marks ("") to change the text the item displays 
 "usesound": "Catman-Homebrewery-SFX-MeteorSmash-UseSound"
 ```
 Sound effects are referenced similar to how custom model parts are, you need an SFX folder in your content pack, the name of the folder and the name of the file are used in the import process. So for example ``Catman-Homebrewery-SFX-MeteorSmash-UseSound`` means the content pack "Catman-Homebrewery" (HB itself in this case), the "SFX" folder, a "MeteorSmash" folder inside SFX, and an mp3 file called "UseSound" inside that MeteorSmash folder.\
-The MP3 file must be named correcly to establish context, the aliases are:
-- "use", "consume", "onuse", "onconsume", "usesound", "consumesound", "onusesound", "onconsumesound"
+The MP3 file must be named correcly to establish context, the aliases are:\
+"use", "consume", "onuse", "onconsume", "usesound", "consumesound", "onusesound", "onconsumesound"\
 \
 "**_consumableObject**" is an optional property that sets a particle effect, often with a sound, to using the item. By default this will be the Bunbag's green circle and sound they make. For custom dyes, they will use the effect added in 72025.a3 for dyes, specifically the Black Dye's one. If you want the item to not have any effect when you use it, you can use "Nothing" to remove the default effect. These will only work if the server has the item, since it relies on the callback of the item being used, I don't think I can really do anything about that right now.
 ```json
