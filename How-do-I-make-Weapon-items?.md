@@ -3,7 +3,8 @@ I'll make a proper guide out of this like the other item types eventually but if
 This is what the Template item params looks like
 ```json
 {
-  "weaponType": "Range Weapon",
+  "weaponType": "Dexterity_Ranged_2H",
+  "_weaponHoldClipIndex": 1,
   "weaponMesh": "katar_07",
   "_weaponProjectileSet": "bow",
   "_textureColorAdjust": {
@@ -12,29 +13,43 @@ This is what the Template item params looks like
     "_brightness": 0.0,
     "_contrast": 1.0
   },
+  "drawsound": "Catman-Homebrewery-SFX-FryingPan-DrawSound",
+  "hitsound": "Catman-Homebrewery-SFX-FryingPan-HitSound",
+  "swingsound": "Catman-Homebrewery-SFX-FryingPan-SwingSound",
   "_itemName": "This text is the Weapon's display name",
   "_itemDescription": "This text goes in the space beneath the Weapon's name"
 }
 ```
+Sounds from the pan just for examples sake.
 
-weaponType values:
+``weaponType`` & ``_weaponHoldClipIndex``
 - ``Unarmed``
-- ``Katars``
-- ``Melee``
-- ``Heavy Melee``
-- ``Polearm``
-- ``Range Weapon``
-- ``Magic Scepter``
-- ``Magic Bell``
+  - ``0`` is ``Unarmed`` (No shit!)
+- ``Dexterity_Melee_2H``
+  - ``0`` is ``Fist Weapons``
+- ``Strength_Melee_1H``
+  - ``0`` is ``Sword``
+  - ``1`` is ``Mace``
+- ``Strength_Melee_2H``
+  - ``0`` is ``Hammer``
+  - ``1`` is ``Great Weapon``
+  - ``2`` is ``Polearm``
+- ``Dexterity_Ranged_2H``
+  - ``0`` is ``Bow``
+  - ``1`` is ``Shotgun``
+- ``Mind_Ranged_1H``
+  - ``0`` is ``Scepter``
+- ``Mind_Ranged_2H``
+  - ``0`` is ``Magic Bell``
 
 If you don't set a _weaponProjectileSet when the weapon is supposed to fire something, it will just shoot nothing!
 
 _weaponProjectileSet values:
-- ``bow``
-- ``bow(air)``
-- ``bow(normal_pierce)``
-- ``bow(shadow)``
-- ``bow(water)``
+- ``arrow``
+- ``arrow_nature``
+- ``arrow_pierce``
+- ``arrow_shadow``
+- ``arrow_water``
 - ``scepter(ele_fire)_00``
 - ``scepter(ele_fire)_01``
 - ``scepter(ele_normal)``
@@ -48,8 +63,9 @@ _weaponProjectileSet values:
 - ``bell_colossusTone``
 - ``bell_normal``
 - ``bell_shadow``
+- ``magitekBurstGun``
 
-And just because I can't leave them out and just go take my break already, here's all the new mesh options for mesh fields on items (in which weaponMesh obviously is one of)
+Vanilla weaponMesh names:
 - ``_geistScythe_big``
 - ``_heavyWeapon_greatsword01``
 - ``_heavyWeapon_greatsword01_alt00``
@@ -79,7 +95,6 @@ And just because I can't leave them out and just go take my break already, here'
 - ``katar_02``
 - ``katar_03``
 - ``katar_04``
-- ``katar_05``
 - ``katar_06``
 - ``katar_07``
 - ``katar_08``
@@ -96,7 +111,6 @@ And just because I can't leave them out and just go take my break already, here'
 - ``_bell_03``
 - ``_bell_04``
 - ``_bell_05``
-- ``_bell_06``
 - ``bow_01``
 - ``bow_02``
 - ``bow_02_alt00``
@@ -113,5 +127,22 @@ And just because I can't leave them out and just go take my break already, here'
 - ``polearm_04_alt00``
 - ``polearm_04``
 - ``polearm_bardiche``
+- ``_playerDeathKnightSword``
+- ``_weapon_blade03``
+- ``_weapon_blade08``
+- ``polearm_05``
+- ``gun_00``
 
-A means of copying the stats from an existing weapon, as well as being able to have custom sound effects for the draw and swing will be coming next time. But right now I need to rest, this update took three weeks because I overhauled the entire thing to make all this stuff easier on myself to implement going forward but man am I burnt out... Just in time for Mario Kart World coming out. Looking forward to some new go fast go crash action.
+Sound effects are referenced similar to how custom model parts are, you need an SFX folder in your content pack, the name of the folder and the name of the file are used in the import process. So for example ``Catman-Homebrewery-SFX-FryingPan-SwingSound`` means the content pack "Catman-Homebrewery" (HB itself in this case), the "SFX" folder, a "FryingPan" folder inside SFX, and an mp3 file called "SwingSound" inside that FryingPan folder.
+
+The MP3 files must be named correcly to establish context:
+Swing sound aliases:\
+"swing", "onswing", "swingsound", "onswingsound"
+
+Draw sound aliases:\
+"draw", "ondraw", "unsheath", "drawsound", "ondrawsound", "unsheathsound"
+
+Hitsound aliases:\
+"hit", "onhit", "strike", "hitsound", "onhitsound", "strikesound"
+
+Due to jank with how the game registers hits, the hitsounds do not currently play, but they are being imported! I need to figure out how to make them play clientsided when you actually do score a hit, since the server is the authority of whether you hit or not, which makes it hard to tell when to actually play the sounds when you are a client.
