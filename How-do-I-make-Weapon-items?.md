@@ -65,8 +65,8 @@ _weaponProjectileSet values:
 - ``bell_shadow``
 - ``magitekBurstGun``
 
+Vanilla weaponMesh names:
 <details>
-<summary>Vanilla weaponMesh names</summary>
 - ``_geistScythe_big``
 - ``_heavyWeapon_greatsword01``
 - ``_heavyWeapon_greatsword01_alt00``
