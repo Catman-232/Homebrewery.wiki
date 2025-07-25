@@ -69,7 +69,7 @@ The MP3 file must be named correcly to establish context, the aliases are:\
 "_consumableObject": "innerFocusEnd"
 ```
 \
-"**cond1name**", "**cond2name**", "**cond3name**" are optional properties that allow you to add effects to be applied when using the item, this has replaced the previous system of the "extra" properties keywords that relied on custom ScriptableStatusEffects, instead HB itself now handles these using a component added to all Players. A list of the effect names can be found here: TBD
+"**cond1name**", "**cond2name**", "**cond3name**" are optional properties that allow you to add effects to be applied when using the item, this has replaced the previous system of the "extra" properties keywords that relied on custom ScriptableStatusEffects, instead HB itself now handles these using a component added to all Players. <a name="cond1name"></a>[Click here to jump to the list of effects.](./Consumable-Effects-List)
 ```json
 "cond1name": "knockback"
 ```
