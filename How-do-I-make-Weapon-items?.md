@@ -65,8 +65,21 @@ _weaponProjectileSet values:
 - ``bell_shadow``
 - ``magitekBurstGun``
 
+Sound effects are referenced similar to how custom model parts are, you need an SFX folder in your content pack, the name of the folder and the name of the file are used in the import process. So for example ``Catman-Homebrewery-SFX-FryingPan-SwingSound`` means the content pack "Catman-Homebrewery" (HB itself in this case), the "SFX" folder, a "FryingPan" folder inside SFX, and an mp3 file called "SwingSound" inside that FryingPan folder.
+
+The MP3 files must be named correcly to establish context:
+Swing sound aliases:\
+"swing", "onswing", "swingsound", "onswingsound"
+
+Draw sound aliases:\
+"draw", "ondraw", "unsheath", "drawsound", "ondrawsound", "unsheathsound"
+
+Hitsound aliases:\
+"hit", "onhit", "strike", "hitsound", "onhitsound", "strikesound"
+
+Due to jank with how the game registers hits, the hitsounds do not currently play, but they are being imported! I need to figure out how to make them play clientsided when you actually do score a hit, since the server is the authority of whether you hit or not, which makes it hard to tell when to actually play the sounds when you are a client.
+
 Vanilla weaponMesh names:
-<details>
 - ``_geistScythe_big``
 - ``_heavyWeapon_greatsword01``
 - ``_heavyWeapon_greatsword01_alt00``
@@ -133,17 +146,3 @@ Vanilla weaponMesh names:
 - ``_weapon_blade08``
 - ``polearm_05``
 - ``gun_00``
-</details>
-Sound effects are referenced similar to how custom model parts are, you need an SFX folder in your content pack, the name of the folder and the name of the file are used in the import process. So for example ``Catman-Homebrewery-SFX-FryingPan-SwingSound`` means the content pack "Catman-Homebrewery" (HB itself in this case), the "SFX" folder, a "FryingPan" folder inside SFX, and an mp3 file called "SwingSound" inside that FryingPan folder.
-
-The MP3 files must be named correcly to establish context:
-Swing sound aliases:\
-"swing", "onswing", "swingsound", "onswingsound"
-
-Draw sound aliases:\
-"draw", "ondraw", "unsheath", "drawsound", "ondrawsound", "unsheathsound"
-
-Hitsound aliases:\
-"hit", "onhit", "strike", "hitsound", "onhitsound", "strikesound"
-
-Due to jank with how the game registers hits, the hitsounds do not currently play, but they are being imported! I need to figure out how to make them play clientsided when you actually do score a hit, since the server is the authority of whether you hit or not, which makes it hard to tell when to actually play the sounds when you are a client.
