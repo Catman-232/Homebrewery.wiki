@@ -20,7 +20,7 @@ Rename the folder to something smart like ``'your username'_Helm_'name of the th
   "_helmOverrideMesh": "",
   "_blendHelmValue": 44.4,
   "_useHelmHairDisplay": true,
-  "_hideHair": false,
+  "_isFullHelm": false,
   "_hideEars": false,
   "_hideMisc": false,
   "_canDyeArmor": false,
@@ -65,9 +65,9 @@ When you set **_helmRender** to "**halo**" or "**halo_01**", the mod will expect
 "_useHelmHairDisplay": true,
 ```
 
-**_hideHair** is a boolean (true/false) which sets whether the hair mesh is completely removed while the Helm is equipped. If your custom Helm uses a mesh which clips with the hair badly, and even clips badly with the helmhair mesh from the previous property then you will probably want to set this to true.
+**_isFullHelm** is a boolean (true/false) which sets whether the entire head and everything on it is hidden.
 ```json
-"_hideHair": false,
+"_isFullHelm": false,
 ```
 
 **_hideEars** is a boolean (true/false) that works just like hiding the hair mesh, but for the ears.
