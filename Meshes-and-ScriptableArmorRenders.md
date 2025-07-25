@@ -35,7 +35,7 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 ![thiefArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/thiefArmor_collar.png)
 
 ### vikingArmor_collar
-Was called ``vikingArmor_collar`` in 1.6.2b. Might need a new picture.
+Was called ``vikingArmor_collar`` in 1.6.2b. Might need a new picture.\
 ![vikingArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_collar.png)
 
 ### warlockArmor_collar
@@ -144,11 +144,11 @@ Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![chestTabard01](../raw/main/User%20Manual%20Images/ModelRefs/chestTabard01.png)
 
 ### chestTabard_00
-Was called ``chestTabard02`` in 1.6.2b.
+Was called ``chestTabard02`` in 1.6.2b.\
 ![chestTabard_00](../raw/main/User%20Manual%20Images/ModelRefs/chestTabard02.png)
 
 ### chestTabard_01
-Was called ``chestTabard03`` in 1.6.2b.
+Was called ``chestTabard03`` in 1.6.2b.\
 ![chestTabard_01](../raw/main/User%20Manual%20Images/ModelRefs/chestTabard03.png)
 
 ### chestVest01
