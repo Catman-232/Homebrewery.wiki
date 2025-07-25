@@ -1,27 +1,27 @@
-1. First things first, go into Homebrewery's **HomebreweryFiles > Template** folder and Copy the **Template_ChestpieceItem** folder\
+First go into Homebrewery's **HomebreweryFiles > Template** folder and Copy the **Template_ChestpieceItem** folder\
 ![HomebreweryFiles Template folder, highlighting template item folder](../raw/main/User%20Manual%20Images/MakeChest/01.png)
 
-2. Paste the item folder into **HomebreweryFiles > Chestpiece**\
-![HomebreweryFiles Chestpiece folder, highlighting pasted folder](../raw/main/User%20Manual%20Images/MakeChest/02.png)\
-\
+Paste the item folder into **HomebreweryFiles > Chestpiece**\
+![HomebreweryFiles Chestpiece folder, highlighting pasted folder](../raw/main/User%20Manual%20Images/MakeChest/02.png)
+
 Rename the folder to something smart like ``'your username'_Chestpiece_'name of the thing'``\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeChest/03.png)
 
-3. Inside the folder you will see **armor.png**, **icon.png**, **chestRender.png**, **neckCollar.png**, **robeSkirt.png**, **shoulderpad.png**, **hipMesh.png**, **boobOverride.png** and **param.txt**\
+Inside the folder you will see **armor.png**, **icon.png**, **chestRender.png**, **neckCollar.png**, **robeSkirt.png**, **shoulderpad.png**, **hipMesh.png**, **boobOverride.png** and **param.txt**\
 ![Inside the item folder, highlighting all the files](../raw/main/User%20Manual%20Images/MakeChest/04.png)\
-**icon.png** is a 32x32px sprite you can use to represent the item however you like, perhaps try to take a screenshot of the item and crop it out to look sort of like the vanilla item icons?\
-\
+**icon.png** is a 32x32px sprite you can use to represent the item however you like, perhaps try to take a screenshot of the item and crop it out to look sort of like the vanilla item icons?
+
 **armor.png** is a 128x128px texture which is displayed on the torso, boobs and arms of the body mesh. I'm using Kiseff's own torso UV unwrap guide texture that was found in the game's resources as the template image in this case.\
 **The UVs unfortunately are mirrored down the middle, so asymmetrical textures are currently not possible.**\
-\
+
 **boobOverride.png** is a special use-case 128x128px texture which is displayed on the torso of the body mesh (but not the arms) only when the boobs are toggled on. I'm using Kiseff's own torso UV unwrap guide texture that was found in the game's resources as the template image in this case, but I have hue shifted it to be blue shades and I have cropped out the part that does not get used.\
 ![boobOverride being displayed when boobs are on](../raw/main/User%20Manual%20Images/MakeChest/05.png)\
-***You don't need this texture unless you want to do something fancy with it. The game will use the armor texture as normal if there is no boobOverride texture. You can remove it from the folder if you don't need it.***\
-\
+***You don't need this texture unless you want to do something fancy with it. The game will use the armor texture as normal if there is no boobOverride texture. You can remove it from the folder if you don't need it.***
+
 **legOverlay.png** is a special use-case 128x128px texture which is displayed on the legs of the body mesh on top of whatever texture is there from the Leggings, if you have any equipped. It does not cover the feet. I'm using Kiseff's own legs UV unwrap guide texture that was found in the game's resources as the template image in this case, but I have cropped the area that part that does not get used.\
 ![legOverlay being displayed](../raw/main/User%20Manual%20Images/MakeChest/06.png)\
-*Remove this image from the folder if you don't need this overlay, I reckon most custom Chestpieces won't have any use for this, but you can prove me wrong!*\
-\
+*Remove this image from the folder if you don't need this overlay, I reckon most custom Chestpieces won't have any use for this, but you can prove me wrong!*
+
 **param.txt** contains the details the game needs in order to define the item and what it contextually does, so in this case the Leggings' physical appearance, whether it only textures the upper leg, whether is textures the feet, whether it can be dyed and whether the texture's hue, saturation, brightness and contrast are adjusted when displayed in-game.
 ```json
 {
@@ -131,7 +131,7 @@ This mesh is textured by **shoulderpad.png**. It is 64x64px.\
 ```
 
 This mesh is textured by **hipMesh.png**. It is 64x64px.\
-![Inside the item folder, highlighting neckCollar PNG](../raw/main/User%20Manual%20Images/MakeChest/hipMesh.png)
+![Inside the item folder, highlighting hipMesh PNG](../raw/main/User%20Manual%20Images/MakeChest/hipMesh.png)
 
 **_canDyeArmor** is a boolean (true / false) which, well, sets whether the armor is affected by your Dye color or not. You don't dye the items in this game, rather you set your character's dye colour, which is used on any gear that is dyeable. If your texture features a very colour specific design then you might want to keep this as false, however there is some tech to be found with the next property...
 ```json
