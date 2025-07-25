@@ -22,7 +22,7 @@ This is what the Template item params looks like
 ```
 Sounds from the pan just for examples sake.
 
-``weaponType`` & ``_weaponHoldClipIndex``
+``weaponType`` (name) & ``_weaponHoldClipIndex`` (number)
 - ``Unarmed``
   - ``0`` is ``Unarmed`` (No shit!)
 - ``Dexterity_Melee_2H``
@@ -65,7 +65,8 @@ _weaponProjectileSet values:
 - ``bell_shadow``
 - ``magitekBurstGun``
 
-Vanilla weaponMesh names:
+<details>
+<summary>Vanilla weaponMesh names</summary>
 - ``_geistScythe_big``
 - ``_heavyWeapon_greatsword01``
 - ``_heavyWeapon_greatsword01_alt00``
@@ -132,7 +133,7 @@ Vanilla weaponMesh names:
 - ``_weapon_blade08``
 - ``polearm_05``
 - ``gun_00``
-
+</details>
 Sound effects are referenced similar to how custom model parts are, you need an SFX folder in your content pack, the name of the folder and the name of the file are used in the import process. So for example ``Catman-Homebrewery-SFX-FryingPan-SwingSound`` means the content pack "Catman-Homebrewery" (HB itself in this case), the "SFX" folder, a "FryingPan" folder inside SFX, and an mp3 file called "SwingSound" inside that FryingPan folder.
 
 The MP3 files must be named correcly to establish context:
