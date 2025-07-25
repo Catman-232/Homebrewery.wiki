@@ -1,6 +1,6 @@
 To do this we can use Asset Studio, you can get it from the most recently active repo for it here: https://github.com/zhangjiequan/AssetStudio/releases/latest
 
-In the Assets section, clip on one of the three zips named ``AssetStudio.net etc``. The ``.net6.0-windows`` one will probably be the best one to pick. This zip contains the program itself, not an installer, so put it somewhere you want it to be and extract it.\
+In the Assets section, click on one of the three zips named ``AssetStudio.net etc``. The ``.net6.0-windows`` one will probably be the best one to pick. This zip contains the program itself, not an installer, so put it somewhere you want it to be and extract it.\
 ![AssetStudio folder in some random folder](../raw/main/User%20Manual%20Images/AssetStudio/01.png)\
 ![Inside AssetStudio folder](../raw/main/User%20Manual%20Images/AssetStudio/02.png)
 
