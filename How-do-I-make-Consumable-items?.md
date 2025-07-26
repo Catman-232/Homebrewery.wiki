@@ -81,7 +81,7 @@ If you set the duration to 0, the effect will apply a single tick only.
 "cond1duration": 10
 ```
 \
-"**cond1power**", "**cond2power**", "**cond3power**" are optional properties that allow you to set potencies for the effects, some effects do not actually use this property as they wouldn't really have any use for it (e.g. Rainbow Hair). Effects that concern character proportions are limited by the config files in the HBLimitCFGs folder, as such if an effect is strong enough that the tick would push you outside of the relevant range, it will not apply.
+"**cond1power**", "**cond2power**", "**cond3power**" are optional properties that allow you to set potencies for the effects, some effects do not actually use this property as they wouldn't really have any use for it (e.g. Rainbow Hair). Effects that concern character proportions are limited by the config files in the HBLimitCFGs folder (In BepInEx > config), as such if an effect is strong enough that the tick would push you outside of the relevant range, it will not apply.
 ```json
 "cond1power": 2
 ```
