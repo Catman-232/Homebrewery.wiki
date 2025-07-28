@@ -29,6 +29,7 @@ Inside the folder you will see **icon.png** and **param.txt**\
   "cond2power": 0.15,
   "cond3name": "damage",
   "cond3duration": 5,
+  "cond3power": 5,
   "cond3interval": 1
 }
 ```
