@@ -70,24 +70,24 @@ The MP3 file must be named correcly to establish context, the aliases are:\
 "_consumableObject": "innerFocusEnd"
 ```
 \
-"**cond1name**", "**cond2name**", "**cond3name**" are optional properties that allow you to add effects to be applied when using the item, this has replaced the previous system of the "extra" properties keywords that relied on custom ScriptableStatusEffects, instead HB itself now handles these using a component added to all Players. <a name="cond1name"></a>[Click here to jump to the list of effects.](./Consumable-Effects-List)
+"**cond1name**" to "**cond5name**" are optional properties that allow you to add effects to be applied when using the item, this has replaced the previous system of the "extra" properties keywords that relied on custom ScriptableStatusEffects, instead HB itself now handles these using a component added to all Players. <a name="cond1name"></a>[Click here to jump to the list of effects.](./Consumable-Effects-List)
 ```json
 "cond1name": "knockback"
 ```
 \
-"**cond1duration**", "**cond2duration**", "**cond3duration**" are optional properties that allow you to set durations for the effects, some effects do not actually use this property as they are either only applied once (e.g. Knockback), or are a constant effect (e.g. Rainbow Hair).\
+"**cond1duration**" to "**cond5duration**" are optional properties that allow you to set durations for the effects, some effects do not actually use this property as they are either only applied once (e.g. Knockback), or are a constant effect (e.g. Rainbow Hair).\
 If you set the duration value to -1 (Or anything below 0 really), the effect will roll a random duration before being synced to others. This range is 2 - 3.5 seconds.\
 If you set the duration to 0, the effect will apply a single tick only.
 ```json
 "cond1duration": 10
 ```
 \
-"**cond1power**", "**cond2power**", "**cond3power**" are optional properties that allow you to set potencies for the effects, some effects do not actually use this property as they wouldn't really have any use for it (e.g. Rainbow Hair). Effects that concern character proportions are limited by the config files in the HBLimitCFGs folder (In BepInEx > config), as such if an effect is strong enough that the tick would push you outside of the relevant range, it will not apply.
+"**cond1power**" to "**cond5power**" are optional properties that allow you to set potencies for the effects, some effects do not actually use this property as they wouldn't really have any use for it (e.g. Rainbow Hair). Effects that concern character proportions are limited by the config files in the HBLimitCFGs folder (In BepInEx > config), as such if an effect is strong enough that the tick would push you outside of the relevant range, it will not apply.
 ```json
 "cond1power": 2
 ```
 \
-"**cond1interval**", "**cond2interval**", "**cond3interval**" are optional properties that allow you to set a tick rate interval for the effect. By default, and at minimum, this is 1/60 (0.16666666~) - about once per frame at 60fps. For example, setting this value to 2 will make the effect only happen every two seconds rather than constantly. Effects that do not use duration, also logically do not use this either.
+"**cond1interval**" to "**cond5interval**" are optional properties that allow you to set a tick rate interval for the effect. By default, and at minimum, this is 1/60 (0.16666666~) - about once per frame at 60fps. For example, setting this value to 2 will make the effect only happen every two seconds rather than constantly. Effects that do not use duration, also logically do not use this either.
 ```json
 "cond1interval": 1
 ```
