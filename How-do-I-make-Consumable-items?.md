@@ -25,7 +25,7 @@ Inside the folder you will see **icon.png** and **param.txt**\
   "cond1name": "knockback",
   "cond1power": 100,
   "cond2name": "gravity",
-  "cond1duration": 5,
+  "cond2duration": 5,
   "cond2power": 0.15,
   "cond3name": "damage",
   "cond3duration": 5,
