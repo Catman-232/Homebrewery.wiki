@@ -4,10 +4,10 @@
 2. Paste the item folder into **HomebreweryFiles > Helm**\
 ![HomebreweryFiles Helm folder, highlighting pasted folder](../raw/main/User%20Manual%20Images/MakeHelm/02.png)\
 \
-Rename the folder to something smart like ``'your username'_Helm_'name of the thing'``\
+Rename the folder to something you can recognise and don't change it again!\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeHelm/03.png)
 
-3. Inside the folder you will see **armor.png**, **icon.png** and **param.txt**
+3. Inside the folder you will see **armor.png**, **icon.png** and **param.txt**\
 ![Inside the item folder, highlighting all the files](../raw/main/User%20Manual%20Images/MakeHelm/04.png)\
 **icon.png** is a 32x32px sprite you can use to represent the item however you like, perhaps try to take a screenshot of the item and crop it out to look sort of like the vanilla item icons?\
 \
