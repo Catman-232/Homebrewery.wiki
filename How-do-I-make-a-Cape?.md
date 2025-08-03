@@ -4,7 +4,7 @@
 2. Paste the item folder into **HomebreweryFiles > Cape**\
 ![HomebreweryFiles Cape folder, highlighting pasted template item folder](../raw/main/User%20Manual%20Images/MakeCape/02.png)\
 \
-Rename the folder to something smart like ``'your username'_Cape_'name of the thing'``\
+Rename the folder to something you can recognise and don't change it again!\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeCape/03.png)
 
 3. Inside the folder you will see **armor.png**, **icon.png** and **param.txt**\
