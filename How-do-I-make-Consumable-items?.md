@@ -4,7 +4,7 @@ First go into the mod's own **HomebreweryFiles > Template** folder and Copy the 
 Paste the item folder into **HomebreweryFiles > Consumable**\
 ![HomebreweryFiles Consumable folder, highlighting pasted folder](../raw/main/User%20Manual%20Images/MakeCons/02.png)
 
-Rename the folder to something smart like ``'your username'_Consumable_'name of the thing'``\
+Rename the folder to something you can recognise and don't change it again!\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeCons/03.png)\
 *Yeah, I know the other items aren't named "something smart", I'm not finished with them yet!*
 
