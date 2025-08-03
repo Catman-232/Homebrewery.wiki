@@ -4,7 +4,7 @@
 2. Paste the item folder into **HomebreweryFiles > Shield**\
 ![HomebreweryFiles Shield folder, highlighting pasted template item folder](../raw/main/User%20Manual%20Images/MakeShield/02.png)\
 \
-Rename the folder to something smart like ``'your username'_Shield_'name of the thing'``\
+Rename the folder to something you can recognise and don't change it again!\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeShield/03.png)
 
 3. Inside the folder you will see **shield.png**, **icon.png** and **param.txt**\
