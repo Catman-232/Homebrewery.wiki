@@ -4,7 +4,7 @@ First go into Homebrewery's **HomebreweryFiles > Template** folder and Copy the 
 Paste the item folder into **HomebreweryFiles > Chestpiece**\
 ![HomebreweryFiles Chestpiece folder, highlighting pasted folder](../raw/main/User%20Manual%20Images/MakeChest/02.png)
 
-Rename the folder to something smart like ``'your username'_Chestpiece_'name of the thing'``\
+Rename the folder to something you can recognise and don't change it again!\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeChest/03.png)
 
 Inside the folder you will see **armor.png**, **icon.png**, **chestRender.png**, **neckCollar.png**, **robeSkirt.png**, **shoulderpad.png**, **hipMesh.png**, **boobOverride.png** and **param.txt**\
