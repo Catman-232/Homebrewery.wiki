@@ -4,7 +4,7 @@
 2. Paste the item folder into **HomebreweryFiles > TradeItem**\
 ![HomebreweryFiles TradeItem folder, highlighting pasted folder](../raw/main/User%20Manual%20Images/MakeTrade/02.png)\
 \
-Rename the folder to something smart like ``'your username'_TradeItem_'name of the thing'``\
+Rename the folder to something you can recognise and don't change it again!\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeTrade/03.png)\
 *Yeah, I know the other items aren't named "something smart", I'm not finished with them yet!*
 
