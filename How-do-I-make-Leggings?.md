@@ -4,7 +4,7 @@
 2. Paste the item folder into **HomebreweryFiles > Leggings**\
 ![HomebreweryFiles Leggings folder, highlighting pasted folder](../raw/main/User%20Manual%20Images/MakeLegs/02.png)\
 \
-Rename the folder to something smart like ``'your username'_Leggings_'name of the thing'``\
+Rename the folder to something you can recognise and don't change it again!\
 ![Renaming the item folder](../raw/main/User%20Manual%20Images/MakeLegs/03.png)
 
 3. Inside the folder you will see **armor.png**, **icon.png**, **legPiece1.png**, **legPiece2.png**, **legPiece3.png**, **legPiece4.png** and **param.txt**\
