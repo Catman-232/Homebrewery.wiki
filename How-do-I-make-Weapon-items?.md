@@ -1,3 +1,5 @@
+**Edit 2025/08/03 : This guide is going to be overhauled soon.**
+
 I'll make a proper guide out of this like the other item types eventually but if you can follow one of those, you should be able to intuit how to work these weapon param files.
 
 This is what the Template item params looks like
@@ -13,9 +15,9 @@ This is what the Template item params looks like
     "_brightness": 0.0,
     "_contrast": 1.0
   },
-  "drawsound": "Catman-Homebrewery-SFX-FryingPan-DrawSound",
-  "hitsound": "Catman-Homebrewery-SFX-FryingPan-HitSound",
-  "swingsound": "Catman-Homebrewery-SFX-FryingPan-SwingSound",
+  "_drawSound": "Catman-Homebrewery-SFX-FryingPan-DrawSound",
+  "_hitSound": "Catman-Homebrewery-SFX-FryingPan-HitSound",
+  "_swingSound": "Catman-Homebrewery-SFX-FryingPan-SwingSound",
   "_itemName": "This text is the Weapon's display name",
   "_itemDescription": "This text goes in the space beneath the Weapon's name"
 }
