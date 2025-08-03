@@ -1,7 +1,7 @@
 1. First things first, go to the mod's own **HomebreweryFiles > Mouth > Byrdle** folder\
 ![HomebreweryFiles Mouth Byrdle folder](../raw/main/User%20Manual%20Images/MakeBeak/01.png)
 
-2. Make a new folder and name it something smart like: ``'your username'_Beak_'name of the thing'``. Like in the screenshot here, and avoid using spaces or punctuation marks like apostrophes.\
+2. Make a new folder and name it something recognisable, and avoid using spaces or punctuation marks like apostrophes.\
 ![Making a new part folder](../raw/main/User%20Manual%20Images/MakeBeak/02.png)
 
 3. Put one or two PNG images in the folder, ideally 128px width by 128px height, since that seems to work out nicest in-game. Any resolution above 9x9px is allowed but aim to stick to this 1:1 aspect ratio for the best results.\
