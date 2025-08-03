@@ -5,7 +5,7 @@
 If you want your Mouth to be for every race (except Byrdle of course) then go into "HB_ALLRACES", otherwise go into the folder of the race you want to make it exclusive to.\
 *Note that the shape of the mouth mesh is different between the races, so a mouth made for all races will likely look strange on Kubolds especially!*
 
-2. Make a new folder and name it something smart like: ``'your username'_Mouth_'name of the thing'``. Like in the screenshot here, and avoid using spaces or punctuation marks like apostrophes.\
+2. Make a new folder and name it something recognisable, and avoid using spaces or punctuation marks like apostrophes.\
 ![Making a new part folder in HB_ALLRACES](../raw/main/User%20Manual%20Images/MakeMouth/02.png)
 
 3. Put two PNG images in the folder, ideally 128px width by 64px height, since that seems to work out nicest in-game. Any resolution above 9x9px is allowed but aim to stick to this 2:1 aspect ratio for the best results.
