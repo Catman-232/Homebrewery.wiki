@@ -4,7 +4,7 @@
 2. Paste the template item folder into **HomebreweryFiles > Dye**\
 ![HomebreweryFiles Dye folder, highlighting the placed template item folder](../raw/main/User%20Manual%20Images/MakeDye/02.png)\
 \
-Rename the folder to something smart like ``'your username'_Dye_'name of the thing'``\
+Rename the folder to something you can recognise and don't change it again!\
 ![Renaming the folder](../raw/main/User%20Manual%20Images/MakeDye/03.png)
 
 3. Inside the folder you will see **icon.png** and **param.txt**\
