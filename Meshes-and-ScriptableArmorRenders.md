@@ -213,7 +213,7 @@ Items using this should have a blendHelmValue of XX
 ![glasses01](../raw/main/User%20Manual%20Images/ModelRefs/glasses01.png)
 
 ### hood
-Was called ``hood01`` in 1.6.2b
+Was called ``hood01`` in 1.6.2b\
 ![hood01](../raw/main/User%20Manual%20Images/ModelRefs/hood01.png)\
 Items using this should have a blendHelmValue of 73.2
 
