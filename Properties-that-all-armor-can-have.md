@@ -25,3 +25,9 @@ This controls whether the character's dye colour is applied to the gear or not.
 Technically this is a nested object called a ``ColorAdjustShader_Profile``, which is comprised of four decimal values. They are the same properties that Dyes have in their equivalent property, since it is the same Class. These values are only used if the item is *not* dyable, the game applies these values like a Dye.
 
 This isn't that useful to us, Kiseff uses them in order to reuse textures with the shaders recolouring them based on the values. We have to supply individual textures per item anyway though so you might as well just recolour the PNG and probably get better results from that.
+
+Valid value ranges:
+- Hue: -360 to 360
+- Saturation: 0 to 2
+- Brightness: -1 to 1
+- Contrast: 0 to 2
