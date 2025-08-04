@@ -75,7 +75,7 @@ Thunderstore will name your content pack folder using your "team" name and the m
 If you actually read all that, you have my admiration, it was very difficult to focus on putting all of this into words without being either too vague or overwhelmingly descript.
 
 Now you can move on to the next parts:
-- How to configure your content pack mod package
+- [How to configure your content pack mod package](./How-to-configure-your-content-pack-mod-package)
 - How to make an item
 - How to make a character part
 - How to add a sound effect
