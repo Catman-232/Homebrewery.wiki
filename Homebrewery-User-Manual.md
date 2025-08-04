@@ -17,7 +17,7 @@ Special thanks to Stoingularity for going to the trouble of sorting out the vani
 * [How do I get the custom items?](#how-do-i-get-the-custom-items)
   - **[WARNING! DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!](#do-not-store-or-leave-mod-items-in-your-storage)**
 * [How do I make a content pack mod?](./How-do-I-make-a-content-pack-mod%3F)
-* [How do I make an item/part?](#how-do-i-make-an-itempart)
+* [What can I make?](#What-can-I-make)
 
 ## What does this mod even do?
 Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race's parts to every other race**, so you can use skins, eyes, mouths and hairs from the other races. I did try to make the mod copy all the kind of mesh parts but so far only Hair actually worked, but it is also subject to disjoint jank since the meshes are set at the height to fit the scale of the races they are for. I will try to fix this eventually.
@@ -64,27 +64,22 @@ I have also stocked him with the vanilla dyes, for convenience. You'll want one 
 >### DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!
 >The game does not do anything about items it cannot find in its item Dictionary, but seemingly those missing items still exist as junk data which can cause you to lose items when you try to put things into your storage boxes. This can happen if a mod item has its name changed, is removed from your installation, or you uninstall the mod entirely. So PLEASE don't store the mod items, you hardly need to bother when you can get them free, in unlimited quantity at any time from Skrit!
 
-## How do I make an item/part?
-As of writing this you can make the following things using Homebrewery:
-* [Capes](./How-do-I-make-a-Cape%3F)
-* [Chestpieces](./How-do-I-make-a-Chestpiece%3F)
-* [Helms](./How-do-I-make-a-Helm%3F)
-* [Leggings](./How-do-I-make-Leggings%3F)
-* [Shields](./How-do-I-make-a-Shield%3F)
-* [Dyes](./How-do-I-make-a-Dye%3F)
-* [Consumables](./How-do-I-make-Consumable-items%3F)
-* [Trade Items](./How-do-I-make-Trade-Item-items%3F)
-* [Eyes](./How-do-I-make-Eyes%3F)
-* [Mouths](./How-do-I-make-Mouths%3F)
-* [Byrdle Beak textures](./How-do-I-make-Byrdle-Beak-textures%3F)
-* [Skins](./How-do-I-make-Skins%3F)
+## What can I make?
+As of writing this you can make/import the following things using Homebrewery:
+* Gear: Capes, Chestpieces, Helms, Leggings, Shields, Weapons
+* Dyes
+* Consumables
+* Trade Items
+* Parts (Textures): Eyes, Mouths, Skins, Byrdle Beak textures (Works like Mouths)
+* MP3 files for sound effects: Consumable item onuse, unsheathing weapons, swinging weapons, hitting with weapons (If I can get it to work)
+* Hair meshes (via GLTF format GLB files)
+* Some gear model parts (via GLTF format GLB files) - so far we know how to get them to work for Helms (both kinds), Weapons, Capes, Shields, Collars & Shoulderpads (in Chestpieces)
 
-I have created a template item folder for each of the items the mod handles, you can find it in the mod's own HomebreweryFiles folder. Pictured is the manual install. *Check the How to Install sections for directions on how to get here, if you don't know!*\
+I have created a template item folder for the types of items the mod handles, you can find them in the HomebreweryFiles folder. (This will be in the ``BepInEx > config`` folder if you use the mod manager)\
 ![HomebreweryFiles folder, highlighting the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/01.png)\
-![Inside the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/02.png)\
-I will obviously be working on adding more to the list, and guides for each will be added here when they are implemented!
+![Inside the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/02.png)
 
-Here's some custom things I would like to investigate in the near to far future:
+Here's some other things I would like to investigate in the near or far future:
 * NPC Texture sets and model swaps as outfits you can ask them to change between
 * Extras for all of the mesh related character parts; ears, tails, horns etc
 * Custom races - very unlikely
