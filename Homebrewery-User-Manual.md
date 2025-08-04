@@ -16,8 +16,8 @@ Special thanks to Stoingularity for going to the trouble of sorting out the vani
 * [What does this mod even do?](#what-does-this-mod-even-do)
 * [How do I get the custom items?](#how-do-i-get-the-custom-items)
   - **[WARNING! DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!](#do-not-store-or-leave-mod-items-in-your-storage)**
-* [How do I make a content pack mod?](./How-do-I-make-a-content-pack-mod%3F)
 * [What can I make?](#What-can-I-make)
+* [How to make Anything](./How-to-make-Anything)
 
 ## What does this mod even do?
 Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race's parts to every other race**, so you can use skins, eyes, mouths and hairs from the other races. I did try to make the mod copy all the kind of mesh parts but so far only Hair actually worked, but it is also subject to disjoint jank since the meshes are set at the height to fit the scale of the races they are for. I will try to fix this eventually.
