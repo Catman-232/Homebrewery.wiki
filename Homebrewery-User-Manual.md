@@ -5,7 +5,9 @@
 Made through sheer force of will by Catman, with internal art content and some parts by Remedy (like that sweet logo up there), and inclusions of parts/items made by Saucy Goblin, Jaytwoster, Zoé, Cowpy, Kiruex and Descen.\
 *<sup>(and some totally serious programmer art parts/items by myself!)</sup>*
 
-Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, Stoingularity.
+Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, WolfKann, Kita.
+
+Special thanks to Stoingularity for going to the trouble of sorting out the vanilla hairs for each race's part sharing, among other mesh contributions!
 
 # Table of Contents:
 * [How to install with Thunderstore / r2Modman](./How-to-install-with-r2Modman-or-Thunderstore-Mod-Manager)
@@ -15,20 +17,7 @@ Also thanks to all of these cool duders for helping out in some way, shape or fo
 * [How do I get the custom items?](#how-do-i-get-the-custom-items)
   - **[WARNING! DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!](#do-not-store-or-leave-mod-items-in-your-storage)**
 * [How do I make a content pack mod?](./How-do-I-make-a-content-pack-mod%3F)
-  * [How do I make an item/part?](#how-do-i-make-an-itempart)
-  * [How do I make Mouths?](./How-do-I-make-Mouths%3F)
-  * [How do I make Byrdle Beak textures?](./How-do-I-make-Byrdle-Beak-textures%3F)
-  * [How do I make Eyes?](./How-do-I-make-Eyes%3F)
-  * [How do I make Skins?](./How-do-I-make-Skins%3F)
-  * [How do I make a Dye?](./How-do-I-make-a-Dye%3F)
-    - **[WARNING! Important Things to note about Custom Dyes!](./How-do-I-make-a-Dye%3F#important-things-to-note-about-custom-dyes)**
-  * [How do I make a Cape?](./How-do-I-make-a-Cape%3F)    
-  * [How do I make a Shield?](./How-do-I-make-a-Shield%3F)
-  * [How do I make a Helm?](./How-do-I-make-a-Helm%3F)
-  * [How do I make Leggings?](./How-do-I-make-Leggings%3F)
-  * [How do I make a Chestpiece?](./How-do-I-make-a-Chestpiece%3F)
-  * [How do I make Consumable items?](./How-do-I-make-Consumable-items%3F)
-  * [How do I make Trade Item items?](./How-do-I-make-Trade-Item-items%3F)
+* [How do I make an item/part?](#how-do-i-make-an-itempart)
 
 ## What does this mod even do?
 Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race's parts to every other race**, so you can use skins, eyes, mouths and hairs from the other races. I did try to make the mod copy all the kind of mesh parts but so far only Hair actually worked, but it is also subject to disjoint jank since the meshes are set at the height to fit the scale of the races they are for. I will try to fix this eventually.
@@ -95,11 +84,10 @@ I have created a template item folder for each of the items the mod handles, you
 ![Inside the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/02.png)\
 I will obviously be working on adding more to the list, and guides for each will be added here when they are implemented!
 
-Here's some custom things I would like to implement in the near to far future:
-* Weapon skins - clone an existing weapon for its stats and alter its physical appearance
+Here's some custom things I would like to investigate in the near to far future:
 * NPC Texture sets and model swaps as outfits you can ask them to change between
-* Extras for all of the mesh related character parts, hair, ears, tails, horns etc
-* Custom races
+* Extras for all of the mesh related character parts; ears, tails, horns etc
+* Custom races - very unlikely
 * Custom classes
 * Custom weapon types with their own animations
 * Custom skills with custom animations
