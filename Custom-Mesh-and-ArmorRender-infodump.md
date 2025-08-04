@@ -1,5 +1,3 @@
-This stuff is brand new even to me and since I implemented the couple things I put in with contributed models, the mod broke down and I spent two weeks fixing it. I don't really know how to structure the explanations for this at the moment so this will have to do so there's at least SOMETHING saying how to do it. This will get replaced by proper guide pages eventually, I'm just very scatterbrained and really want to get back to work on the programming again because there's still massive improvements to be made haha.
-
 So firstly, thanks to the efforts of Marioalexsan and ScottyFox, we now have a plugin that enables mods to import models into the game from file.\
 https://thunderstore.io/c/atlyss/p/Marioalexsan/AtlyssGLTF/ \
 This was sort of possible already with Unity Assetbundles but it's a pain in the ass to do all that work to make one and still need a mod to load them contextually, and I don't want to deal with Unity Editor and I don't expect the average artist to do all that either. So we have a code library that was built by some really smart duders to work with the glTF model format, I think a lot of Godot engine games use it, not sure. Regardless, it's pretty convenient since all you need to provide is a .glb file, which is possible to export from Blender!
@@ -14,6 +12,7 @@ Fields that are ScriptableArmorRender:
 - ``_chestRenderDisplay``
 - ``_robeSkirtRender``
 - ``_armCuffRender``
+- ``_hipMeshDisplay``
 - ``_helmRender``
 - ``_legPieceRender_01``, ``_02``, ``_03`` and ``_04``
 
@@ -56,6 +55,8 @@ To refer to it in a custom gear, you fill in the text string with the name of th
 So for example:\
 ``Catman-Homebrewery-ArmorRender-BunhostEars``\
 ``katzenjugen-Durendal_Eyes_And_Equipment-ArmorRender-Antennae``
+
+We haven't yet managed to produce working ScriptableArmorRenders except for helm ones, since helms are handled differently.
 
 Hair is Mesh type but I handle them more like ScriptableArmorRender, your file does not strictly require a model for all five races. The models present will be imported and added as a custom Hair for whatever races the models are named for (same way as shown for ScriptableArmorRender above). So you can make a Hair for just one or two races if you want. Just note that whatever is imported from the same file is named as the same Hair, you can make adjustments to the models to suit each race if you want to. Unfortunately Hair meshes need to be offset from the world origin point to about the height of each race, you can see this in the picture above which was a very simple mohawk. I'd reccomend importing that into Blender to use as reference for the positions and scale!
 
@@ -107,5 +108,3 @@ This will save these following settings with your ``.blend`` project file, so yo
 Uncheck Animation, then open the Data section and uncheck Shape Keys and Skinning, since you won't be using these aspects anyway and maybe there's no data of such in the scene regardless but it doesn't hurt to min-max this just in-case to keep the file size smaller. Then go into Material and set Materials to No Export.\
 ![image](https://github.com/user-attachments/assets/1e3a6282-d15b-46d1-9234-7cfaeb13071d)\
 Homebrewery doesn't need these Materials in the file since the game is setting them onto the models anyway, so embedded textures would be unused and be a potentially large waste of file space. **Your custom textures go with the custom items that use these custom meshes.**
-
-Hopefully that covers everything, if I missed something, feel free to complain to me about it on Discord. Sorry it's not very structured, this is just so much to cover, it's a bit overwhelming, and I'm hardly even done with investigating how to use this stuff myself anyway.
