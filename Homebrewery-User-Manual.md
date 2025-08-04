@@ -58,7 +58,7 @@ This opens a new shop screen for you to get unlimited custom items for free!\
 In the dialogue options next to his textbox you should see "next" and "previous" buttons you can now use to go through pages of the shop items rather than the previous bodge implementation of the huge scrolling list that didn't fit the UI at all.
 
 I have also stocked him with the vanilla dyes, for convenience. You'll want one of these in case you uninstall Homebrewery while you are still using a custom dye - proper explanation about that can be found in the dye guide.\
-![Free vanilla dyes in the shop](../raw/main/User%20Manual%20Images/HowToGetItems/04.png)
+![Free vanilla dyes in the shop](../raw/main/User%20Manual%20Images/HowToGetItems/05.png)
 
 > [!CAUTION]
 >### DO NOT STORE OR LEAVE MOD ITEMS IN YOUR STORAGE!
