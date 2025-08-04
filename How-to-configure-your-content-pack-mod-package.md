@@ -52,4 +52,4 @@ If you want to embed an image, it's practically the same thing: ``[Alt text for 
 The Changelog file is the same type of file as the Readme, but it is conventional to use it to list additions, changes etc. I recommend using a format like this one: https://keepachangelog.com/en/1.1.0/
 
 ---
-Now, on to the next part: How to upload to Thunderstore
+Now, on to the next part: [How to upload to Thunderstore](https://github.com/Catman-232/Homebrewery/wiki/How-to-upload-to-Thunderstore)
