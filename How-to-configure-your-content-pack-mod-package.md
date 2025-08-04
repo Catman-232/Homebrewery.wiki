@@ -49,7 +49,7 @@ If you want to use a formatted URL, it's just like it is in Discord: ``[The text
 
 If you want to embed an image, it's practically the same thing: ``[Alt text for the image](https://website.com/image.png)`` The text is used when the image doesn't load, I think screen readers also read that out too.
 
-The Changelog file is the same type of file as the Readme, but it is conventional to use it to list additions, changes etc. I reccomend using a format like this one: https://keepachangelog.com/en/1.1.0/
+The Changelog file is the same type of file as the Readme, but it is conventional to use it to list additions, changes etc. I recommend using a format like this one: https://keepachangelog.com/en/1.1.0/
 
 ---
 Now, on to the next part: How to upload to Thunderstore
