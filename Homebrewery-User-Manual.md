@@ -75,10 +75,6 @@ As of writing this you can make/import the following things using Homebrewery:
 * Hair meshes (via GLTF format GLB files)
 * Some gear model parts (via GLTF format GLB files) - so far we know how to get them to work for Helms (both kinds), Weapons, Capes, Shields, Collars & Shoulderpads (in Chestpieces)
 
-I have created a template item folder for the types of items the mod handles, you can find them in the HomebreweryFiles folder. (This will be in the ``BepInEx > config`` folder if you use the mod manager)\
-![HomebreweryFiles folder, highlighting the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/01.png)\
-![Inside the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/02.png)
-
 Here's some other things I would like to investigate in the near or far future:
 * NPC Texture sets and model swaps as outfits you can ask them to change between
 * Extras for all of the mesh related character parts; ears, tails, horns etc
