@@ -2,4 +2,11 @@
 How to:\
 [Make Anything](https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything) - 
 [Configure your content pack mod package](https://github.com/Catman-232/Homebrewery/wiki/How-to-configure-your-content-pack-mod-package) - 
-[Upload to Thunderstore](https://github.com/Catman-232/Homebrewery/wiki/How-to-upload-to-Thunderstore)
+[Upload to Thunderstore](https://github.com/Catman-232/Homebrewery/wiki/How-to-upload-to-Thunderstore)\
+Properties that:\
+[...all Items can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have)\
+[...only Dyes can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)\
+[...only Consumables can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)\
+[...all Armor can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have)\
+[...only Capes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have)\
+[...only Weapons can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)\
