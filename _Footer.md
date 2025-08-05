@@ -6,8 +6,8 @@ How to:\
 
 Properties that:\
 [...all Items can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have)\
-[...only Dyes can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)\
-[...only Consumables can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)\
+[...only Dyes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)\
+[...only Consumables have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)\
 [...all Armor can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have)\
 [...only Capes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have)\
-[...only Weapons can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)
+[...only Weapons have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)
