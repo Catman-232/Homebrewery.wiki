@@ -2,6 +2,8 @@
 
 I'll make a proper guide out of this like the other item types eventually but if you can follow one of those, you should be able to intuit how to work these weapon param files.
 
+A better technical breakdown of the properties can be found here: https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have
+
 This is what the Template item params looks like
 ```json
 {
@@ -43,8 +45,6 @@ Sounds from the pan just for examples sake.
   - ``0`` is ``Scepter``
 - ``Mind_Ranged_2H``
   - ``0`` is ``Magic Bell``
-
-If you don't set a _weaponProjectileSet when the weapon is supposed to fire something, it will just shoot nothing!
 
 _weaponProjectileSet values:
 - ``arrow``
