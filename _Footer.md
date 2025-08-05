@@ -9,4 +9,4 @@ Properties that:\
 [...only Consumables can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)\
 [...all Armor can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have)\
 [...only Capes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have)\
-[...only Weapons can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)\
+[...only Weapons can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)
