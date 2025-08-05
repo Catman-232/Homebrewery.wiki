@@ -81,7 +81,7 @@ Hitsound aliases:\
 
 Due to jank with how the game registers hits, the hitsounds do not currently play, but they are being imported! I need to figure out how to make them play clientsided when you actually do score a hit, since the server is the authority of whether you hit or not, which makes it hard to tell when to actually play the sounds when you are a client.
 
-Vanilla weaponMesh names:
+### Vanilla weaponMesh names:
 - ``_geistScythe_big``
 - ``_heavyWeapon_greatsword01``
 - ``_heavyWeapon_greatsword01_alt00``
