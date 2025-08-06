@@ -68,6 +68,12 @@ Searches for hair/fur dye effects like the two above and ends them immediately. 
 ### "chestbinded"
 Toggles the boobs on/off. Does not use Duration, Power or Interval.
 
+### "boobson"
+Toggles the boobs on. Does not use Duration, Power or Interval.
+
+### "boobsoff"
+Toggles the boobs off. Does not use Duration, Power or Interval.
+
 ### "flattened"
 Applies the flattened state to your character. Does not use Power or Interval.
 
