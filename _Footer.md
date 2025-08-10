@@ -2,7 +2,8 @@
 How to:\
 [Make Anything](https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything) - 
 [Configure your content pack mod package](https://github.com/Catman-232/Homebrewery/wiki/How-to-configure-your-content-pack-mod-package) - 
-[Upload to Thunderstore](https://github.com/Catman-232/Homebrewery/wiki/How-to-upload-to-Thunderstore)
+[Upload to Thunderstore](https://github.com/Catman-232/Homebrewery/wiki/How-to-upload-to-Thunderstore)\
+[Use the Texture Replacer](https://github.com/Catman-232/Homebrewery/wiki/How-to-use-HB's-Texture-Replacer)
 
 Properties that:\
 [...all Items can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have)\
