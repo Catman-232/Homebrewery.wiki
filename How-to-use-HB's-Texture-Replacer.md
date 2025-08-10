@@ -10,7 +10,7 @@ Doing it this way allows HB to turn added files' paths into the equivalent conta
 So for example, the file ``poonTex01_chest.png`` represents a Texture2D in this container path: ``_graphic/_mesh/00_player/player_meshes/_racemesh_poon``, likewise the folder tree contains all the folders to match that path.\
 ![Poon's folder and AssetStudio asset list](../raw/main/User%20Manual%20Images/TextureReplace/03.png)
 
-You can see these container paths (and export the vanilla textures) by using a program like AssetStudio, I have a guide for that here: https://github.com/Catman-232/Homebrewery/wiki/How-to-preview-and-export-the-game's-assets-(AssetStudio)
+You can see these container paths (and export the vanilla textures) by using a program like AssetStudio (as partly shown above), I have a guide for that here: https://github.com/Catman-232/Homebrewery/wiki/How-to-preview-and-export-the-game's-assets-(AssetStudio)
 
 So you'll likely have a zip you downloaded, and inside that zip will hopefully be the ``_graphic`` folder, and you can just drag it out of the zip on top of the existing one. If you have stuff in there already then it will ask if you want to overwrite it, presumably you do.\
 ![The zip and the folder](../raw/main/User%20Manual%20Images/TextureReplace/04.png)
