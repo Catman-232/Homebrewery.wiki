@@ -114,7 +114,7 @@ Valid Subcommands:
 Not much to say about this one, it just lets you manually invoke the nudge that normally happens when HB thinks you are stuck due to jumping three times consecutively while being considered grounded each time. So if you still got stuck somehow and it doesn't work when spamming jump, this might help you out.
 
 ---
-### call
+### call / phone
 ``/hb call [contact - string]``\
 ``/hb call`` (Opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
 ``/hb call enok`` (Starts a dialogue with Enok, if he's loaded in your game)\
