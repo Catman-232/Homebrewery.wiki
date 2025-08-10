@@ -1,0 +1,125 @@
+<sup>This page was up to date as of version 4.1.0</sup>\
+In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
+
+Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
+
+---
+### effect / effects / fx
+``/hb fx {effect - string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]``\
+``/hb fx gravity 30 0.1`` (Set your gravity very low for 30 seconds)\
+``/hb fx boobs 20 10 1`` (+10 to boobs each second for 20 seconds)\
+``/hb fx butt 10 25 10 true`` (Wait 10 seconds and then gain +25 to butt)\
+``/hb fx spin 5 99999`` (Spin excessively fast for 5 seconds)\
+``/hb fx knockback 0 999`` (Get sent flying)\
+This command creates and applies consumable effects, using the same system that HB's consumables use, so other HB users will see these effects too. It should work for everything in the [Consumable Effects List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List). You don't need to specify an interval for effects that can operate with one, HB will just uses a 1/60 interval to vaguely mimic a 60fps fixed rate anyway.
+
+---
+### scale / slider
+``/hb scale {slider - string} [endpoint, float] [duration, float: 1]``\
+``/hb scale butt 200 10`` (Scale the butt from its current value towards 200, taking 10 seconds)\
+``/hb scale boobs`` (Output what the current value is for the boobs)\
+This command calculates a power to create a character proportions consumable effect with that will take the specified amount of time to reach the desired value. If you don't specify an endpoint, it will just tell you what the current value is. If you don't specify a duration, it will default to 1 second. Specifying boobs when they are not actually toggled on will not turn them on, likewise with using torso when the boobs are toggled on will not turn them off. Try using ``/hb fx chestbinded``
+
+If your current slider value or the desired endpoint is outside of the range for the slider in your ``BepInEx/config/HBLimitCFGs/`` (``HB_*race*_YourLimits.cfg`` and ``HB_*race*_OthersLimits.cfg``), the command will not apply.
+
+Valid Slider names:
+- butt, ass
+- boobs, tits
+- torso, chest
+- belly, tummy
+- arms, biceps
+- muzzle, face
+- voice
+- head
+- height
+- width
+- depth
+- size (uses the HeightWidth consumable effect)
+
+---
+### look / eyes
+``/hb look [Eye State - string] [duration, float: 2]``\
+``/hb look up 5`` (Look up for 5 seconds)\
+``/hb look hurt 0`` (Look hurt indefinitely - until something interupts it like a jump attack)\
+Use this command to mess with your eye state, this uses the Consumable Effect system as well, so that other HB users should see your eyes change too. Using a duration of 0 will make it last forever, at least until something else forces them to a different state, which is only a few things like jump attacking. The names are the same as the aliases for custom eyes, with some extra short ones added. Technically neither parameter is mandatory, but it will complain at you for not specifying a state to use, and then do Center for 2 seconds, if the state isn't recognised it will use Center in that case as well. The default duration is 2 seconds, like the hotkeys do in the UIs where they work.
+
+Valid Eye State names:
+- center, centre, open, opened, o
+- shut, closed, c
+- left, l
+- right, r
+- up, u
+- down, d
+- pissed, angry, mad, p
+- hurt, oof, damage, damaged, h
+
+---
+### mouth
+``/hb mouth [duration, float: 2]``\
+As above, but for the mouth, there's only a closed and an open state for the mouth anyway so this command doesn't need any aliases, it will use the open state for 2 seconds if no parameters are given, or for the duration specified.
+
+---
+### camera / cam
+``/hb cam [subcommand - string] [duration, float : 1] [value1, float] [value2, float]``\
+``/hb cam`` (Toggles the CameraDX functionality on/off)\
+``/hb cam max 120`` (Sets your maximum zoom out value to 120)\
+``/hb cam minmax -10 120`` (Sets your minimum zoom in value to -10, and maximum zoom out value to 120)\
+This command controls the config values for the CameraDX feature added in 4.1.0, it vaguely mimics how Appearance+ handled the camera overriding, but has been optimised slightly, it is off by default and the values of the settings match the vanilla camera properties. If you use the command without a subcommand, it will just toggle the whole thing on or off. These commands update the config settings in the ``Homebrewery.cfg`` file.
+
+Valid Subcommands:
+- on : Turns CameraDX on
+- off : Turns CameraDX off
+- show : Turns on the AlwaysShowPlayer function, which means the player is never culled when the camera is close.
+- hide : Turns off the AlwaysShowPlayer function.
+- min : Followed by a value to set the minimum zoom value, which can be negative to put the camera in front of you like a binoculars effect. Using it without a value will just tell you the current value.
+- max : as above but for the maximum zoom out value.
+- minmax, zoom : combines the two above into one command, with min first then max.
+- reset : sets the value back to defaults - Min 0.6, Max 60, AlwaysShowPlayer False.
+
+---
+### food
+``/hb food [subcommand - string or value - float]``\
+``/hb food`` (Output what the current food value is)\
+``/hb cap 10`` (Set your food capacity to 10)\
+``/hb 2`` (Add 2 to your food value)\
+This command controls the config values for the consumables' silly food capacity system that still has no UI and I bet a lot of people have toggled on the bypass setting anyway. You can also use this command to simulate the value increasing or decreasing. If you use it without a subcommand, it will state what your current food level is. These commands update the config settings in the ``Homebrewery.cfg`` file.
+
+I feel like stating here that I do not care about food related kinks at all, I just noticed months ago when patching Use_Consumable() that I could make a custom error message pop-up and felt it was a funny excuse to have a whimsical food stat for consumables. If it's aided your roleplays, then I am glad, if it's annoyed you, then sorry. At least now it's even easier to configure it to your liking.
+
+Valid Subcommands:
+- rate : Followed by a value to set the "digestion" rate, if used without a value it will set itself to the default of 40 seconds, which roughly means -1 every in-game hour. Minimum of 1.
+- cap : Followed by a value to set the "capacity", if used without a value it will set itself to the default of 5. Minimum is 2, since the default food stat for consumables is 2, so it would be a bit of a problem lower than that.
+- bypass : Toggles BypassFoodCapacity on/off, this will make HB ignore the food level and capacity entirely.
+- *value* : Putting a value instead of a subcommand will add/subtract from your food level, but will still clamp to the range of 0 and capacity.
+
+---
+### blink
+``/hb blink [subcommand - string or value - float]``\
+``/hb blink`` (Toggles BlinkPatch on/off)\
+``/hb blink 25`` (Sets BlinkPercent to 25)\
+This command controls the config values for the BlinkPatch, which I wonder how many people even realise is a feature of Homebrewery at all. Have you ever noticed how the eyes switch to the closed state when doing that eye squish animation? That's because I made them do that, it bothered me that they didn't already, the vanilla code only uses the closed eyes when you sit-down, tap to block or are dead. 
+
+The default value for BlinkPercent used to be 87, which means it applies when the shapekey value for the eyes is above 87, but some people had not been noticing it working at all, which is why I added it as a config setting in the first place. Since adding this command and testing it, I tried a much lower value and realised I could hardly tell the difference until about 20, where it would look like they were closed too long, so I settled for 30.
+
+Valid Subcommands:
+- on : Turns BlinkPatch on.
+- off : Turns BlinkPatch off.
+- *value* : Sets the value for BlinkPercent, which changes the point where HB tells the eyes to use the closed state during the eye squish animation. Clamped to the range 1 to 99.
+- reset : Sets the value for BlinkPercent to the default of 30.
+
+---
+### unstuck / nudge
+``/hb nudge``\
+(Uses the nudge on you, like when you are stuck and jump three times)
+Not much to say about this one, it just lets you manually invoke the nudge that normally happens when HB thinks you are stuck due to jumping three times consecutively while being considered grounded each time. So if you still got stuck somehow and it doesn't work when spamming jump, this might help you out.
+
+---
+### call
+``/hb call [contact - string]``\
+``/hb call`` (Opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
+``/hb call enok`` (Starts a dialogue with Enok, if he's loaded in your game)\
+This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts (which also means in singleplayer) can still contact the Sanctum NPCs while outside of Sanctum. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map.
+
+For convenience I have added an alias for Torta the fisher, whose data name is actually ``_npc_fisher``, to be honest I had no idea his name was Torta before this. So you can use either "torta" or "fisher" to contact him.
+
+Similarly you can contact the Vanity Mirror (if you really want to do that instead of just using HB Phone's shortcut) by using "vanity mirror", "vanity" or "mirror" since its data name is actually ``_npc_vanityMirror``
