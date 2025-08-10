@@ -123,3 +123,22 @@ This command was fun to implement! You can type the name of an NPC and attempt t
 For convenience I have added an alias for Torta the fisher, whose data name is actually ``_npc_fisher``, to be honest I had no idea his name was Torta before this. So you can use either "torta" or "fisher" to contact him.
 
 Similarly you can contact the Vanity Mirror (if you really want to do that instead of just using HB Phone's shortcut) by using "vanity mirror", "vanity" or "mirror" since its data name is actually ``_npc_vanityMirror``
+
+---
+### wiki
+``/hb wiki [keyword - string]``\
+``/hb wiki`` (Opens the wiki's homepage)\
+``/hb commands`` (Opens this page!)\
+Using this command will open the wiki at a page related to the keyword you entered, or it will try to search the repo's wiki pages for the text you entered. If you don't write a keyword, it will just open the wiki's homepage.
+
+Valid Keywords (so far):
+- commands, cmd : Opens [Chat Commands](https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands)
+- effects, effect, fx : Opens [Consumable-Effects-List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List)
+- guide : Opens [How-to-make-Anything](https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything)
+- item, items : Opens [Properties-that-all-items-can-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have)
+- armor, armour, gear, clothes, clothing : Opens [Properties-that-all-armor-can-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have)
+- cape, capes : Opens [Properties-that-only-Capes-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have)
+- consumables, consumable, food : Opens [Properties-that-only-Consumables-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)
+- dye, dyes : Opens [Properties-that-only-Dyes-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)
+- weapon, weapons : Opens [Properties-that-only-Weapons-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)
+- *any other input* : HB will URLEncode the input, insert it into the Github Repo search URL, preconfigured for this Repo and Wiki pages, and open it.
