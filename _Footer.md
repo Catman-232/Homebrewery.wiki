@@ -5,7 +5,7 @@ How to:\
 [Upload to Thunderstore](https://github.com/Catman-232/Homebrewery/wiki/How-to-upload-to-Thunderstore)\
 [Use the Texture Replacer](https://github.com/Catman-232/Homebrewery/wiki/How-to-use-HB's-Texture-Replacer)
 
-Properties that:\
+Item Properties that:\
 [...all Items can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have)\
 [...only Dyes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)\
 [...only Consumables have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)\
