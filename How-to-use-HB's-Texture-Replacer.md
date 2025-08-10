@@ -15,7 +15,8 @@ You can see these container paths (and export the vanilla textures) by using a p
 So you'll likely have a zip you downloaded, and inside that zip will hopefully be the ``_graphic`` folder, and you can just drag it out of the zip on top of the existing one. If you have stuff in there already then it will ask if you want to overwrite it, presumably you do.\
 ![The zip and the folder](../raw/main/User%20Manual%20Images/TextureReplace/04.png)
 
-The following pics are reference for the containers of the races and the major NPCs, exported using AssetStudio from game version 82025.a2\
+The following pics are reference for the containers of the races and the major NPCs, exported using AssetStudio from game version 82025.a2
+
 Byrdle\
 ![Byrdle](../raw/main/User%20Manual%20Images/TextureReplace/byrdle.png)
 
