@@ -1,4 +1,8 @@
+<sup>This page was up to date as of version 4.1.0</sup>\
 [Shortcut back to Consumables "cond1name"](./How-do-I-make-Consumable-items%3F#cond1name)
+### "removeall" or "clearall" or "clear"
+Ends and removes all other effects immediately, same as if you die.
+
 ### "damage"
 Does a self-damage effect with the damage number particle. With a Duration setting, this will apply the Power amount per Interval. I think a negative Power here would just do nothing.
 
@@ -56,11 +60,17 @@ Effectively just a macro for sending "/clap" in chat. Does not use Duration, Pow
 ### "drunk"
 Applies a special stacking debuff that progressively gets worse with shaking and swaying the camera, changing your movement speed, pulsing the FOV, and increasing the chance that your attacks will miss. It's pretty awful imo haha. Each instance of the effect adds its own Power to the Drunk stat in the CondEffectManager, the same amount is removed when the instance wears off. I don't know what Interval would do for this effect.
 
+### "sober"
+Removes all drunk effects. Does not use Duration, Power or Interval.
+
 ### "rainbowhair"
 Applies a permanent* sliding Hue wheel effect to your hair. Does not use Duration, Power or Interval.
 
 ### "rainbowfur"
 Applies a permanent* sliding Hue wheel effect to your body and hair. Does not use Duration, Power or Interval.
+
+### "rainbowmisc"
+Applies a permanent* sliding Hue wheel effect to your misc thing. Does not use Duration, Power or Interval.
 
 ### "hairwash"
 Searches for hair/fur dye effects like the two above and ends them immediately. Does not use Duration, Power or Interval.
@@ -112,6 +122,9 @@ Alters your width, this applies to the X and Z axes of your character's Transfor
 
 ### "heightwidth"
 Alters your height and width simultaneously, this applies to all axes of your character's Transform, so you will scale proportionately. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
+
+### "depth"
+Alters your depth, this applies to the Z axis of your character's Transform (You only stretch deeper(?)). 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the **_Width_** values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
 
 ### "arms"
 Alters your arms size. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
