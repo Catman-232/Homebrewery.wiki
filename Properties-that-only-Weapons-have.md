@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.0.0</sup>\
+<sup>This page was up to date as of version 4.1.0</sup>\
 An item's ``param.txt`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -132,6 +132,14 @@ An example would be: ``Catman-Homebrewery-SFX-FryingPan-SwingSound``
 This property is where you define a sound effect for the weapon to play when you unsheath it. If this property is left blank, HB will assign the default sound effect from the weapon's type.
 
 An example would be: ``Catman-Homebrewery-SFX-FryingPan-DrawSound``
+
+---
+### _level
+```json
+"_level": 1,
+```
+*Integer (no decimal place allowed)*\
+This is the item level of the weapon, apparently enchantments scale on this. As you can expect, if your character is lower in level than the weapon is, you can't equip it. Minimum is 1, maximum is 24 (from Valdur Blade).
 
 ---
 ### _weaponDamage
