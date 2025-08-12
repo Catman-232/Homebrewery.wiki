@@ -142,3 +142,8 @@ Valid Keywords (so far):
 - dye, dyes : Opens [Properties-that-only-Dyes-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)
 - weapon, weapons : Opens [Properties-that-only-Weapons-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)
 - *any other input* : HB will URLEncode the input, insert it into the Github Repo search URL, preconfigured for this Repo and Wiki pages, and open it.
+
+---
+### xyz
+``/hb xyz``\
+Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
