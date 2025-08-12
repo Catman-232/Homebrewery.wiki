@@ -69,12 +69,13 @@ This command controls the config values for the CameraDX feature added in 4.1.0,
 Valid Subcommands:
 - on : Turns CameraDX on
 - off : Turns CameraDX off
-- show : Turns on the AlwaysShowPlayer function, which means the player is never culled when the camera is close.
-- hide : Turns off the AlwaysShowPlayer function.
+- cull, show, hide : Toggles the AlwaysShowPlayer function, which means the player is never culled when the camera is close.
+- fps, orbit, head : Toggles CameraOrbitsHead, which uses an alternate camera follow position that tries to better match where the head is even if your character scale is very high or low.
+- clip, collide : Toggles IgnoreCollision, which should prevent the camera from being pushed towards you when it would normally hit something.
 - min : Followed by a value to set the minimum zoom value, which can be negative to put the camera in front of you like a binoculars effect. Using it without a value will just tell you the current value.
-- max : as above but for the maximum zoom out value.
+- max : As above but for the maximum zoom out value.
 - minmax, zoom : combines the two above into one command, with min first then max.
-- reset : sets the value back to defaults - Min 0.6, Max 60, AlwaysShowPlayer False.
+- reset : Sets the value back to defaults - Min 0.6, Max 60, other options False.
 
 ---
 ### food
@@ -155,3 +156,5 @@ Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
 ``/hb mylimits imp boobs max 400`` (Sets the BoobsMax value in ``BepInEx > config > HBLimitCFGs > HB_Imp_YourLimits.cfg`` to be 400)\
 ``/hb mylimits kubold height 0.2 8`` (Sets the HeightMin and HeightMax values in ``BepInEx > config > HBLimitCFGs > HB_Kubold_YourLimits.cfg`` to be 0.2 and 8 respectively)\
 Damn this was complicated to put together... Use this command to edit the values in your proportions limits cfg files in-game. The HBLimitCFGs are what HB uses to prevent your proportions from getting deranged when using consumables, and the YourLimits ones are synced to other HB users in multiplayer to prevent potential size desyncing when you are under an effect that alters your proportions. They only apply to your characters, the limits for other player characters are in the OthersLimits files, however HB will use the OthersLimits as an overriding global limit. Which is to say, if your personal scale limits are larger than the others limits values, they still won't go outside those values.
+
+Slider names are the same as the ones for the Scale / Slider command. You know what the race names are, I hope, there are a few shortened aliases though like "bird", "rat", "gob"and "pon". Additionally, "me" will automatically grab your current race.
