@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.0.0</sup>\
+<sup>This page was up to date as of version 4.1.0</sup>\
 An item's ``param.txt`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -78,6 +78,14 @@ Used to set the strength of the effect, some effects do not use this property. E
 Used to set a specific interval for the tick rate of effects that last for a duration. The default is vaguely 1/60, so about every frame at 60fps, this is also the minimum. A value of 1 would be roughly once per second, although the effect may not tick as many times total as you expect it to. Effects that don't use duration also do not use this.
 
 ---
+### cond1delayed
+```json
+"cond1delayed": false,
+```
+*Boolean (true or false, no speechmarks)*\
+When set to true, HB won't apply the effect until it has counted up to the first tick of the interval rather than beginning the effect immediately.
+
+---
 ### cond2name
 ```json
 "cond2name": "",
@@ -108,6 +116,14 @@ Power of the second effect.
 ```
 *Float (decimal places allowed)*\
 Interval of the second effect.
+
+---
+### cond2delayed
+```json
+"cond2delayed": false,
+```
+*Boolean (true or false, no speechmarks)*\
+Delay property of the second effect.
 
 ---
 ### cond3name
@@ -142,6 +158,14 @@ Power of the third effect.
 Interval of the third effect.
 
 ---
+### cond3delayed
+```json
+"cond3delayed": false,
+```
+*Boolean (true or false, no speechmarks)*\
+Delay property of the third effect.
+
+---
 ### cond4name
 ```json
 "cond4name": "",
@@ -174,6 +198,14 @@ Power of the fourth effect.
 Interval of the fourth effect.
 
 ---
+### cond4delayed
+```json
+"cond4delayed": false,
+```
+*Boolean (true or false, no speechmarks)*\
+Delay property of the fourth effect.
+
+---
 ### cond5name
 ```json
 "cond5name": "",
@@ -204,3 +236,11 @@ Power of the fifth effect.
 ```
 *Float (decimal places allowed)*\
 Interval of the fifth effect.
+
+---
+### cond5delayed
+```json
+"cond5delayed": false,
+```
+*Boolean (true or false, no speechmarks)*\
+Delay property of the fifth effect.
