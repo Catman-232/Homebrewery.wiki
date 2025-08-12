@@ -1,5 +1,5 @@
 <sup>This page was up to date as of version 4.1.0</sup>\
-[Shortcut back to Consumables "cond1name"](./How-do-I-make-Consumable-items%3F#cond1name)
+[Shortcut back to Consumables "cond1name"](./Properties-that-only-Consumables-have#cond1name)
 ### "removeall" or "clearall" or "clear"
 Ends and removes all other effects immediately, same as if you die.
 
