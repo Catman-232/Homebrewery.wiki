@@ -151,7 +151,7 @@ Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
 
 ---
 ### testdye
-``/hb testdye [value1 - float]``\
+``/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]``\
 TBD.
 
 ---
