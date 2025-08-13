@@ -5,7 +5,7 @@ If you want your Skin to be for every race then go into "HB_ALLRACES", otherwise
 2. Make a new folder and name it something recognisable, and avoid using spaces or punctuation marks like apostrophes.\
 ![Making a new part folder inside the HB_ALLRACES folder](../raw/main/User%20Manual%20Images/MakeSkin/02.png)
 
-3. Put up to six PNG images in the folder, ideally 128px width by 128px height, since that seems to work out nicest in-game. Any resolution above 9x9px is allowed but aim to stick to this 1:1 aspect ratio for the best results.\
+3. Put up to six PNG images in the folder, ideally 128px width by 128px height, since that seems to work out nicest in-game. Aim to stick to this 1:1 aspect ratio for the best results.\
 \
 The six images must be named as follows:\
 "**body**" or "**chest**" or "**torso**"\
