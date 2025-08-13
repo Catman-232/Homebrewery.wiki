@@ -60,7 +60,7 @@ As above, but for the mouth, there's only a closed and an open state for the mou
 
 ---
 ### camera / cam
-``/hb cam [subcommand, string] [duration, float : 1] [value1, float] [value2, float]``\
+``/hb cam [subcommand, string] [value1, float] [value2, float]``\
 ``/hb cam`` (Toggles the CameraDX functionality on/off)\
 ``/hb cam max 120`` (Sets your maximum zoom out value to 120)\
 ``/hb cam minmax -10 120`` (Sets your minimum zoom in value to -10, and maximum zoom out value to 120)\
