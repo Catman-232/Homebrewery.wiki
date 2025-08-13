@@ -117,7 +117,7 @@ Not much to say about this one, it just lets you manually invoke the nudge that 
 ---
 ### call / phone
 ``/hb call [contact, string]``\
-``/hb call`` (Repeats the previous successfull call, or opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
+``/hb call`` (Repeats the previous successful call, or opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
 ``/hb call enok`` (Starts a dialogue with Enok, if he's loaded in your game)\
 This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts (which also means in singleplayer) can still contact the Sanctum NPCs while outside of Sanctum. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map.
 
