@@ -150,6 +150,11 @@ Valid Keywords (so far):
 Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
 
 ---
+### testdye
+``/hb testdye [value1 - float]``\
+TBD.
+
+---
 ### mylimits
 ``/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]``\
 ``/hb mylimits chang butt`` (Prints the values of ButtMin and ButtMax values from ``BepInEx > config > HBLimitCFGs > HB_Chang_YourLimits.cfg``)\
