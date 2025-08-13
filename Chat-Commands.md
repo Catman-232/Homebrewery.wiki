@@ -117,13 +117,15 @@ Not much to say about this one, it just lets you manually invoke the nudge that 
 ---
 ### call / phone
 ``/hb call [contact, string]``\
-``/hb call`` (Opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
+``/hb call`` (Repeats the previous successfull call, or opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
 ``/hb call enok`` (Starts a dialogue with Enok, if he's loaded in your game)\
 This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts (which also means in singleplayer) can still contact the Sanctum NPCs while outside of Sanctum. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map.
 
 For convenience I have added an alias for Torta the fisher, whose data name is actually ``_npc_fisher``, to be honest I had no idea his name was Torta before this. So you can use either "torta" or "fisher" to contact him.
 
 Similarly you can contact the Vanity Mirror (if you really want to do that instead of just using HB Phone's shortcut) by using "vanity mirror", "vanity" or "mirror" since its data name is actually ``_npc_vanityMirror``
+
+You can specifically call HB Phone or Based Department by using "hb" or "based" as the contact.
 
 ---
 ### wiki
@@ -152,7 +154,16 @@ Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
 ---
 ### testdye
 ``/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]``\
-TBD.
+``/hb testdye hue 200`` (Sets TEST Dye's Hue to 200)\
+``/hb testdye 200 1.2 0.1 0.9`` (Sets TEST Dye's properties to H:200, S:1.2, B:0.1, C:0.9)\
+Use this for a direct way to alter the values of TEST Dye instead of the hotkeys that only do it by steps. Without any subcommands, this will just print the current values.
+
+---
+### log
+``/hb log [subcommand, string or value, int]``\
+``/hb log 2`` (Sets LogLevel value to 2)\
+``/hb log cmd`` (Toggles the LogCommands setting)\
+This command is for altering the config values of LogLevel and LogCommands, if used without a subcommand it will print what the current log level is and what kind of logging it would cover.
 
 ---
 ### mylimits
