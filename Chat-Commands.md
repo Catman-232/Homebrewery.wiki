@@ -81,8 +81,8 @@ Valid Subcommands:
 ### food
 ``/hb food [subcommand, string or value, float]``\
 ``/hb food`` (Output what the current food value is)\
-``/hb cap 10`` (Set your food capacity to 10)\
-``/hb 2`` (Add 2 to your food value)\
+``/hb food cap 10`` (Set your food capacity to 10)\
+``/hb food 2`` (Add 2 to your food value)\
 This command controls the config values for the consumables' silly food capacity system that still has no UI and I bet a lot of people have toggled on the bypass setting anyway. You can also use this command to simulate the value increasing or decreasing. If you use it without a subcommand, it will state what your current food level is. These commands update the config settings in the ``Homebrewery.cfg`` file.
 
 I feel like stating here that I do not care about food related kinks at all, I just noticed months ago when patching Use_Consumable() that I could make a custom error message pop-up and felt it was a funny excuse to have a whimsical food stat for consumables. If it's aided your roleplays, then I am glad, if it's annoyed you, then sorry. At least now it's even easier to configure it to your liking.
