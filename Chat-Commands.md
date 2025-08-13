@@ -129,7 +129,7 @@ Similarly you can contact the Vanity Mirror (if you really want to do that inste
 ### wiki
 ``/hb wiki [keyword, string]``\
 ``/hb wiki`` (Opens the wiki's homepage)\
-``/hb commands`` (Opens this page!)\
+``/hb wiki cmd`` (Opens this page!)\
 Using this command will open the wiki at a page related to the keyword you entered, or it will try to search the repo's wiki pages for the text you entered. If you don't write a keyword, it will just open the wiki's homepage.
 
 Valid Keywords (so far):
