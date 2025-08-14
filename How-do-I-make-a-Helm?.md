@@ -1,3 +1,5 @@
+_**This guide could be considered out of date and needs a bit of a rewrite!**_
+
 1. First things first, go into Homebrewery's **HomebreweryFiles > Template** folder and Copy the **Template_HelmItem** folder\
 ![HomebreweryFiles Template folder, highlighting template item folder](../raw/main/User%20Manual%20Images/MakeHelm/01.png)
 
