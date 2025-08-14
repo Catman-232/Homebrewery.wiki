@@ -123,9 +123,8 @@ Valid Subcommands:
 
 ---
 ### unstuck / nudge
-``/hb nudge``\
+``/hb nudge`` (Uses the nudge on you, like when you are stuck and jump three times)\
 <sub>Details:</sub>\
-(Uses the nudge on you, like when you are stuck and jump three times)
 Not much to say about this one, it just lets you manually invoke the nudge that normally happens when HB thinks you are stuck due to jumping three times consecutively while being considered grounded each time. So if you still got stuck somehow and it doesn't work when spamming jump, this might help you out.
 
 ---
