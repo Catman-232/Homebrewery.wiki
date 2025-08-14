@@ -28,7 +28,7 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 ![maidArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/maidArmor_collar.png)
 
 ### mysticArmor_collar
-Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.\
+An improved UV unwrap variant is used by Homebrewery via AtlyssGLTF, thanks to Stoingularity.\
 ![mysticArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/mysticArmor_collar.png)
 
 ### thiefArmor_collar
@@ -36,7 +36,7 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 ![thiefArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/thiefArmor_collar.png)
 
 ### vikingArmor_collar
-Was called ``vikingArmor_collar`` in 1.6.2b. Might need a new picture.\
+Was removed in 72025.a4, has been aliased to ``_collar_00`` since they look almost indentical.\
 ![vikingArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_collar.png)
 
 ### warlockArmor_collar
