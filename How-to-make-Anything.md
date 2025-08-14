@@ -58,7 +58,7 @@ The Can of Whoop Ass Consumable's param file has the line ``"usesound": "Catman-
 
 ---
 ## The Template Folders
-Inside Homebrewery's own ``HomebreweryFiles``, which can be found inside ``BepInEx > config`` if mod manager installed, you can find an extra folder called ``Template``. This folder contains a prefab ThingFolder for each item you can make with HB (e.g. Capes, Chestpieces, Consumables, Dyes, Helms, Leggings, Shields, Trade Items, Weapons). You can copy and paste these to use as the basis of custom items you are making, they all contain a ``param.txt`` with examples of the properties each item type can have, as well as an ``icon.png``, and a filler texture for every model part for the gear items. The Chestpiece and Leggings templates feature edits of Kiseff's own UV map textures for body and legs.\
+Inside Homebrewery's own ``HomebreweryFiles``, you can find an extra folder called ``Template``. This folder contains a prefab ThingFolder for each item you can make with HB (e.g. Capes, Chestpieces, Consumables, Dyes, Helms, Leggings, Shields, Trade Items, Weapons). You can copy and paste these to use as the basis of custom items you are making, they all contain a ``param.txt`` with examples of the properties each item type can have, as well as an ``icon.png``, and a filler texture for every model part for the gear items. The Chestpiece and Leggings templates feature edits of Kiseff's own UV map textures for body and legs.\
 ![HomebreweryFiles folder, highlighting the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/01.png)
 ![Inside the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/02.png)
 
