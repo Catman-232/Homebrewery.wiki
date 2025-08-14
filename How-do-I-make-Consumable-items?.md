@@ -1,3 +1,5 @@
+_**This guide could be considered out of date and needs a bit of a rewrite!**_
+
 First go into the mod's own **HomebreweryFiles > Template** folder and Copy the **Template_ConsumableItem** folder\
 ![HomebreweryFiles Template folder, highlighting template item folder](../raw/main/User%20Manual%20Images/MakeCons/01.png)
 
