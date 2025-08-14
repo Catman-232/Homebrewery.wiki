@@ -1,4 +1,4 @@
-**Edit 2025/08/03 : This guide is going to be overhauled soon.**
+_**This guide could be considered out of date and needs a bit of a rewrite!**_
 
 I'll make a proper guide out of this like the other item types eventually but if you can follow one of those, you should be able to intuit how to work these weapon param files.
 
