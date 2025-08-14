@@ -1,3 +1,5 @@
+_**This guide could be considered out of date and needs a bit of a rewrite!**_
+
 1. First things first, go into Homebrewery's own **HomebreweryFiles > Template** folder and Copy the **Template_DyeItem** folder\
 ![HomebreweryFiles Template folder](../raw/main/User%20Manual%20Images/MakeDye/01.png)
 
