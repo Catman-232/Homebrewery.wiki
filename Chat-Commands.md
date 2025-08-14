@@ -12,6 +12,7 @@ Below are the commands with reference examples and a bit of technical explanatio
 ``/hb fx butt 10 25 10 true`` (Wait 10 seconds and then gain +25 to butt)\
 ``/hb fx spin 5 99999`` (Spin excessively fast for 5 seconds)\
 ``/hb fx knockback 0 999`` (Get sent flying)\
+<sub>Details:</sub>\
 This command creates and applies consumable effects, using the same system that HB's consumables use, so other HB users will see these effects too. It should work for everything in the [Consumable Effects List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List). You don't need to specify an interval for effects that can operate with one, HB will just uses a 1/60 interval to vaguely mimic a 60fps fixed rate anyway.
 
 ---
@@ -20,6 +21,7 @@ This command creates and applies consumable effects, using the same system that 
 <sub>Examples:</sub>\
 ``/hb scale butt 200 10`` (Scale the butt from its current value towards 200, taking 10 seconds)\
 ``/hb scale boobs`` (Output what the current value is for the boobs)\
+<sub>Details:</sub>\
 This command calculates a power to create a character proportions consumable effect with that will take the specified amount of time to reach the desired value. If you don't specify an endpoint, it will just tell you what the current value is. If you don't specify a duration, it will default to 1 second. Specifying boobs when they are not actually toggled on will not turn them on, likewise with using torso when the boobs are toggled on will not turn them off. Try using ``/hb fx chestbinded``
 
 If your current slider value or the desired endpoint is outside of the range for the slider in your ``BepInEx/config/HBLimitCFGs/`` (``HB_*race*_YourLimits.cfg`` and ``HB_*race*_OthersLimits.cfg``), the command will not apply.
@@ -44,6 +46,7 @@ Valid Slider names:
 <sub>Examples:</sub>\
 ``/hb look up 5`` (Look up for 5 seconds)\
 ``/hb look hurt 0`` (Look hurt indefinitely - until something interupts it like a jump attack)\
+<sub>Details:</sub>\
 Use this command to mess with your eye state, this uses the Consumable Effect system as well, so that other HB users should see your eyes change too. Using a duration of 0 will make it last forever, at least until something else forces them to a different state, which is only a few things like jump attacking. The names are the same as the aliases for custom eyes, with some extra short ones added. Technically neither parameter is mandatory, but it will complain at you for not specifying a state to use, and then do Center for 2 seconds, if the state isn't recognised it will use Center in that case as well. The default duration is 2 seconds, like the hotkeys do in the UIs where they work.
 
 Valid Eye State names:
@@ -59,6 +62,7 @@ Valid Eye State names:
 ---
 ### mouth
 ``/hb mouth [duration, float: 2]``\
+<sub>Details:</sub>\
 As above, but for the mouth, there's only a closed and an open state for the mouth anyway so this command doesn't need any aliases, it will use the open state for 2 seconds if no parameters are given, or for the duration specified.
 
 ---
@@ -68,6 +72,7 @@ As above, but for the mouth, there's only a closed and an open state for the mou
 ``/hb cam`` (Toggles the CameraDX functionality on/off)\
 ``/hb cam max 120`` (Sets your maximum zoom out value to 120)\
 ``/hb cam minmax -10 120`` (Sets your minimum zoom in value to -10, and maximum zoom out value to 120)\
+<sub>Details:</sub>\
 This command controls the config values for the CameraDX feature added in 4.1.0, it vaguely mimics how Appearance+ handled the camera overriding, but has been optimised slightly, it is off by default and the values of the settings match the vanilla camera properties. If you use the command without a subcommand, it will just toggle the whole thing on or off. These commands update the config settings in the ``Homebrewery.cfg`` file.
 
 Valid Subcommands:
@@ -88,6 +93,7 @@ Valid Subcommands:
 ``/hb food`` (Output what the current food value is)\
 ``/hb food cap 10`` (Set your food capacity to 10)\
 ``/hb food 2`` (Add 2 to your food value)\
+<sub>Details:</sub>\
 This command controls the config values for the consumables' silly food capacity system that still has no UI and I bet a lot of people have toggled on the bypass setting anyway. You can also use this command to simulate the value increasing or decreasing. If you use it without a subcommand, it will state what your current food level is. These commands update the config settings in the ``Homebrewery.cfg`` file.
 
 I feel like stating here that I do not care about food related kinks at all, I just noticed months ago when patching Use_Consumable() that I could make a custom error message pop-up and felt it was a funny excuse to have a whimsical food stat for consumables. If it's aided your roleplays, then I am glad, if it's annoyed you, then sorry. At least now it's even easier to configure it to your liking.
@@ -104,6 +110,7 @@ Valid Subcommands:
 <sub>Examples:</sub>\
 ``/hb blink`` (Toggles BlinkPatch on/off)\
 ``/hb blink 25`` (Sets BlinkPercent to 25)\
+<sub>Details:</sub>\
 This command controls the config values for the BlinkPatch, which I wonder how many people even realise is a feature of Homebrewery at all. Have you ever noticed how the eyes switch to the closed state when doing that eye squish animation? That's because I made them do that, it bothered me that they didn't already, the vanilla code only uses the closed eyes when you sit-down, tap to block or are dead. 
 
 The default value for BlinkPercent used to be 87, which means it applies when the shapekey value for the eyes is above 87, but some people had not been noticing it working at all, which is why I added it as a config setting in the first place. Since adding this command and testing it, I tried a much lower value and realised I could hardly tell the difference until about 20, where it would look like they were closed too long, so I settled for 30.
@@ -117,6 +124,7 @@ Valid Subcommands:
 ---
 ### unstuck / nudge
 ``/hb nudge``\
+<sub>Details:</sub>\
 (Uses the nudge on you, like when you are stuck and jump three times)
 Not much to say about this one, it just lets you manually invoke the nudge that normally happens when HB thinks you are stuck due to jumping three times consecutively while being considered grounded each time. So if you still got stuck somehow and it doesn't work when spamming jump, this might help you out.
 
@@ -126,6 +134,7 @@ Not much to say about this one, it just lets you manually invoke the nudge that 
 <sub>Examples:</sub>\
 ``/hb call`` (Repeats the previous successful call, or opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
 ``/hb call enok`` (Starts a dialogue with Enok, if he's loaded in your game)\
+<sub>Details:</sub>\
 This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts (which also means in singleplayer) can still contact the Sanctum NPCs while outside of Sanctum. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map.
 
 For convenience I have added an alias for Torta the fisher, whose data name is actually ``_npc_fisher``, to be honest I had no idea his name was Torta before this. So you can use either "torta" or "fisher" to contact him.
@@ -140,6 +149,7 @@ You can specifically call HB Phone or Based Department by using "hb" or "based" 
 <sub>Examples:</sub>\
 ``/hb wiki`` (Opens the wiki's homepage)\
 ``/hb wiki cmd`` (Opens this page!)\
+<sub>Details:</sub>\
 Using this command will open the wiki at a page related to the keyword you entered, or it will try to search the repo's wiki pages for the text you entered. If you don't write a keyword, it will just open the wiki's homepage.
 
 Valid Keywords (so far):
@@ -157,6 +167,7 @@ Valid Keywords (so far):
 ---
 ### xyz
 ``/hb xyz``\
+<sub>Details:</sub>\
 Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
 
 ---
@@ -165,6 +176,7 @@ Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
 <sub>Examples:</sub>\
 ``/hb testdye hue 200`` (Sets TEST Dye's Hue to 200)\
 ``/hb testdye 200 1.2 0.1 0.9`` (Sets TEST Dye's properties to H:200, S:1.2, B:0.1, C:0.9)\
+<sub>Details:</sub>\
 Use this for a direct way to alter the values of TEST Dye instead of the hotkeys that only do it by steps. Without any subcommands, this will just print the current values.
 
 ---
@@ -173,6 +185,7 @@ Use this for a direct way to alter the values of TEST Dye instead of the hotkeys
 <sub>Examples:</sub>\
 ``/hb log 2`` (Sets LogLevel value to 2)\
 ``/hb log cmd`` (Toggles the LogCommands setting)\
+<sub>Details:</sub>\
 This command is for altering the config values of LogLevel and LogCommands, if used without a subcommand it will print what the current log level is and what kind of logging it would cover.
 
 ---
@@ -182,6 +195,7 @@ This command is for altering the config values of LogLevel and LogCommands, if u
 ``/hb mylimits chang butt`` (Prints the values of ButtMin and ButtMax values from ``BepInEx > config > HBLimitCFGs > HB_Chang_YourLimits.cfg``)\
 ``/hb mylimits imp boobs max 400`` (Sets the BoobsMax value in ``BepInEx > config > HBLimitCFGs > HB_Imp_YourLimits.cfg`` to be 400)\
 ``/hb mylimits kubold height 0.2 8`` (Sets the HeightMin and HeightMax values in ``BepInEx > config > HBLimitCFGs > HB_Kubold_YourLimits.cfg`` to be 0.2 and 8 respectively)\
+<sub>Details:</sub>\
 Damn this was complicated to put together... Use this command to edit the values in your proportions limits cfg files in-game. The HBLimitCFGs are what HB uses to prevent your proportions from getting deranged when using consumables, and the YourLimits ones are synced to other HB users in multiplayer to prevent potential size desyncing when you are under an effect that alters your proportions. They only apply to your characters, the limits for other player characters are in the OthersLimits files, however HB will use the OthersLimits as an overriding global limit. Which is to say, if your personal scale limits are larger than the others limits values, they still won't go outside those values.
 
 Slider names are the same as the ones for the Scale / Slider command. You know what the race names are, I hope, there are a few shortened aliases though like "bird", "rat", "gob" and "pon". Additionally, "me" will automatically grab your current race.
