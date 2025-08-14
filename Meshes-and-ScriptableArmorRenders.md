@@ -24,7 +24,7 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ![_collar_ballCollar](../raw/main/User%20Manual%20Images/ModelRefs/_collar_ballCollar.png)
 
 ### maidArmor_collar
-Was removed in 72025.a4.\
+Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.\
 ![maidArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/maidArmor_collar.png)
 
 ### mysticArmor_collar
