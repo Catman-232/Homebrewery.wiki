@@ -6,6 +6,7 @@ Below are the commands with reference examples and a bit of technical explanatio
 ---
 ### effect / effects / fx
 ``/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]``\
+<sub>Examples:</sub>\
 ``/hb fx gravity 30 0.1`` (Set your gravity very low for 30 seconds)\
 ``/hb fx boobs 20 10 1`` (+10 to boobs each second for 20 seconds)\
 ``/hb fx butt 10 25 10 true`` (Wait 10 seconds and then gain +25 to butt)\
@@ -16,6 +17,7 @@ This command creates and applies consumable effects, using the same system that 
 ---
 ### scale / slider
 ``/hb scale {slider, string} [endpoint, float] [duration, float: 1]``\
+<sub>Examples:</sub>\
 ``/hb scale butt 200 10`` (Scale the butt from its current value towards 200, taking 10 seconds)\
 ``/hb scale boobs`` (Output what the current value is for the boobs)\
 This command calculates a power to create a character proportions consumable effect with that will take the specified amount of time to reach the desired value. If you don't specify an endpoint, it will just tell you what the current value is. If you don't specify a duration, it will default to 1 second. Specifying boobs when they are not actually toggled on will not turn them on, likewise with using torso when the boobs are toggled on will not turn them off. Try using ``/hb fx chestbinded``
@@ -39,6 +41,7 @@ Valid Slider names:
 ---
 ### look / eyes
 ``/hb look [Eye State, string] [duration, float: 2]``\
+<sub>Examples:</sub>\
 ``/hb look up 5`` (Look up for 5 seconds)\
 ``/hb look hurt 0`` (Look hurt indefinitely - until something interupts it like a jump attack)\
 Use this command to mess with your eye state, this uses the Consumable Effect system as well, so that other HB users should see your eyes change too. Using a duration of 0 will make it last forever, at least until something else forces them to a different state, which is only a few things like jump attacking. The names are the same as the aliases for custom eyes, with some extra short ones added. Technically neither parameter is mandatory, but it will complain at you for not specifying a state to use, and then do Center for 2 seconds, if the state isn't recognised it will use Center in that case as well. The default duration is 2 seconds, like the hotkeys do in the UIs where they work.
@@ -61,6 +64,7 @@ As above, but for the mouth, there's only a closed and an open state for the mou
 ---
 ### camera / cam
 ``/hb cam [subcommand, string] [value1, float] [value2, float]``\
+<sub>Examples:</sub>\
 ``/hb cam`` (Toggles the CameraDX functionality on/off)\
 ``/hb cam max 120`` (Sets your maximum zoom out value to 120)\
 ``/hb cam minmax -10 120`` (Sets your minimum zoom in value to -10, and maximum zoom out value to 120)\
@@ -80,6 +84,7 @@ Valid Subcommands:
 ---
 ### food
 ``/hb food [subcommand, string or value, float]``\
+<sub>Examples:</sub>\
 ``/hb food`` (Output what the current food value is)\
 ``/hb food cap 10`` (Set your food capacity to 10)\
 ``/hb food 2`` (Add 2 to your food value)\
@@ -96,6 +101,7 @@ Valid Subcommands:
 ---
 ### blink
 ``/hb blink [subcommand, string or value, float]``\
+<sub>Examples:</sub>\
 ``/hb blink`` (Toggles BlinkPatch on/off)\
 ``/hb blink 25`` (Sets BlinkPercent to 25)\
 This command controls the config values for the BlinkPatch, which I wonder how many people even realise is a feature of Homebrewery at all. Have you ever noticed how the eyes switch to the closed state when doing that eye squish animation? That's because I made them do that, it bothered me that they didn't already, the vanilla code only uses the closed eyes when you sit-down, tap to block or are dead. 
@@ -117,6 +123,7 @@ Not much to say about this one, it just lets you manually invoke the nudge that 
 ---
 ### call / phone
 ``/hb call [contact, string]``\
+<sub>Examples:</sub>\
 ``/hb call`` (Repeats the previous successful call, or opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
 ``/hb call enok`` (Starts a dialogue with Enok, if he's loaded in your game)\
 This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts (which also means in singleplayer) can still contact the Sanctum NPCs while outside of Sanctum. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map.
@@ -130,6 +137,7 @@ You can specifically call HB Phone or Based Department by using "hb" or "based" 
 ---
 ### wiki
 ``/hb wiki [keyword, string]``\
+<sub>Examples:</sub>\
 ``/hb wiki`` (Opens the wiki's homepage)\
 ``/hb wiki cmd`` (Opens this page!)\
 Using this command will open the wiki at a page related to the keyword you entered, or it will try to search the repo's wiki pages for the text you entered. If you don't write a keyword, it will just open the wiki's homepage.
@@ -154,6 +162,7 @@ Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
 ---
 ### testdye
 ``/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]``\
+<sub>Examples:</sub>\
 ``/hb testdye hue 200`` (Sets TEST Dye's Hue to 200)\
 ``/hb testdye 200 1.2 0.1 0.9`` (Sets TEST Dye's properties to H:200, S:1.2, B:0.1, C:0.9)\
 Use this for a direct way to alter the values of TEST Dye instead of the hotkeys that only do it by steps. Without any subcommands, this will just print the current values.
@@ -161,6 +170,7 @@ Use this for a direct way to alter the values of TEST Dye instead of the hotkeys
 ---
 ### log
 ``/hb log [subcommand, string or value, int]``\
+<sub>Examples:</sub>\
 ``/hb log 2`` (Sets LogLevel value to 2)\
 ``/hb log cmd`` (Toggles the LogCommands setting)\
 This command is for altering the config values of LogLevel and LogCommands, if used without a subcommand it will print what the current log level is and what kind of logging it would cover.
@@ -168,6 +178,7 @@ This command is for altering the config values of LogLevel and LogCommands, if u
 ---
 ### mylimits
 ``/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]``\
+<sub>Examples:</sub>\
 ``/hb mylimits chang butt`` (Prints the values of ButtMin and ButtMax values from ``BepInEx > config > HBLimitCFGs > HB_Chang_YourLimits.cfg``)\
 ``/hb mylimits imp boobs max 400`` (Sets the BoobsMax value in ``BepInEx > config > HBLimitCFGs > HB_Imp_YourLimits.cfg`` to be 400)\
 ``/hb mylimits kubold height 0.2 8`` (Sets the HeightMin and HeightMax values in ``BepInEx > config > HBLimitCFGs > HB_Kubold_YourLimits.cfg`` to be 0.2 and 8 respectively)\
