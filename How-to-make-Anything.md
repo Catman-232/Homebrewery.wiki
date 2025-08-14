@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.0.0</sup>
+<sup>This page was up to date as of version 4.1.0</sup>
 
 *Anything? That's a bit vague!*
 
