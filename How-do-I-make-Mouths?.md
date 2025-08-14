@@ -1,3 +1,5 @@
+_**This guide could be considered out of date and needs a bit of a rewrite!**_
+
 1. First things first, go to the mod's own **HomebreweryFiles > Mouth** folder\
 ![HomebreweryFiles Mouth folder](../raw/main/User%20Manual%20Images/MakeMouth/01.png)\
 ~~You'll notice that there is no Byrdle folder here, because they actually don't have mouths at all, since they have the beak meshes instead, they don't need mouth textures.~~ ***Except now you can make beak texture options anyway using the mouth textures! See the Beak textures page for details!***\
