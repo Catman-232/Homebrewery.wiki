@@ -1,3 +1,5 @@
+_**This guide could be considered out of date and needs a bit of a rewrite!**_
+
 1. First things first, go into the mod's own **HomebreweryFiles > Template** folder and Copy the **Template_TradeItemItem** folder\
 ![HomebreweryFiles Template folder, highlighting template item folder](../raw/main/User%20Manual%20Images/MakeTrade/01.png)
 
