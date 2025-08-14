@@ -1,30 +1,3 @@
-The documentation is lagging behind already, this info will make it to the relevant pages eventually.
-
-WeaponTypes were refactored a bit and renamed. Within each of these there is an array called ``_weaponAnimSlots`` that holds objects (WeaponAnimationSlot) representing the animation sets, the property on the weapons that determines which one in the array they use is the integer ``_weaponHoldClipIndex``. Listed here are the names of the WeaponTypes, and the index with the weaponNameTag from inside their WeaponAnimationSlot object.
-- ``Unarmed``
-  - ``0`` is ``Unarmed`` (No shit!)
-- ``Dexterity_Melee_2H``
-  - ``0`` is ``Fist Weapons``
-- ``Strength_Melee_1H``
-  - ``0`` is ``Sword``
-  - ``1`` is ``Mace``
-- ``Strength_Melee_2H``
-  - ``0`` is ``Hammer``
-  - ``1`` is ``Great Weapon``
-  - ``2`` is ``Polearm``
-- ``Dexterity_Ranged_2H``
-  - ``0`` is ``Bow``
-  - ``1`` is ``Shotgun``
-- ``Mind_Ranged_1H``
-  - ``0`` is ``Scepter``
-- ``Mind_Ranged_2H``
-  - ``0`` is ``Magic Bell``
-So to be clear, you still need the ``weaponType`` property as before, but you also need ``_weaponHoldClipIndex`` (Integer), like so:
-```C#
-"weaponType": "Dexterity_Melee_2H",
-"_weaponHoldClipIndex": 0,
-```
-
 The Bow WeaponProjectileSets have been replaced with "Arrow" ones:
 - ``arrow``
 - ``arrow_nature``
@@ -49,9 +22,9 @@ Missing Weapon Meshes (removed or renamed, I don't know):
 Here's a big suck, it seems that some gear Meshes and ArmorRenders have actually been removed!
 Meshes that didn't turn up in their Dictionary when loading:
 - ``maidArmor_collar``
-- ``thiefArmor_collar``
-- ``vikingArmor_collar``
-- ``warlockArmor_collar``
+- ``thiefArmor_collar`` - reimported
+- ``vikingArmor_collar`` - reimported
+- ``warlockArmor_collar`` - reimported
 
 ArmorRenders seem to have been condensed and maybe need reinvestigating, I'm almost glad I never got around to doing so for custom model importing since it would likely be broken right now anyway.
 
