@@ -1,3 +1,5 @@
+_**This guide could be considered out of date and needs a bit of a rewrite!**_
+
 1. First things first, go to the mod's own **HomebreweryFiles > Skin** folder\
 ![Inside HomebreweryFiles Skin folder](../raw/main/User%20Manual%20Images/MakeSkin/01.png)\
 If you want your Skin to be for every race then go into "HB_ALLRACES", otherwise go into the folder of the race you want to make it exclusive to.
