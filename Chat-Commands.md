@@ -13,7 +13,7 @@ Below are the commands with reference examples and a bit of technical explanatio
 ``/hb fx spin 5 99999`` (Spin excessively fast for 5 seconds)\
 ``/hb fx knockback 0 999`` (Get sent flying)\
 <sub>Details:</sub>\
-This command creates and applies consumable effects, using the same system that HB's consumables use, so other HB users will see these effects too. It should work for everything in the [Consumable Effects List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List). You don't need to specify an interval for effects that can operate with one, HB will just uses a 1/60 interval to vaguely mimic a 60fps fixed rate anyway.
+This command creates and applies consumable effects, using the same system that HB's consumables use, so other HB users will see these effects too. It should work for everything in the [Consumable Effects List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List). You don't need to specify an interval for effects that can operate with one, HB will just use the default 1/60 interval to vaguely mimic a 60fps fixed rate anyway.
 
 ---
 ### scale / slider
