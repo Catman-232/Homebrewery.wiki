@@ -1,3 +1,5 @@
+_**This guide could be considered out of date and needs a bit of a rewrite!**_
+
 1. First things first, go to the mod's own **HomebreweryFiles > Mouth > Byrdle** folder\
 ![HomebreweryFiles Mouth Byrdle folder](../raw/main/User%20Manual%20Images/MakeBeak/01.png)
 
