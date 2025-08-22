@@ -95,7 +95,7 @@ Valid values:
 - ``"scepter(ele_shadow)_alt00"``
 - ``"scepter(ele_water)_00"``
 - ``"scepter(ele_water)_01"``
-- ``"slmDiveBaton"``
+- ``"slmDivaBaton"``
 - ``"scepter(wizscepter)"``
 - ``"bell_coldgeist"``
 - ``"bell_colossusTone"``
