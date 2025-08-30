@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.0.0</sup>\
+<sup>This page was up to date as of version 4.2.0</sup>\
 This guide will cover things that are also on [Thunderstore's wiki.](https://wiki.thunderstore.io/)
 
 Thunderstore mods are uploaded as ``zip`` files containing four metadata files, plus whatever the mod's content is. It is <ins>**mandatory**</ins> that it is a ``zip`` file, it <ins>**cannot**</ins> be one of those fancy alternatives like ``7z`` or ``rar`` because those require specific programs to be handled, r2Modman uses your operating system's innate ability to handle ``zip`` files in order to install mods. 
@@ -24,6 +24,9 @@ If you want to make sure your file is correct, use [Thunderstore's manifest vali
 
 ### name
 Must remain the same between updates, as this is part of the identifier for the mod. If you change the name and upload the package, it will become a separate mod! You **cannot** have spaces in the name, use underscores instead, Thunderstore will replace them with spaces on the mod's page. You shouldn't put your username or "team" name into the mod name, as it will be redundant - Thunderstore will name the mod package as ``TeamName-ModName-Version``, and the mod manager will install it as ``TeamName-ModName``. That resulting folder name is what HB consider's the mod's name internally.
+
+### author
+This is not actually a property that Thunderstore uses, rather this is the equivalent to a TeamName that r2Modman will use when you import a mod locally. **However, Homebrewery will use this combined with the name in order to create the mod identifier string, which will take precedence over the folder name, if possible.**
 
 ### version_number
 Must be in that three numbers separated by periods format which represents a count of Major . Minor . Patch updates. It is conventional to set one to 0 if you have increased the one to its left. (E.g. 1.2.13 becomes 1.3.0). When you want to update the mod, you need this version number to be at least 1 Patch higher than the current version. You obviously cannot submit a lower version or the same version. It doesn't matter what version number you start with, 0.0.1 is fine, and is good for representing something that is work in progress.
