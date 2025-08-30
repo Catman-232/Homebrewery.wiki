@@ -7,7 +7,7 @@ The four metadata files are ``manifest.json``, ``icon.png``, ``README.md`` and `
 
 ---
 # manifest.json
-This is what the content of this file typically looks like. All of these properties are mandatory to be here except "author" which isn't actually used at all, but might be worth adding anyway since it stays in the file when the mod is installed. Your Thunderstore "team" name may not end up being the same, this property has nothing to do with that at all.
+This is what the content of this file typically looks like. All of these properties are mandatory to be here except "author" which isn't actually used by Thunderstore, but Homebrewery will still try to grab it if it's there. Your Thunderstore "team" name may not end up being the same as it, since this property has nothing to do with that at all.
 ```json
 {
   "name": "ExamplePack",
