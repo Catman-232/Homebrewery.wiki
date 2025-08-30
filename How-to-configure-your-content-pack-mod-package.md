@@ -7,7 +7,7 @@ The four metadata files are ``manifest.json``, ``icon.png``, ``README.md`` and `
 
 ---
 # manifest.json
-This is what the content of this file typically looks like. All of these properties are mandatory to be here except "author" which isn't actually used by Thunderstore, but Homebrewery will still try to grab it if it's there. Your Thunderstore "team" name may not end up being the same as it, since this property has nothing to do with that at all.
+This is what the content of this file typically looks like. All of these properties are mandatory to be here except "author" which isn't actually used by Thunderstore, your Thunderstore "team" name may not end up being the same as it, since this property has nothing to do with that at all.
 ```json
 {
   "name": "ExamplePack",
@@ -26,7 +26,7 @@ If you want to make sure your file is correct, use [Thunderstore's manifest vali
 Must remain the same between updates, as this is part of the identifier for the mod. If you change the name and upload the package, it will become a separate mod! You **cannot** have spaces in the name, use underscores instead, Thunderstore will replace them with spaces on the mod's page. You shouldn't put your username or "team" name into the mod name, as it will be redundant - Thunderstore will name the mod package as ``TeamName-ModName-Version``, and the mod manager will install it as ``TeamName-ModName``. That resulting folder name is what HB consider's the mod's name internally.
 
 ### author
-This is not actually a property that Thunderstore uses, rather this is the equivalent to a TeamName that r2Modman will use when you import a mod locally. **However, Homebrewery will use this combined with the name in order to create the mod identifier string, which will take precedence over the folder name, if possible.**
+This is not actually a property that Thunderstore uses, rather this is the equivalent to a TeamName that r2Modman will use when you import a mod locally.
 
 ### version_number
 Must be in that three numbers separated by periods format which represents a count of Major . Minor . Patch updates. It is conventional to set one to 0 if you have increased the one to its left. (E.g. 1.2.13 becomes 1.3.0). When you want to update the mod, you need this version number to be at least 1 Patch higher than the current version. You obviously cannot submit a lower version or the same version. It doesn't matter what version number you start with, 0.0.1 is fine, and is good for representing something that is work in progress.
