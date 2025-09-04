@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.1.0</sup>\
+<sup>This page was up to date as of version 4.3.2</sup>\
 In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
 
 Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
@@ -84,7 +84,25 @@ Valid Subcommands:
 - min : Followed by a value to set the minimum zoom value, which can be negative to put the camera in front of you like a binoculars effect. Using it without a value will just tell you the current value.
 - max : As above but for the maximum zoom out value.
 - minmax, zoom : combines the two above into one command, with min first then max.
-- reset : Sets the value back to defaults - Min 0.6, Max 60, other options False.
+- step : Followed by a value to set the amount the camera moves when using the scroll wheel to zoom.
+- speed : Followed by a value to set the speed the camera moves when using a controller Dpad to zoom.
+- far, farclip, farclipplane : Using this subcommand without a value will toggle whether the far clipping plane distance is being overridden by a config value or not. Followed by a value it will set the distance, minimum is set to 10 since any closer than that and you risk not being able to see the entire game. Value is 10000 by default. The vanilla setting in the options for this is the Render Distance one.
+- reset : Sets the value back to defaults - Min 0.6, Max 60, Step 35.5, Speed 65.5, other options False.
+- offset : This command lets you change the ranges of the camera position sliders in the Options menu. Without an argument this prints the current settings. The valid arguments are:
+  - up : Followed by a value to set the maximum Vertical offset.
+  - down : Followed by a value to set the minimum Vertical offset.
+  - left : Followed by a value to set the minimum Horizontal offset.
+  - right : Followed by a value to set the maximum Horizontal offset.
+  - reset : Sets the four properties to their default values - Up: 0.15, Down: -0.1, Left: -0.25, Right: 0.25.
+- key, keys, bind : Without an argument this toggles whether the extra zoom keys are on or off. The valid arguments are:
+  - in : Followed by the case sensitive string name of a KeyCode to set the extra key for zooming in.
+  - out : Followed by the case sensitive string name of a KeyCode to set the extra key for zooming out.
+  - step : Toggles whether the extra keys work like the scrollwheel or the controller Dpad, by default it's the Dpad style.
+  - reset: Sets the keybinds to be the defaults of PageDown for zoom in and PageUp for zoom out.
+
+Here's a list of the KeyCodes, I cannot guarantee all of them will actually work.\
+https://docs.unity3d.com/ScriptReference/KeyCode.html#:~:text=Properties  
+(Scroll down to the heading "Properties" if it doesn't automatically)
 
 ---
 ### food
@@ -198,3 +216,33 @@ This command is for altering the config values of LogLevel and LogCommands, if u
 Damn this was complicated to put together... Use this command to edit the values in your proportions limits cfg files in-game. The HBLimitCFGs are what HB uses to prevent your proportions from getting deranged when using consumables, and the YourLimits ones are synced to other HB users in multiplayer to prevent potential size desyncing when you are under an effect that alters your proportions. They only apply to your characters, the limits for other player characters are in the OthersLimits files, however HB will use the OthersLimits as an overriding global limit. Which is to say, if your personal scale limits are larger than the others limits values, they still won't go outside those values.
 
 Slider names are the same as the ones for the Scale / Slider command. You know what the race names are, I hope, there are a few shortened aliases though like "bird", "rat", "gob" and "pon". Additionally, "me" will automatically grab your current race.
+
+---
+### fog
+``/hb fog`` (Toggles the fog on/off)\
+<sub>Details:</sub>\
+Use this to force the fog completely off, it looks pretty weird.
+
+---
+### show
+``/hb show [item name, string]``\
+<sub>Examples:</sub>\
+``/hb show five`` (Will show off the Five Hundred Cigarettes item, assuming the partial matcher didn't find something else first!)\
+``/hb show`` (If something was shown previously, this will reshow it)\
+<sub>Details:</sub>\
+This command lets you use the emote that shows off an item, the one that happens when you fish up something. Kiseff had posted about this being added as an inventory item content menu option but for some reason it's not in the release. The method takes the name of an item, it can be any item, you don't need to have it. I am using the same partial name matcher code that I wrote for the enchant cost item property that weapons have, which means that vanilla item names are Case Sensitive, but custom item names aren't. The previously shown off item is remembered so that you don't have to type it out again, you can just use the command without any item name and it will reuse that previous item.
+
+---
+### fc / freecam
+``/hb fc [subcommand, string] [value, float]``\
+<sub>Examples:</sub>\
+``/hb fc`` (Toggles freecam)\
+``/hb fc lock`` (Toggles lock mode, or turns on freecam with lock mode on)\
+``/hb fc speed 40`` (Sets the freecam movement speed to 40)\
+<sub>Details:</sub>\
+This command lets you use a freecam implementation I put together, and it doesn't involve the character flying around. You can toggle locking the camera in place and allowing your character to move. You can also toggle the movement to be world aligned rather than camera direction based. The controls are the same as the movement controls, with jump being up and dash being down. You can also use the zoom inputs to move the camera forward and backwards at a quarter of the movement speed.
+
+Valid Subcommands:
+- lock : Toggles the camera movement to be locked and the character movement to be unlocked. If freecam is not on, this subcommand will turn on freecam and toggle this setting at the same time.
+- axis : Toggles whether the camera moves relative to the world orientation or the camera's direction. By default it is the camera direction, which is to say moving forward goes in the direction the camera is facing in even if you point it up or down.
+- speed : Followed by a value to set the movement speed of the camera flight. Default is 40, which matches the base movement speed of players. Minimum is 1.
