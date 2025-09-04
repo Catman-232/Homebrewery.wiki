@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.1.0</sup>\
+<sup>This page was up to date as of version 4.3.2</sup>\
 An item's ``param.txt`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -34,6 +34,14 @@ This acts like a negative heal when consuming the item, it drains your health di
 ```
 *Float (decimal places allowed)*\
 This property allows you to set how long it takes for the Consumable to be possible to use again, the default of 7 seconds was what Bunbags had when I implemented it. The minimum is 1 second, anything lower is raised to 1 second.
+
+---
+### _infiniteUses
+```json
+"_infiniteUses": false,
+```
+*Boolean (true or false, no speechmarks)*\
+This property being true will make the consumable not get consumed when using it.
 
 ---
 ### usesound
