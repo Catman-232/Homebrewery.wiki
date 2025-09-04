@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.1.0</sup>\
+<sup>This page was up to date as of version 4.3.2</sup>\
 [Shortcut back to Consumables "cond1name"](./Properties-that-only-Consumables-have#cond1name)
 ### "removeall" or "clearall" or "clear"
 Ends and removes all other effects immediately, same as if you die.
@@ -24,7 +24,7 @@ Alters your movement speed. Low or negative values will stop you from being able
 ### "jump" or "superjump"
 Alters your jump strength. Low or negative values will probably stop you from being able to jump. I don't know what an Interval would do for this effect. This effect is Safe Zone Only. Like "speed" above, this will probably be problematic for your game if you set it too high.
 
-### "invisible"
+### "hide" or "invis" or "invisible"
 Sets you to the invisible state like Mist Veil does. Does not use Power or Interval. This effect is Safe Zone Only.
 
 ### "sit" or "sitdown"
