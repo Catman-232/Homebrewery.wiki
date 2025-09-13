@@ -61,7 +61,7 @@ When True, the helm will hide the character's misc parts (Like Poon's horns).
 "_blendHelmValue": 0,
 ```
 *Float (decimal places allowed)*
-A value from 0 to 100 that overrides the shapekey value of the Byrdle's back of head feather spiky bits. 100 is completely flattened. The meshes and armorrenders list shows the values the game's own items are using with the meshes.
+A value from 0 to 100 that does a different thing per race. It overrides the shapekey value of the Byrdle's back of head feather spiky bits, which they have a slider for. 100 is completely flattened. It also kinda does the same thing for Kubolds, the spikes on the back of their head become more blunt the closer the setting is to 100. The meshes and armorrenders list shows the values the game's own items are using with the meshes.
 
 ---
 ### _noFlip
