@@ -1,7 +1,7 @@
 <sup>This page was up to date as of version 4.3.0</sup>\
 This guide will cover things that are also on [Thunderstore's wiki.](https://wiki.thunderstore.io/)
 
-Thunderstore mods are uploaded as ``zip`` files containing four metadata files, plus whatever the mod's content is. It is <ins>**mandatory**</ins> that it is a ``zip`` file, it <ins>**cannot**</ins> be one of those fancy alternatives like ``7z`` or ``rar`` because those require specific programs to be handled, r2Modman uses your operating system's innate ability to handle ``zip`` files in order to install mods. 
+Thunderstore mods are uploaded as ``zip`` files containing four metadata files, plus whatever the mod's content is, which will be inside the ``plugins`` folder, your ``HomebreweryFiles`` should be inside this folder. It is <ins>**mandatory**</ins> that it is a ``zip`` file, it <ins>**cannot**</ins> be one of those fancy alternatives like ``7z`` or ``rar`` because those require specific programs to be handled, r2Modman uses your operating system's innate ability to handle ``zip`` files in order to install mods. 
 
 The four metadata files are ``manifest.json``, ``icon.png``, ``README.md`` and ``CHANGELOG.md``. The Changelog file is optional but reccomended so people can know what has even been changed/added in an update.
 
