@@ -41,7 +41,7 @@ Inside of the Type folders (or Race folders) is where you put folders representi
 
 The Bunhost Ears Helm's param file has the line ``"_helmRender": "Catman-Homebrewery-ArmorRender-BunhostEars",``. This naming convention states the name of the content pack folder, the type of thing it is, and the name of the thing's folder. Indeed, Homebrewery (referred to by its alias ``Catman-Homebrewery``) contains the ``ArmorRender`` folder, and inside it is a ``BunhostEars`` folder (containing the glb file for the model).
 
-The Can of Whoop Ass Consumable's param file has the line ``"usesound": "Catman-Homebrewery-SFX-MeteorSmash-UseSound",``. This is the same naming convention as above except that things in the ``SFX`` folder can contain more than one file, so you have to specify which one. For Consumables there's only a single valid one anyway (use), but weapons can have three (draw, swing, hit). This will be detailed on a dedicated SFX page.
+The Can of Whoop Ass Consumable's param file has the line ``"usesound": "Catman-Homebrewery-SFX-MeteorSmash-UseSound",``. This is the same naming convention as above except that things in the ``SFX`` folder can contain more than one file, so you have to specify which one by its file name.
 
 > [!CAUTION]
 >**ThingFolder names should ideally not be changed!**\
