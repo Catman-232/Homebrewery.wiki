@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.3.2</sup>\
+<sup>This page was up to date as of version 4.5.7</sup>\
 In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
 
 Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
@@ -246,3 +246,25 @@ Valid Subcommands:
 - lock : Toggles the camera movement to be locked and the character movement to be unlocked. If freecam is not on, this subcommand will turn on freecam and toggle this setting at the same time.
 - axis : Toggles whether the camera moves relative to the world orientation or the camera's direction. By default it is the camera direction, which is to say moving forward goes in the direction the camera is facing in even if you point it up or down.
 - speed : Followed by a value to set the movement speed of the camera flight. Default is 40, which matches the base movement speed of players. Minimum is 1.
+
+---
+### time
+``/hb time [subcommand, string or float]``\
+<sub>Examples:</sub>\
+``/hb time stop`` (Stops the day/night cycle)\
+``/hb time day`` (Sets the time to midday)\
+``/hb time 9pm`` (Sets the time to 9pm)\
+``/hb time 19`` (Sets the time to 7pm)\
+<sub>Details:</sub>\
+This command lets you mess with the day/night cycle, it can only be used as a server host or in singleplayer since the time of day property is handled serverside.
+
+Valid Subcommands:
+- stop : Stops time by setting the cycle speed to 0.
+- go : Resumes time by setting the cycle speed back to normal.
+- morning : Sets the time to 6am.
+- day : Sets the time to 12pm.
+- evening : Sets the time to 8pm.
+- night : Sets the time to 0/12am.
+- A value suffixed with "am" : HB will try to parse the value to a time within 1 to 12 inclusive and use it to set the time E.g. "4am".
+- A value suffixed with "pm" : As above but for PM times E.g. "6pm".
+- A value on its own : HB will try to parse the value to a time within 1 to 24 inclusive, and convert it from 24 Hour to 12 Hour E.g. "22" => 10pm.
