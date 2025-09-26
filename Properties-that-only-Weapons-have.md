@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.1.0</sup>\
+<sup>This page was up to date as of version 4.5.7</sup>\
 An item's ``param.txt`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -197,7 +197,35 @@ Valid values:
 "_chance": 0.0,
 ```
 *Float (decimal places allowed)*\
-This property specified the odds of the condition effect applying on hit. If a valid condition is added to the weapon, the value's minimum is 0.001 (0.1%). The maximum is 0.12 (12%) which matches the odds of the Golemfist Katars applying Gash on hit.
+This property specifies the odds of the condition effect applying on hit. If a valid condition is added to the weapon, the value's minimum is 0.001 (0.1%). The maximums are mostly 0.12 (12%) but Burn and Cold have a higher maximum of 0.2 (20%).
+
+---
+### _bonusPower
+```json
+"_bonusPower": 0,
+```
+*Integer (no decimal place allowed)*\
+This property buffs or debuffs the damage of the effect, minimum is -3. Maximums are determined by the effect, not all of them can actually be above 0, since this is intending to mimic the vanilla weapons.
+- ``"Gash"`` : 0
+- ``"Hex"`` : 0
+- ``"Brittle"`` : 0
+- ``"Burn"`` : 3
+- ``"Cold"`` : 7
+- ``"Poison"`` : 5
+
+---
+### _bonusDuration
+```json
+"_bonusDuration": 0,
+```
+*Integer (no decimal place allowed)*\
+This property buffs or debuffs the length (in seconds) of the effect, minimum is -3. Maximums are determined by the effect, Gash can't actually be above 0, since this is intending to mimic the vanilla weapons.
+- ``"Gash"`` : 0
+- ``"Hex"`` : 5
+- ``"Brittle"`` : 7
+- ``"Burn"`` : 2
+- ``"Cold"`` : 2
+- ``"Poison"`` : 2
 
 ---
 ### _trailColor1
@@ -254,6 +282,15 @@ The default is the Rock, like the Iron weapons use.
 Sets how many of the ``_enchantCostItem`` it takes to enchant the weapon. If the item is left to be the default (Rock), this will be set to 5. Otherwise the value is 1, and this is the minimum value too.
 
 ---
+### _vendorCost
+```json
+"_vendorCost": 1,
+```
+*Integer (no decimal place allowed)*\
+Sets the value of the item, which the game multiplies by 3 to determine the monetary cost for enchanting the item, this does not affect the buy price of the item. Maximum is 2300.
+
+---
+
 ### _statStruct
 ```json
 "_statStruct": {
