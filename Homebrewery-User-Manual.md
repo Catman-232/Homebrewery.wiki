@@ -2,10 +2,10 @@
 
 ![Homebrewery's Logo](../raw/main/icon.png)\
 "*And you may ask yourself - 'How do I work this?'*"\
-Made through sheer force of will by Catman, with internal art content and some parts by Remedy (like that sweet logo up there), and inclusions of parts/items made by Saucy Goblin, Jaytwoster, Zoé, Cowpy, Kiruex and Descen.\
+Made through sheer force of will by Catman, with internal art content and some parts by Remedy (like that sweet logo up there), and inclusions of parts/items made by Saucy Goblin, Jaytwoster, Zoé, Cowpy, Kiruex, Descen, WolfKann and WilsonHough.\
 *<sup>(and some totally serious programmer art parts/items by myself!)</sup>*
 
-Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, WolfKann, Kita.
+Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, Kita.
 
 Special thanks to Stoingularity for going to the trouble of sorting out the vanilla hairs for each race's part sharing, among other mesh contributions!
 
