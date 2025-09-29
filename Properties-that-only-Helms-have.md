@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.3.2</sup>\
+<sup>This page was up to date as of version 4.5.13</sup>\
 An item's ``param.txthb`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -70,3 +70,11 @@ A value from 0 to 100 that does a different thing per race. It overrides the sha
 ```
 *Boolean (true or false, no speechmarks)*\
 When True, this custom property will make HB check if a player wearing the helm has the left handed toggle on (which mirrors the whole character) and then flip the helm to unmirror it.
+
+---
+### _hideHair
+```json
+"_hideHair": false,
+```
+*Boolean (true or false, no speechmarks)*\
+When True, this custom property will make HB disable the hair renderer for the wearer, effectively hiding their hair. This used to be a vanilla property but was removed for some reason, I don't think my implementation has much in common with Kiseff's though.
