@@ -32,7 +32,7 @@ Valid value ranges:
 *String*\
 This property is where you define either a vanilla or custom Mesh for the Weapon. It must be the name of a Mesh, such as the ones here: [Vanilla Weaponmesh Names](https://github.com/Catman-232/Homebrewery/wiki/How-do-I-make-Weapon-items%3F#vanilla-weaponmesh-names) (There are too many weapons to cover so this link is to the other weapon creation guide where I had dumped the list of names)
 
-A custom Mesh example would be: ``Catman-Homebrewery-Mesh-FryingPan``
+A custom Mesh example would be: ``Catman-Homebrewery-Mesh-FryingPan``\
 You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-Mesh-FryingPan``
 
 ---
@@ -112,7 +112,7 @@ Valid values:
 *String*\
 This property is where you define a sound effect for the weapon to play when you hit something with it (and deal damage). This is quite tricky to actually implement since only the server actually knows you hit something, and what weapon you hit something with, so _**currently these do not play**_. They are still imported and set up for being used however.
 
-An example would be: ``Catman-Homebrewery-SFX-FryingPan-HitSound``
+An example would be: ``Catman-Homebrewery-SFX-FryingPan-HitSound``\
 You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-SFX-FryingPan-HitSound``
 
 ---
@@ -123,7 +123,7 @@ You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#loc
 *String*\
 This property is where you define a sound effect for the weapon to play when you swing it. If this property is left blank, HB will assign the default sound effect from the weapon's type.
 
-An example would be: ``Catman-Homebrewery-SFX-FryingPan-SwingSound``
+An example would be: ``Catman-Homebrewery-SFX-FryingPan-SwingSound``\
 You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-SFX-FryingPan-SwingSound``
 
 ---
@@ -134,7 +134,7 @@ You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#loc
 *String*\
 This property is where you define a sound effect for the weapon to play when you unsheath it. If this property is left blank, HB will assign the default sound effect from the weapon's type.
 
-An example would be: ``Catman-Homebrewery-SFX-FryingPan-DrawSound``
+An example would be: ``Catman-Homebrewery-SFX-FryingPan-DrawSound``\
 You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-SFX-FryingPan-DrawSound``
 
 ---
