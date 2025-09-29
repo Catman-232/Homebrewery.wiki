@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.3.2</sup>\
+<sup>This page was up to date as of version 4.5.13</sup>\
 An item's ``param.txthb`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -51,7 +51,8 @@ This property being true will make the consumable not get consumed when using it
 *String*\
 This property is where you define a sound effect for the Consumable to play when using it.
 
-A custom SFX example would be: ``Catman-Homebrewery-SFX-MeteorSmash-UseSound``
+A custom SFX example would be: ``Catman-Homebrewery-SFX-MeteorSmash-UseSound``\
+You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-SFX-MeteorSmash-UseSound``
 
 ---
 ### cond1name
