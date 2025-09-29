@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.5.7</sup>\
+<sup>This page was up to date as of version 4.5.13</sup>\
 An item's ``param.txthb`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -33,6 +33,7 @@ Valid value ranges:
 This property is where you define either a vanilla or custom Mesh for the Weapon. It must be the name of a Mesh, such as the ones here: [Vanilla Weaponmesh Names](https://github.com/Catman-232/Homebrewery/wiki/How-do-I-make-Weapon-items%3F#vanilla-weaponmesh-names) (There are too many weapons to cover so this link is to the other weapon creation guide where I had dumped the list of names)
 
 A custom Mesh example would be: ``Catman-Homebrewery-Mesh-FryingPan``
+You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-Mesh-FryingPan``
 
 ---
 ### weaponType
@@ -109,9 +110,10 @@ Valid values:
 "_hitSound": "",
 ```
 *String*\
-This property is where you define a sound effect for the weapon to play when you hit something with it (and deal damage). This is quite tricky to actually implement since only the server actually knows you hit something, and what weapon you hit something with, so currently these do not play. They are still imported and set up for being used however.
+This property is where you define a sound effect for the weapon to play when you hit something with it (and deal damage). This is quite tricky to actually implement since only the server actually knows you hit something, and what weapon you hit something with, so _**currently these do not play**_. They are still imported and set up for being used however.
 
 An example would be: ``Catman-Homebrewery-SFX-FryingPan-HitSound``
+You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-SFX-FryingPan-HitSound``
 
 ---
 ### _swingSound
@@ -122,6 +124,7 @@ An example would be: ``Catman-Homebrewery-SFX-FryingPan-HitSound``
 This property is where you define a sound effect for the weapon to play when you swing it. If this property is left blank, HB will assign the default sound effect from the weapon's type.
 
 An example would be: ``Catman-Homebrewery-SFX-FryingPan-SwingSound``
+You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-SFX-FryingPan-SwingSound``
 
 ---
 ### _drawSound
@@ -132,6 +135,7 @@ An example would be: ``Catman-Homebrewery-SFX-FryingPan-SwingSound``
 This property is where you define a sound effect for the weapon to play when you unsheath it. If this property is left blank, HB will assign the default sound effect from the weapon's type.
 
 An example would be: ``Catman-Homebrewery-SFX-FryingPan-DrawSound``
+You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-SFX-FryingPan-DrawSound``
 
 ---
 ### _level
@@ -269,9 +273,10 @@ Valid values:
 *String*\
 This property lets you define an item the game will use as the material cost for enchanting the weapon, you can use vanilla items here by their *display name*. If there isn't an exact match, HB will attempt to partially match via checking all item's *object names* to find anything that starts with the text, and if it finds anything it will take the first match. A warning will be logged if there is more than one match.
 
-A value like ``"Scrap Metal"`` might be fine until someone else makes an item in a pack also named that, to prevent it from potentially picking the wrong one, you can be more specific by adding the content pack folder's name to the string like ``"Scrap Metal-Catman-Homebrewery"``
+A value like ``"Scrap Metal"`` might be fine until someone else makes an item in a pack also named that, to prevent it from potentially picking the wrong one, you can be more specific by adding the content pack folder's name to the string like ``"Scrap Metal-Catman-Homebrewery"``\
+You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``Scrap Metal-#local#``
 
-The default is the Rock, like the Iron weapons use.
+The default is the Rock, like the Iron weapons use. You can use an empty string to make the item have no cost item.
 
 ---
 ### _enchantCostAmount
