@@ -277,7 +277,7 @@ Valid Subcommands:
 ``/hb jiggle boobs inert`` (Prints the invert setting value for boobs)\
 ``/hb jiggle boobs inert 0.5`` (Sets the inert value for boobs to 0.5)\
 <sub>Details:</sub>\
-This command lets you customise the DynamicBone properties responsible for the jiggle physics on Players. Hopefully they will set properly when using this command since there are hundreds of the DynamicBone Particles to have to update every time!
+This command lets you customise the DynamicBone properties responsible for the jiggle physics on Players. Hopefully they will set properly when using this command since there are hundreds of the DynamicBone Particles to have to update every time! The value range for these properties is 0 to 1.
 
 Valid Part Names:
 - ``ass``, ``butt``
