@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.5.7</sup>\
+<sup>This page was up to date as of version 4.6.2</sup>\
 In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
 
 Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
@@ -268,3 +268,26 @@ Valid Subcommands:
 - A value suffixed with "am" : HB will try to parse the value to a time within 1 to 12 inclusive and use it to set the time E.g. "4am".
 - A value suffixed with "pm" : As above but for PM times E.g. "6pm".
 - A value on its own : HB will try to parse the value to a time within 1 to 24 inclusive, and convert it from 24 Hour to 12 Hour E.g. "22" => 10pm.
+
+---
+### jiggle
+``/hb jiggle [part, string] [property, string] [value, float]``\
+<sub>Examples:</sub>\
+``/hb jiggle boobs`` (Prints the value of each of the four properties)\
+``/hb jiggle boobs inert`` (Prints the invert setting value for boobs)\
+``/hb jiggle boobs inert 0.5`` (Sets the inert value for boobs to 0.5)\
+<sub>Details:</sub>\
+This command lets you customise the DynamicBone properties responsible for the jiggle physics on Players. Hopefully they will set properly when using this command since there are hundreds of the DynamicBone Particles to have to update every time!
+
+Valid Part Names:
+- ``ass``, ``butt``
+- ``belly``, ``tummy``
+- ``boob``, ``boobs``, ``tits``, ``breasts``
+- ``ear``, ``ears``
+- ``tail``
+
+Property Names:
+- ``S``, ``stiff``, ``stiffness``
+- ``E``, ``elast``, ``elasticity``
+- ``D``, ``damp``, ``dampen``, ``damping``, ``dampening``
+- ``I``, ``in``, ``inert``, ``inertia``
