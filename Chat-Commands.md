@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.6.2</sup>\
+<sup>This page was up to date as of version 4.6.13</sup>\
 In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
 
 Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
@@ -26,7 +26,9 @@ This command calculates a power to create a character proportions consumable eff
 
 If your current slider value or the desired endpoint is outside of the range for the slider in your ``BepInEx/config/HBLimitCFGs/`` (``HB_*race*_YourLimits.cfg`` and ``HB_*race*_OthersLimits.cfg``), the command will not apply.
 
-Valid Slider names:
+You can use ``/hb scale save`` to prompt HB to collect up the current values on each of the valid sliders for this command and set them into the character's save file, kinda like submitting an appearance with the Vanity Mirror.
+
+Valid Subcommands:
 - butt, ass
 - boobs, tits
 - torso, chest
@@ -38,7 +40,8 @@ Valid Slider names:
 - height
 - width
 - depth
-- size (uses the HeightWidth consumable effect)
+- size (uses the HeightWidthDepth consumable effect)
+- save
 
 ---
 ### look / eyes
