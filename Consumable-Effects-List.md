@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.3.2</sup>\
+<sup>This page was up to date as of version 4.6.3</sup>\
 [Shortcut back to Consumables "cond1name"](./Properties-that-only-Consumables-have#cond1name)
 ### "removeall" or "clearall" or "clear"
 Ends and removes all other effects immediately, same as if you die.
@@ -85,7 +85,8 @@ Toggles the boobs on. Does not use Duration, Power or Interval.
 Toggles the boobs off. Does not use Duration, Power or Interval.
 
 ### "flattened"
-Applies the flattened state to your character. Does not use Power or Interval.
+Applies the flattened state to your character. Does not use Power or Interval.\
+**Currently disabled due to Kiseff removing the code it was operating with!**
 
 ### "knockback"
 Hits your character in a random generally upwards direction, does not deal damage. Power scales the force of the hit, but it caps at something like 80 I think. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you. Hopefully. Does not use Duration or Interval.
@@ -114,14 +115,23 @@ Alters your butt size. 0 duration will apply the Power in one tick only. Interva
 ### "belly" or "muffintop"
 Alters your belly size. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
 
-### "height" , "elongate"
+### "size" or "heightwidthdepth"
+Alters all three axes simultaneously, this applies to axes of your character's Transform, so you will scale proportionately. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
+
+### "height" or "elongate"
 Alters your height, this applies to the Y axis of your character's Transform (You only stretch taller). 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
 
-### "width" , "wideload"
-Alters your width, this applies to the X and Z axes of your character's Transform (You only stretch wider and deeper(?)). 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
-
 ### "heightwidth"
-Alters your height and width simultaneously, this applies to all axes of your character's Transform, so you will scale proportionately. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
+Alters your height and width simultaneously, this applies to the X and Y axes of your character's Transform. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
+
+### "heightdepth"
+Alters your height and depth simultaneously, this applies to the Y and Z axes of your character's Transform. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
+
+### "width" or "wideload"
+Alters your width, this applies to the X axis of your character's Transform (You only stretch wider and deeper(?)). 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
+
+### "girth" or "widthdepth"
+Alters your width and depth simultaneously, this applies to the X and Z axes of your character's Transform, so you will scale proportionately. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
 
 ### "depth"
 Alters your depth, this applies to the Z axis of your character's Transform (You only stretch deeper(?)). 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the **_Width_** values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
@@ -134,8 +144,3 @@ Alters your arms size. Obviously you won't see anything happen if the boobs *are
 
 ### "voicepitch"
 Alters your voice pitch. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
-
-## Notes
-*The effects above that change your character proportions are generally possible to reset just by using the Vanity Mirror (which you can get to quickly via the HB Phone on Ctrl+P), since they don't actually edit the character's saved appearance but the mirror UI notices the values are different even if they are beyond your slider caps.*
-
-*This doesn't work for the height and width ones though since the game doesn't really look at any values beyond the slider itself and it rescales the player object rather than editing a shapekey, so to reset those you just have to edit something minor about your character to get the mirror to let you apply and restore your scale.*
