@@ -283,14 +283,15 @@ Valid Subcommands:
 ``/hb jiggle boobs inert`` (Prints the invert setting value for boobs)\
 ``/hb jiggle boobs inert 0.5`` (Sets the inert value for boobs to 0.5)\
 <sub>Details:</sub>\
-This command lets you customise the DynamicBone properties responsible for the jiggle physics on Players. Hopefully they will set properly when using this command since there are hundreds of the DynamicBone Particles to have to update every time! The value range for these properties is 0 to 1.
+This command lets you customise the DynamicBone properties responsible for the jiggle physics on Players. Hopefully they will set properly when using this command since there are hundreds of the DynamicBone Particles to have to update every time! The value range for these properties is 0 to 1. You can use ``reload`` to make the config file itself be reloaded with whatever changes you've made to it outside of the game, which I bet is a lot more convenient than all these other subcommands.
 
-Valid Part Names:
+Valid Subcommands:
 - ``ass``, ``butt``
 - ``belly``, ``tummy``
 - ``boob``, ``boobs``, ``tits``, ``breasts``
 - ``ear``, ``ears``
 - ``tail``
+- ``reload`` (Tells BepInEx to reload the config file itself, loading any changes you might have made to it outside of the game)
 
 Property Names:
 - ``S``, ``stiff``, ``stiffness``
