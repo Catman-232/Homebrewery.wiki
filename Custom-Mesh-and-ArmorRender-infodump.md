@@ -38,7 +38,7 @@ And that's where you put the glb file.\
 ![image](https://github.com/user-attachments/assets/bf150088-dad6-4297-acf2-3d89acbc26e1)\
 It does not currently matter what the glb file is called, the name is taken from the folder name, which is also similar to how I handle naming parts.
 
-Mesh type only needs one model in your file, it can be named whatever, doesn't matter. To refer to it in a custom gear, you fill in the text string with the name of the source folder (the mod folder name) (or you can use ''#local#'') plus ``"-Mesh-"`` plus the name of the folder that the glb file is in.\
+Mesh type only needs one model in your file, it can be named whatever, doesn't matter. To refer to it in a custom gear, you fill in the text string with the name of the source folder (the mod folder name) (or you can use ``#local#``) plus ``"-Mesh-"`` plus the name of the folder that the glb file is in.\
 (For the ones that come with Homebrewery itself, use "Catman-Homebrewery")\
 So for example:\
 ``Catman-Homebrewery-Mesh-CoolMesh`` (The cone that the Cone of Shame Halo Helm uses)\
