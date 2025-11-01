@@ -40,6 +40,8 @@ This is the tagline description that appears in the mods list under the mod's na
 ### dependencies
 This is an array of the dependency strings of mods that your mod requires in order to function, which in your case will just be ``Catman232-Homebrewery-4.0.0``. You don't really need to add or remove anything from here unless you feel the need to raise the version number of Homebrewery to the current one, but the mod manager will automatically get the latest version of any dependencies anyway, so you do not need to update this string just because Homebrewery has updated. Reasonably, you could add someone else's content pack's dependency string here if you were using a custom model from their pack, you can easily find the dependency string on the mod's page on Thunderstore.
 
+**You should not have the dependency strings for AtlyssGLTF or CodeYapper! The mod manager will pull those through the dependencies that Homebrewery itself has, adding them to your content pack will cause unexpected behaviour to occur when handling the mod installs!**
+
 ---
 # icon.png
 Must be a PNG that is 256 x 256px resolution. Not really much else to say, do your best to show off the mod in the icon or make some eye catching logo for it. You can put images into the readme, so don't worry if you cannot fit much into the icon.
