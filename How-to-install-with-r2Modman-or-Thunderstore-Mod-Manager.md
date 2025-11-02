@@ -8,13 +8,14 @@ This is just your web browser asking if you want it to open and/or call upon the
 You should end up with this, you probably know this already if you've used this mod manager before.\
 ![r2Modman UI](../raw/main/User%20Manual%20Images/r2mmMethod/03.png)
 
-2. It's installed, yes, but you should probably familiarise yourself with where the custom items/parts go if you want to make some stuff locally. In the Settings pane, under the Locations tab, there is the button "Browse profile folder".\
+2. It's installed, yes, but you should probably familiarise yourself with where custom items/parts go if you want to make some stuff locally. In the Settings pane, under the Locations tab, there is the button "Browse profile folder".\
 ![Browse profile folder in r2Modman Settings](../raw/main/User%20Manual%20Images/r2mmMethod/04.png)\
 \
 Clicking on that will open Windows Explorer to the folder that represents your BepInEx install and the mods you have.\
 ![Mod profile folder, highlighting BepInEx folder](../raw/main/User%20Manual%20Images/r2mmMethod/05.png)\
 \
-Go into BepInEx, and then into config\
+Go into BepInEx, into config, ContentPacks and then ``User-CustomStuff``\
 ![Inside BepInEx folder, highlighting config folder](../raw/main/User%20Manual%20Images/r2mmMethod/06.png)\
-![Inside config folder, highlighting HomebreweryFiles folder](../raw/main/User%20Manual%20Images/r2mmMethod/07.png)\
-"HomebreweryFiles" is one place where you can put the custom items and parts you make. This manual will show you what to do. (This folder also contains the items and parts that Homebrewery comes with, feel free to look them over for reference sake but don't copy or edit them!)
+![Inside config folder, highlighting ContentPacks folder](../raw/main/User%20Manual%20Images/r2mmMethod/07.png)\
+![Inside ContentPacks folder, highlighting User-CustomStuff folder](../raw/main/User%20Manual%20Images/r2mmMethod/08.png)\
+This folder mimics a blank content pack without any of the Thunderstore metadata files, if you're after a template for your content pack then I'd instead recommend cloning ``Catman-ExamplePack`` and removing the example items.
