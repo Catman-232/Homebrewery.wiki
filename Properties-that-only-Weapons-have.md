@@ -103,6 +103,12 @@ Valid values:
 - ``"bell_normal"``
 - ``"bell_shadow"``
 - ``"magitekBurstGun"``
+- ``arrow_torrentius``
+- ``follycannon``
+- ``gun_00``
+- ``scepter(sapphite)``
+- ``scepter(voalstark)``
+- ``bell_sapphite``
 
 ---
 ### _hitSound
