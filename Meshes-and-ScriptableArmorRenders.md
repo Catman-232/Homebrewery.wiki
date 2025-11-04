@@ -36,7 +36,7 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 ![thiefArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/thiefArmor_collar.png)
 
 ### vikingArmor_collar
-Was removed in 72025.a4, has been aliased to ``_collar_00`` since they look almost indentical.\
+Was removed in 72025.a4, has been aliased to ``_collar_00`` since they look almost identical.\
 ![vikingArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_collar.png)
 
 ### warlockArmor_collar
@@ -197,6 +197,27 @@ These meshes are most commonly used in the _helmOverrideMesh field by Helms that
 
 ### _shield_05_alt00
 ![_shield_05_alt00](../raw/main/User%20Manual%20Images/ModelRefs/_shield_05_alt00.png)
+
+### _shield_06
+![_shield_06](../raw/main/User%20Manual%20Images/ModelRefs/_shield_06.png)
+
+### _shield_07
+![_shield_07](../raw/main/User%20Manual%20Images/ModelRefs/_shield_07.png)
+
+### _shield_08
+![_shield_08](../raw/main/User%20Manual%20Images/ModelRefs/_shield_08.png)
+
+### _shield_09
+![_shield_09](../raw/main/User%20Manual%20Images/ModelRefs/_shield_09.png)
+
+### _shield_10
+![_shield_10](../raw/main/User%20Manual%20Images/ModelRefs/_shield_10.png)
+
+### _shield_11
+![_shield_11](../raw/main/User%20Manual%20Images/ModelRefs/_shield_11.png)
+
+### _shield_12
+![_shield_12](../raw/main/User%20Manual%20Images/ModelRefs/_shield_12.png)
 
 # ScriptableArmorRenders
 These parts are all **ScriptableArmorRender** type, they will work in **any field that requires a ScriptableArmorRender**. They **will not** work where a **Mesh** is expected.
