@@ -62,8 +62,38 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 ![vikingArmor_shoulderPad](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_shoulderPad.png)
 
 ## _helmOverrideMesh (Previously just "Halos")
-These meshes are used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property.\
+These meshes are most commonly used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property, but Kiseff has started using this for other things like fullHelm.\
 [Shortcut back to helmOverrideMesh](./How-do-I-make-a-Helm%3F#helmoverridemesh)
+### helm_bumpHat
+![helm_bumpHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_bumpHat.png)
+
+### helm_bunnyEar
+![helm_bunnyEar](../raw/main/User%20Manual%20Images/ModelRefs/helm_bunnyEar.png)
+
+### helm_direHelm
+![helm_direHelm](../raw/main/User%20Manual%20Images/ModelRefs/helm_direHelm.png)
+
+### helm_dreamer
+![helm_dreamer](../raw/main/User%20Manual%20Images/ModelRefs/helm_dreamer.png)
+
+### helm_fishHat
+![helm_fishHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_fishHat.png)
+
+### helm_frogkick
+![helm_frogkick](../raw/main/User%20Manual%20Images/ModelRefs/helm_frogkick.png)
+
+### _fullhelm_00
+![_fullhelm_00](../raw/main/User%20Manual%20Images/ModelRefs/_fullhelm_00.png)
+
+### _fullhelm_deathKnightHelm
+![_fullhelm_deathKnightHelm](../raw/main/User%20Manual%20Images/ModelRefs/_fullhelm_deathKnightHelm.png)
+
+### _helm_glasses01
+![_helm_glasses01](../raw/main/User%20Manual%20Images/ModelRefs/_helm_glasses01.png)
+
+### _helm_glasses02
+![_helm_glasses02](../raw/main/User%20Manual%20Images/ModelRefs/_helm_glasses02.png)
+
 ### _helm_halo_00
 ![_helm_halo_00](../raw/main/User%20Manual%20Images/ModelRefs/_helm_halo_00.png)
 
@@ -97,8 +127,56 @@ These meshes are used in the _helmOverrideMesh field by Helms that have "halo" a
 ### _helm_halo_09
 ![_helm_halo_09](../raw/main/User%20Manual%20Images/ModelRefs/_helm_halo_09.png)
 
-### helm_bumpHat
-![helm_bumpHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_bumpHat.png)
+### _helm_halo_10
+![_helm_halo_10](../raw/main/User%20Manual%20Images/ModelRefs/_helm_halo_10.png)
+
+### _helm_00
+![_helm_00](../raw/main/User%20Manual%20Images/ModelRefs/_helm_00.png)
+
+### _helm_01
+![_helm_01](../raw/main/User%20Manual%20Images/ModelRefs/_helm_01.png)
+
+### _helm_02
+![_helm_02](../raw/main/User%20Manual%20Images/ModelRefs/_helm_02.png)
+
+### _helm_03
+![_helm_03](../raw/main/User%20Manual%20Images/ModelRefs/_helm_03.png)
+
+### helm_hood_04
+![helm_hood_04](../raw/main/User%20Manual%20Images/ModelRefs/helm_hood_04.png)
+
+### helm_hood
+![helm_hood](../raw/main/User%20Manual%20Images/ModelRefs/helm_hood.png)
+
+### helm_hood_02
+![helm_hood_02](../raw/main/User%20Manual%20Images/ModelRefs/helm_hood_02.png)
+
+### helm_wizladHood
+![helm_wizladHood](../raw/main/User%20Manual%20Images/ModelRefs/helm_wizladHood.png)
+
+### helm_nubcap
+![helm_nubcap](../raw/main/User%20Manual%20Images/ModelRefs/helm_nubcap.png)
+
+### helm_nubcap_01
+![helm_nubcap_01](../raw/main/User%20Manual%20Images/ModelRefs/helm_nubcap_01.png)
+
+### helm_rukoHat
+![helm_rukoHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_rukoHat.png)
+
+### thiefArmor_hat
+![thiefArmor_hat](../raw/main/User%20Manual%20Images/ModelRefs/thiefArmor_hat.png)
+
+### helm_topHat
+![helm_topHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_topHat.png)
+
+### viking_helm
+![viking_helm](../raw/main/User%20Manual%20Images/ModelRefs/viking_helm.png)
+
+### helm_carbuncleHat
+![helm_carbuncleHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_carbuncleHat.png)
+
+### helm_wizardHat
+![helm_wizardHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_wizardHat.png)
 
 ## Shields
 [Shortcut back to shieldMesh](./How-do-I-make-a-Shield%3F#shieldmesh)
@@ -211,7 +289,11 @@ Added in 72025.a4. NEEDS A PICTURE.\
 Items using this should have a blendHelmValue of XX
 
 ### glasses01
-![glasses01](../raw/main/User%20Manual%20Images/ModelRefs/glasses01.png)
+![glasses01](../raw/main/User%20Manual%20Images/ModelRefs/glasses01.png)\
+Items using this should have a blendHelmValue of 0.
+
+### halo and halo_01
+These two are used by all the Halos, it has no physical appearance by itself, it merely acts as a placement point for the override mesh. Items using them should have a blendHelmValue of 0.
 
 ### hood
 Was called ``hood01`` in 1.6.2b\
