@@ -261,7 +261,7 @@ As above but a second one, I don't really know where or when this is actually be
 "_itemRarity": "0",
 ```
 *String*\
-This property allows you to set the rarity of the weapon, this can be Common, Rare or Exotic. Bare in mind that Exotic items cannot be enchanted! You can use numbers as shorthand, but it's still a string property so don't remove the speechmarks.
+This property allows you to set the rarity of the weapon, this can be Common, Rare or Exotic. Bear in mind that Exotic items cannot be enchanted! You can use numbers as shorthand, but it's still a string property so don't remove the speechmarks.
 
 Valid values:
 - ``"0"`` -> Common
