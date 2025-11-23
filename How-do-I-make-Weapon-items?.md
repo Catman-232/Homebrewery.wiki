@@ -82,6 +82,7 @@ Hitsound aliases:\
 Due to jank with how the game registers hits, the hitsounds do not currently play, but they are being imported! I need to figure out how to make them play clientsided when you actually do score a hit, since the server is the authority of whether you hit or not, which makes it hard to tell when to actually play the sounds when you are a client.
 
 ### Vanilla weaponMesh names:
+- ``_playerDeathKnightSword``
 - ``_geistScythe_big``
 - ``_heavyWeapon_greatsword01``
 - ``_heavyWeapon_greatsword01_alt00``
@@ -93,18 +94,32 @@ Due to jank with how the game registers hits, the hitsounds do not currently pla
 - ``_axeHammer_04HB`` (It's called _axeHammer_05 in the resources container but the mesh is misnamed with 04, so I had to account for that)
 - ``_heavyWeapon_axe01``
 - ``_heavyWeapon_axe01HB`` (In the resources, the previous one's container is heavyaxe_01, while this one is heavyaxe_01_player, but the meshes have the same name anyway, so again I had to account for it)
+- ``_heavyWeapon_axe02``
+- ``_heavyWeapon_axe03``
 - ``_heavyWeapon_00``
+- ``_heavyWeapon_01``
+- ``_heavyWeapon_02``
 - ``axe_test``
 - ``weapon.hammerBasic``
 - ``_lightWeapon_mace01``
+- ``_weapon_mace02``
+- ``_weapon_mace03``
+- ``_weapon_mace04``
+- ``_weapon_mace05``
 - ``_mediumMelee_sword01``
 - ``_mediumMelee_sword02``
+- ``_mediumMelee_sword01HB``(should be named 03 according to the container path) (Appears to actually just be a dupe of 01 even still)
+- ``_weapon_blade03``
 - ``_weapon_blade03_alt00``
 - ``_lightWeapon_blade04``
 - ``_weapon_blade05``
 - ``_weapon_blade05_alt00``
 - ``_weapon_blade06``
 - ``_weapon_blade07``
+- ``_weapon_blade08``
+- ``_weapon_blade09``
+- ``_weapon_blade10``
+- ``_weapon_blade11``
 - ``sword_test``
 - ``_lightMelee_dagger01``
 - ``katar_01``
@@ -114,6 +129,9 @@ Due to jank with how the game registers hits, the hitsounds do not currently pla
 - ``katar_06``
 - ``katar_07``
 - ``katar_08``
+- ``katar_09``
+- ``katar_10``
+- ``katar_11``
 - ``_magicScepter_scepter01``
 - ``_scepter02``
 - ``_scepter02_alt00``
@@ -122,11 +140,14 @@ Due to jank with how the game registers hits, the hitsounds do not currently pla
 - ``_scepter05``
 - ``_scepter06``
 - ``_scepter07``
+- ``_scepter08``
+- ``_scepter09``
 - ``_bell_01``
 - ``_bell_02``
 - ``_bell_03``
 - ``_bell_04``
 - ``_bell_05``
+- ``_bell_06``
 - ``bow_01``
 - ``bow_02``
 - ``bow_02_alt00``
@@ -135,6 +156,7 @@ Due to jank with how the game registers hits, the hitsounds do not currently pla
 - ``bow_05``
 - ``bow_05_alt00``
 - ``bow_06``
+- ``bow_07``
 - ``polearm_01``
 - ``polearm_02_alt00``
 - ``polearm_02_alt01``
@@ -142,9 +164,12 @@ Due to jank with how the game registers hits, the hitsounds do not currently pla
 - ``polearm_03``
 - ``polearm_04_alt00``
 - ``polearm_04``
-- ``polearm_bardiche``
-- ``_playerDeathKnightSword``
-- ``_weapon_blade03``
-- ``_weapon_blade08``
 - ``polearm_05``
+- ``polearm_06``
+- ``polearm_07``
+- ``polearm_08``
+- ``polearm_09``
+- ``polearm_bardiche``
 - ``gun_00``
+- ``gun_01``
+- ``gun_02``
