@@ -51,7 +51,11 @@ _weaponProjectileSet values:
 - ``arrow_nature``
 - ``arrow_pierce``
 - ``arrow_shadow``
+- ``arrow_torrentius``
 - ``arrow_water``
+- ``follycannon``
+- ``gun_00``
+- ``magitekBurstGun``
 - ``scepter(ele_fire)_00``
 - ``scepter(ele_fire)_01``
 - ``scepter(ele_normal)``
@@ -59,13 +63,15 @@ _weaponProjectileSet values:
 - ``scepter(ele_shadow)_alt00``
 - ``scepter(ele_water)_00``
 - ``scepter(ele_water)_01``
+- ``scepter(sapphite)``
 - ``slmDivaBaton``
+- ``scepter(voalstark)``
 - ``scepter(wizscepter)``
 - ``bell_coldgeist``
 - ``bell_colossusTone``
 - ``bell_normal``
+- ``bell_sapphite``
 - ``bell_shadow``
-- ``magitekBurstGun``
 
 Sound effects are referenced similar to how custom model parts are, you need an SFX folder in your content pack, the name of the folder and the name of the file are used in the import process. So for example ``Catman-Homebrewery-SFX-FryingPan-SwingSound`` means the content pack "Catman-Homebrewery" (HB itself in this case), the "SFX" folder, a "FryingPan" folder inside SFX, and an mp3 file called "SwingSound" inside that FryingPan folder.
 
