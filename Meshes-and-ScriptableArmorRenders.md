@@ -154,6 +154,9 @@ These meshes are most commonly used in the _helmOverrideMesh field by Helms that
 ### helm_wizladHood
 ![helm_wizladHood](../raw/main/User%20Manual%20Images/ModelRefs/helm_wizladHood.png)
 
+### _fullhelm_jackolantern
+![_fullhelm_jackolantern](../raw/main/User%20Manual%20Images/ModelRefs/_fullhelm_jackolantern.png)
+
 ### helm_nubcap
 ![helm_nubcap](../raw/main/User%20Manual%20Images/ModelRefs/helm_nubcap.png)
 
