@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.6.2</sup>\
+<sup>This page was up to date as of version 4.6.35</sup>\
 An item's ``param.txthb`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -41,39 +41,20 @@ You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#loc
 "weaponType": "",
 ```
 *String*\
-This value determines what kind of weapon the game considers the item. The actual animation set is set by the ``_weaponHoldClipIndex`` property, but is relative to this property.
+This value determines what kind of weapon the game considers the item.
 
 Valid values:
-- ``"Unarmed"``
-- ``"Dexterity_Melee_2H"``
-- ``"Strength_Melee_1H"``
-- ``"Strength_Melee_2H"``
-- ``"Dexterity_Ranged_2H"``
-- ``"Mind_Ranged_1H"``
-- ``"Mind_Ranged_2H"``
-
----
-### _weaponHoldClipIndex
-```json
-"_weaponHoldClipIndex": 0,
-```
-*Integer (no decimal place allowed)*\
-This value determines the animation set, it is an index for an array of sets under the weapon's type. Some weapon types only have one set.
-
-Valid values: 0, 1 and 2, the value is clamped to the closest valid index.\
-(weaponType is ``"Unarmed"``) -> ``0`` is "Unarmed"
-
-(weaponType is ``"Dexterity_Melee_2H"``) -> ``0`` is "Fist Weapons"
-
-(weaponType is ``"Strength_Melee_1H"``) -> ``0`` is "Sword", ``1`` is "Mace",
-
-(weaponType is ``"Strength_Melee_2H"``) -> ``0`` is "Hammer", ``1`` is "Great Weapon", ``2`` is "Polearm"
-
-(weaponType is ``"Dexterity_Ranged_2H"``) -> ``0`` is "Bow", ``1`` is "Shotgun"
-
-(weaponType is ``"Mind_Ranged_1H"``) -> ``0`` is "Scepter"
-
-(weaponType is ``"Mind_Ranged_2H"``) - ``0`` is "Magic Bell"
+- ``Bow``
+- ``Katars``
+- ``Shotgun``
+- ``Bell``
+- ``Scepter``
+- ``Unarmed``
+- ``Greatblade``
+- ``Hammer``
+- ``Mace``
+- ``Polearm``
+- ``Sword``
 
 ---
 ### _weaponProjectileSet
