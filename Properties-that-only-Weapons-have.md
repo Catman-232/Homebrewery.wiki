@@ -14,7 +14,7 @@ The file starts with a left brace: ``{``, property names go in speech marks with
 },
 ```
 *Float (decimal places allowed)* x 4\
-Technically this is a nested object called a ``ColorAdjustShader_Profile``, which is comprised of four decimal values. They are the same properties that Dyes have in their equivalent property, since it is the same Class. These values are only used if the item is *not* dyable (and I believe weapons are never dyable), the game applies these values like a Dye.
+Technically this is a nested object called a ``ColorAdjustShader_Profile``, which is comprised of four decimal values. They are the same properties that Dyes have in their equivalent property, since it is the same Class. These values are only used if the item is *not* dyable which weapons aren't, the game applies these values like a Dye.
 
 This isn't that useful to us, Kiseff uses them in order to reuse textures with the shaders recolouring them based on the values. We have to supply individual textures per item anyway though so you might as well just recolour the PNG and probably get better results from that.
 
@@ -44,17 +44,17 @@ You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#loc
 This value determines what kind of weapon the game considers the item.
 
 Valid values:
-- ``Bow``
-- ``Katars``
-- ``Shotgun``
-- ``Bell``
-- ``Scepter``
 - ``Unarmed``
+- ``Sword``
+- ``Mace``
 - ``Greatblade``
 - ``Hammer``
-- ``Mace``
 - ``Polearm``
-- ``Sword``
+- ``Katars``
+- ``Bow``
+- ``Shotgun``
+- ``Scepter``
+- ``Bell``
 
 ---
 ### _weaponProjectileSet
@@ -130,7 +130,7 @@ You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#loc
 "_level": 1,
 ```
 *Integer (no decimal place allowed)*\
-This is the item level of the weapon, apparently enchantments scale on this. As you can expect, if your character is lower in level than the weapon is, you can't equip it. Minimum is 1, maximum is 24 (from Valdur Blade).
+This is the item level of the weapon, apparently enchantments scale on this. As you can expect, if your character is lower in level than the weapon is, you can't equip it. Minimum is 1, maximum is 26.
 
 ---
 ### _weaponDamage
@@ -138,7 +138,7 @@ This is the item level of the weapon, apparently enchantments scale on this. As 
 "_weaponDamage": 1,
 ```
 *Integer (no decimal place allowed)*\
-This is the base damage value of the weapon, it is the low end of the weapon's damage range. Minimum is 1, maximum is 42 (from Quake Pummeler).
+This is the base damage value of the weapon, it is the low end of the weapon's damage range. Minimum is 1, maximum is 56 (from Follycannon).
 
 ---
 ### _damageBonus
@@ -146,7 +146,7 @@ This is the base damage value of the weapon, it is the low end of the weapon's d
 "_damageBonus": 0,
 ```
 *Integer (no decimal place allowed)*\
-This value, plus ``_weaponDamage``, plus 3 is the high end of the weapon's damage range. Minimum is 1, maximum is 15 (from Quake Pummeler). For example, a weapon with ``_weaponDamage`` set to 5, and ``_damageBonus`` set to 2, should show a damage range of 5 - 10 (5 + 2 + 3).
+This value, plus ``_weaponDamage``, plus 3 is the high end of the weapon's damage range. Minimum is 1, maximum is 16 (from Follycannon). For example, a weapon with ``_weaponDamage`` set to 5, and ``_damageBonus`` set to 2, should show a damage range of 5 - 10 (5 + 2 + 3).
 
 ---
 ### _combatElement
@@ -224,7 +224,7 @@ This property buffs or debuffs the length (in seconds) of the effect, minimum is
 "_trailColor1": "#FFF",
 ```
 *String*\
-This property lets you customise the colours of the particle effects that show up when you swing the weapon. Expected values are either Hexadecimal colour codes (e.g. #FF0000), or [HTML colour names](https://www.w3schools.com/tags/ref_colornames.asp). The colour codes can be RGB, RRGGBB, RGBA or RRGGBBAA format, I don't know if the alpha part will do anything though.
+This property lets you customise the colours of the particle effects that show up when you charge the weapon. Expected values are either Hexadecimal colour codes (e.g. #FF0000), or [HTML colour names](https://www.w3schools.com/tags/ref_colornames.asp). The colour codes can be RGB, RRGGBB, RGBA or RRGGBBAA format, the alpha doesn't seem to do anything though.
 
 This works because the game is using the Color struct for setting the colours and Unity has some convenient utility methods for converting those structs to and from HTML colours. The default is White because the base ScriptableWeapon uses Color.white for the first index of the trail colours array.
 
@@ -234,7 +234,9 @@ This works because the game is using the Color struct for setting the colours an
 "_trailColor2": "#F00",
 ```
 *String*\
-As above but a second one, I don't really know where or when this is actually being used but it's in the code so I might as well hook it up. The default is Red because the base ScriptableWeapon uses Color.red for the second index of the trail colours array.
+As above for swinging instead of charging, colouring the first half of the trail while the second half is coloured by the other trail value. I guess it is worth noting that the shader can make the coloured particles look different even if they're the exact same on both trails.
+
+The default is Red because the base ScriptableWeapon uses Color.red for the second index of the trail colours array.
 
 ---
 ### _itemRarity
@@ -279,7 +281,7 @@ Sets how many of the ``_enchantCostItem`` it takes to enchant the weapon. If the
 "_vendorCost": 1,
 ```
 *Integer (no decimal place allowed)*\
-Sets the value of the item, which the game multiplies by 3 to determine the monetary cost for enchanting the item, this does not affect the buy price of the item. Maximum is 2300.
+Sets the value of the item, which the game multiplies by 3 to determine the monetary cost for enchanting the item, this does not affect the buy price of the item. Maximum is 2820.
 
 ---
 
@@ -287,24 +289,42 @@ Sets the value of the item, which the game multiplies by 3 to determine the mone
 ```json
 "_statStruct": {
   "_maxStamina": 0,
+  "_maxMana": 0, 
   "_attackPower": 0,
   "_magicPower": 0,
   "_dexPower": 0,
   "_defense": 0,
   "_criticalRate": 0.0,
   "_magicCriticalRate": 0.0,
-  "_evasion": 0.0
+  "_evasion": 0.0,
+  "fireResist": 0,
+  "waterResist": 0,
+  "natureResist": 0,
+  "earthResist": 0,
+  "holyResist": 0,
+  "shadowResist": 0
 },
 ```
 *StatStruct - a mix of Integers and Floats*\
-This is a nested struct property with a dozen of its own properties, the ones listed in the code block are not all of them, but they are the only ones you can use. The available properties are the ones that vanilla weapons are using, and they are clamped to the maximums of any weapons with a stat bonus from the property. You don't need to have them in all in there if you are not using them, but make sure the last one does not have a comma at the end of the line!
+This is a nested struct property with a dozen of its own properties, the ones listed in the code block are all of them, but not all of them are part of vanilla weapons. The available property values are the ones that vanilla weapons are using, but they are currently uncapped, 100 for integers and 25% for floats (including the values listed earlier on this page, except conditions).
+
+You don't need to have them in all in there if you are not using them, but make sure the last one does not have a comma at the end of the line!
 
 Valid values:
-- ``_maxStamina`` (Integer) 0 to 8
-- ``_attackPower`` (Integer) 0 to 13
+- ``_maxHealth`` (Integer) 0 to X
+- ``_maxMana`` (Integer) 0 to 8
+- ``_maxStamina`` (Integer) 0 to 12
+- ``_attackPower`` (Integer) 0 to 18
 - ``_magicPower`` (Integer) 0 to 15
-- ``_dexPower`` (Integer) 0 to 15
-- ``_defense`` (Integer) 0 to 3
-- ``_criticalRate`` (Float) 0.0 to 0.064 (6.4%)
+- ``_dexPower`` (Integer) 0 to 21
+- ``_defense`` (Integer) 0 to 5
+- ``_magicDefense`` (Integer) X to X
+- ``_criticalRate`` (Float) 0.0 to 0.045 (4.5%)
 - ``_magicCriticalRate`` (Float) 0 to 0.025 (2.5%)
 - ``_evasion`` (Float) 0.0 to 0.028 (2.8%)
+- ``fireResist`` (Integer) X to X
+- ``waterResist`` (Integer) X to X
+- ``natureResist`` (Integer) X to X
+- ``earthResist`` (Integer) X to X
+- ``holyResist`` (Integer) X to X
+- ``shadowResist`` (Integer) X to X
