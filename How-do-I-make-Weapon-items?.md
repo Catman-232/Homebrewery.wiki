@@ -7,8 +7,7 @@ A better technical breakdown of the properties can be found here: https://github
 This is what the Template item params looks like
 ```json
 {
-  "weaponType": "Dexterity_Ranged_2H",
-  "_weaponHoldClipIndex": 1,
+  "weaponType": "Bow",
   "weaponMesh": "katar_07",
   "_weaponProjectileSet": "bow",
   "_textureColorAdjust": {
@@ -26,25 +25,18 @@ This is what the Template item params looks like
 ```
 Sounds from the pan just for examples sake.
 
-``weaponType`` (name) & ``_weaponHoldClipIndex`` (number)
+``weaponType``
+- ``Bow``
+- ``Katars``
+- ``Shotgun``
+- ``Bell``
+- ``Scepter``
 - ``Unarmed``
-  - ``0`` is ``Unarmed`` (No shit!)
-- ``Dexterity_Melee_2H``
-  - ``0`` is ``Fist Weapons``
-- ``Strength_Melee_1H``
-  - ``0`` is ``Sword``
-  - ``1`` is ``Mace``
-- ``Strength_Melee_2H``
-  - ``0`` is ``Hammer``
-  - ``1`` is ``Great Weapon``
-  - ``2`` is ``Polearm``
-- ``Dexterity_Ranged_2H``
-  - ``0`` is ``Bow``
-  - ``1`` is ``Shotgun``
-- ``Mind_Ranged_1H``
-  - ``0`` is ``Scepter``
-- ``Mind_Ranged_2H``
-  - ``0`` is ``Magic Bell``
+- ``Greatblade``
+- ``Hammer``
+- ``Mace``
+- ``Polearm``
+- ``Sword``
 
 _weaponProjectileSet values:
 - ``arrow``
