@@ -130,7 +130,7 @@ You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#loc
 "_level": 1,
 ```
 *Integer (no decimal place allowed)*\
-This is the item level of the weapon, apparently enchantments scale on this. As you can expect, if your character is lower in level than the weapon is, you can't equip it. Minimum is 1, maximum is 26.
+This is the item level of the weapon, enchantments scale on this value. As you can expect, if your character is lower in level than the weapon is, you can't equip it. Minimum is 1, maximum is the current character level cap (32).
 
 ---
 ### _weaponDamage
