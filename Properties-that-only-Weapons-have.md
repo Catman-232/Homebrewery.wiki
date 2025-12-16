@@ -297,12 +297,12 @@ Sets the value of the item, which the game multiplies by 3 to determine the mone
   "_criticalRate": 0.0,
   "_magicCriticalRate": 0.0,
   "_evasion": 0.0,
-  "fireResist": 0,
-  "waterResist": 0,
-  "natureResist": 0,
-  "earthResist": 0,
-  "holyResist": 0,
-  "shadowResist": 0
+  "_fireResist": 0,
+  "_waterResist": 0,
+  "_natureResist": 0,
+  "_earthResist": 0,
+  "_holyResist": 0,
+  "_shadowResist": 0
 },
 ```
 *StatStruct - a mix of Integers and Floats*\
@@ -311,7 +311,7 @@ This is a nested struct property with a dozen of its own properties, the ones li
 You don't need to have them in all in there if you are not using them, but make sure the last one does not have a comma at the end of the line!
 
 Valid values:
-- ``_maxHealth`` (Integer) 0 to X
+- ``_maxHealth`` (Integer) X to X
 - ``_maxMana`` (Integer) 0 to 8
 - ``_maxStamina`` (Integer) 0 to 12
 - ``_attackPower`` (Integer) 0 to 18
@@ -322,9 +322,9 @@ Valid values:
 - ``_criticalRate`` (Float) 0.0 to 0.045 (4.5%)
 - ``_magicCriticalRate`` (Float) 0 to 0.025 (2.5%)
 - ``_evasion`` (Float) 0.0 to 0.028 (2.8%)
-- ``fireResist`` (Integer) X to X
-- ``waterResist`` (Integer) X to X
-- ``natureResist`` (Integer) X to X
-- ``earthResist`` (Integer) X to X
-- ``holyResist`` (Integer) X to X
-- ``shadowResist`` (Integer) X to X
+- ``_fireResist`` (Integer) X to X
+- ``_waterResist`` (Integer) X to X
+- ``_natureResist`` (Integer) X to X
+- ``_earthResist`` (Integer) X to X
+- ``_holyResist`` (Integer) X to X
+- ``_shadowResist`` (Integer) X to X
