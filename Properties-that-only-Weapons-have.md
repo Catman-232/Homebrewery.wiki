@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.6.35</sup>\
+<sup>This page was up to date as of version 4.6.40</sup>\
 An item's ``param.txthb`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -57,6 +57,39 @@ Valid values:
 - ``Bell``
 
 ---
+### weaponType (LEGACY)
+```json
+"weaponType": "",
+```
+*String*\
+The old version of weaponType before vanilla 112025.a3 and Homebrewery 4.6.35, Homebrewery still supports these but its advised you use the new, easier way.\
+This value determines what kind of weapon the game considers the item.
+
+Valid values:
+- ``"Unarmed"``
+- ``"Strength_Melee_1H"``
+- ``"Strength_Melee_2H"``
+- ``"Dexterity_Melee_2H"``
+- ``"Dexterity_Ranged_2H"``
+- ``"Mind_Ranged_1H"``
+- ``"Mind_Ranged_2H"``
+
+---
+### _weaponHoldClipIndex (LEGACY)
+*Integer (no decimal place allowed)*\
+The old version of weaponType before vanilla 112025.a3 and Homebrewery 4.6.35, Homebrewery still supports these but its advised you use the new, easier way.\
+This value determines the animation set, it is an index for an array of sets under the weapon's type. Some weapon types only have one set.
+
+Valid values: 0, 1 and 2, the value is clamped to the closest valid index.
+- (weaponType is ``"Unarmed"``) -> 0 is "Unarmed"
+- (weaponType is ``"Strength_Melee_1H"``) -> 0 is "Sword", 1 is "Mace",
+- (weaponType is ``"Strength_Melee_2H"``) -> 0 is "Hammer", 1 is "Greatblade", 2 is "Polearm"
+- (weaponType is ``"Dexterity_Melee_2H"``) -> 0 is "Katars"
+- (weaponType is ``"Dexterity_Ranged_2H"``) -> 0 is "Bow", 1 is "Shotgun"
+- (weaponType is ``"Mind_Ranged_1H"``) -> 0 is "Scepter"
+- (weaponType is ``"Mind_Ranged_2H"``) -> 0 is "Bell"
+
+---
 ### _weaponProjectileSet
 ```json
 "_weaponProjectileSet": "",
@@ -65,31 +98,31 @@ Valid values:
 This value determines what kind of projectile the item fires, if it is actually supposed to, including this on a weaponType that does not fire anything will be redundant. Leaving this empty on a weaponType that is supposed to fire something will cause it to fire nothing at all. 
 
 Valid values:
-- ``"arrow"``
-- ``"arrow_nature"``
-- ``"arrow_pierce"``
-- ``"arrow_shadow"``
-- ``"arrow_water"``
-- ``"scepter(ele_fire)_00"``
-- ``"scepter(ele_fire)_01"``
-- ``"scepter(ele_normal)"``
-- ``"scepter(ele_shadow)"``
-- ``"scepter(ele_shadow)_alt00"``
-- ``"scepter(ele_water)_00"``
-- ``"scepter(ele_water)_01"``
-- ``"slmDivaBaton"``
-- ``"scepter(wizscepter)"``
-- ``"bell_coldgeist"``
-- ``"bell_colossusTone"``
-- ``"bell_normal"``
-- ``"bell_shadow"``
-- ``"magitekBurstGun"``
-- ``arrow_torrentius``
-- ``follycannon``
-- ``gun_00``
-- ``scepter(sapphite)``
-- ``scepter(voalstark)``
-- ``bell_sapphite``
+- ``"arrow"`` (Used by: Wooden, Crypt, Iron, Demicrypt, Mekspike, Necroroyal, and Mithril Bows)
+- ``"arrow_pierce"`` (Used by Serrated Longbow)
+- ``"arrow_water"`` (Used by: Coldgeist Bow)
+- ``"arrow_nature"`` (Used by: Menace Bow)
+- ``arrow_torrentius`` (Used by: Torrentius Longbow)
+- ``"arrow_shadow"`` (Used by: Petrified Bow)
+- ``gun_00`` (Used by: Amberite Boomstick)
+- ``"magitekBurstGun"`` (Used by: Magitek Burstgun)
+- ``follycannon`` (Used by: Follycannon)
+- ``"scepter(ele_normal)"`` (Used by: Wood, Splitbark, Iron, and Mithril Scepters)
+- ``"slmDivaBaton"`` (Used by: Slime Diva Baton)
+- ``"scepter(wizscepter)"`` (Used by: Wizwand)
+- ``scepter(sapphite)`` (Used by: Sapphite Scepter)
+- ``"scepter(ele_fire)_00"`` (Used by: Pyre Cane)
+- ``"scepter(ele_fire)_01"`` (Used by: Flamepetal Staff)
+- ``"scepter(ele_water)_00"`` (Used by: Cryo Cane)
+- ``"scepter(ele_water)_01"`` (Used by: Aquapetal Staff)
+- ``scepter(voalstark)`` (Used by: Voalstark Wand)
+- ``"scepter(ele_shadow)"`` (Used by: Marrow and Demicrypt Bauble)
+- ``"scepter(ele_shadow)_alt00"`` (Used by: Nethercrypt Bauble)
+- ``"bell_normal"`` (Used by: Wood, Iron, and Mithril Bells)
+- ``bell_sapphite`` (Used by: Sapphite Bell)
+- ``"bell_coldgeist"`` (Used by: Coldgeist Frostcaller)
+- ``"bell_colossusTone"`` (Used by: Colossus Tone)
+- ``"bell_shadow"`` (Used by: Cryptcall Bell)
 
 ---
 ### _hitSound
@@ -172,15 +205,16 @@ Valid values:
 "_scriptableCondition": "",
 ```
 *String*\
-This property lets you add a chance based condition effect that can apply on hit. The valid values for this are the conditions that vanilla weapons have a chance to proc.
+This property lets you add a chance based condition effect that can apply on hit. The valid values for this are the conditions that vanilla weapons have a chance to proc.\
+All conditions come with base stats, which are listed below and can be modified by the next three properties.
 
 Valid values:
-- ``"Gash"``
-- ``"Hex"``
-- ``"Brittle"``
-- ``"Burn"``
-- ``"Cold"``
-- ``"Poison"``
+- ``"Gash"`` (3 Bleed damage every ~0.4sec for 5 seconds or 12 ticks)
+- ``"Hex"`` (-15% Movespeed and -5 atk/dex/mag power for 5 seconds)
+- ``"Brittle"`` (-5 Defense for 5 seconds)
+- ``"Burn"`` (5 Fire dmg per 2.5sec for 5 seconds or 3 ticks)
+- ``"Cold"`` (-15% Movespeed and -3 water resistance for 5 seconds)
+- ``"Poison"`` (3 Poison damage per 2.5sec for 5 seconds or 3 ticks)
 
 ---
 ### _chance
@@ -224,9 +258,12 @@ This property buffs or debuffs the length (in seconds) of the effect, minimum is
 "_trailColor1": "#FFF",
 ```
 *String*\
-This property lets you customise the colours of the particle effects that show up when you charge the weapon. Expected values are either Hexadecimal colour codes (e.g. #FF0000), or [HTML colour names](https://www.w3schools.com/tags/ref_colornames.asp). The colour codes can be RGB, RRGGBB, RGBA or RRGGBBAA format, the alpha doesn't seem to do anything though.
+This property lets you customise the colours of the particle effects that show up when you swing the weapon. Expected values are either Hexadecimal colour codes (e.g. #FF0000), or [HTML colour names](https://www.w3schools.com/tags/ref_colornames.asp). The colour codes can be RGB, RRGGBB, RGBA or RRGGBBAA format, the alpha doesn't seem to do anything though.
 
 This works because the game is using the Color struct for setting the colours and Unity has some convenient utility methods for converting those structs to and from HTML colours. The default is White because the base ScriptableWeapon uses Color.white for the first index of the trail colours array.
+
+Swords, Maces, Greatblades, Hammers, Polearms, Scepters, and Bells use this to colour the second half of their trails.\
+Unarmed only uses trail 1.
 
 ---
 ### _trailColor2
@@ -234,9 +271,12 @@ This works because the game is using the Color struct for setting the colours an
 "_trailColor2": "#F00",
 ```
 *String*\
-As above for swinging instead of charging, colouring the first half of the trail while the second half is coloured by the other trail value. I guess it is worth noting that the shader can make the coloured particles look different even if they're the exact same on both trails.
+Similar to the first but primarily used for particles other than swings, such as charge attacks or slams. It is also used in combination with trail 1 to create a gradient trail effect, it takes up the first half of the trail while trailColor1 takes up the second half of the trail.
 
 The default is Red because the base ScriptableWeapon uses Color.red for the second index of the trail colours array.
+
+Same weapons as earlier use this to colour all their particles.\
+Bows and Shotguns only use trail 2.
 
 ---
 ### _itemRarity
@@ -281,19 +321,21 @@ Sets how many of the ``_enchantCostItem`` it takes to enchant the weapon. If the
 "_vendorCost": 1,
 ```
 *Integer (no decimal place allowed)*\
-Sets the value of the item, which the game multiplies by 3 to determine the monetary cost for enchanting the item, this does not affect the buy price of the item. Maximum is 2820.
+Sets the value of the item, which the game multiplies by 3 to determine the monetary cost for enchanting the item, this does not affect the buy price of the item. Maximum is 2820 (from Fier Blade).
 
 ---
 
 ### _statStruct
 ```json
 "_statStruct": {
+  "_defense": 0,
+  "_magicDefense": 0,
+  "_maxHealth": 0,
+  "_maxMana": 0,
   "_maxStamina": 0,
-  "_maxMana": 0, 
   "_attackPower": 0,
   "_magicPower": 0,
   "_dexPower": 0,
-  "_defense": 0,
   "_criticalRate": 0.0,
   "_magicCriticalRate": 0.0,
   "_evasion": 0.0,
@@ -311,14 +353,14 @@ This is a nested struct property with a dozen of its own properties, the ones li
 You don't need to have them in all in there if you are not using them, but make sure the last one does not have a comma at the end of the line!
 
 Valid values:
+- ``_defense`` (Integer) 0 to 5
+- ``_magicDefense`` (Integer) X to X
 - ``_maxHealth`` (Integer) X to X
 - ``_maxMana`` (Integer) 0 to 8
 - ``_maxStamina`` (Integer) 0 to 12
 - ``_attackPower`` (Integer) 0 to 18
 - ``_magicPower`` (Integer) 0 to 15
 - ``_dexPower`` (Integer) 0 to 21
-- ``_defense`` (Integer) 0 to 5
-- ``_magicDefense`` (Integer) X to X
 - ``_criticalRate`` (Float) 0.0 to 0.045 (4.5%)
 - ``_magicCriticalRate`` (Float) 0 to 0.025 (2.5%)
 - ``_evasion`` (Float) 0.0 to 0.028 (2.8%)
