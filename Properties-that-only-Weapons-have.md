@@ -30,10 +30,115 @@ Valid value ranges:
 "weaponMesh": "",
 ```
 *String*\
-This property is where you define either a vanilla or custom Mesh for the Weapon. It must be the name of a Mesh, such as the ones here: [Vanilla Weaponmesh Names](https://github.com/Catman-232/Homebrewery/wiki/How-do-I-make-Weapon-items%3F#vanilla-weaponmesh-names) (There are too many weapons to cover so this link is to the other weapon creation guide where I had dumped the list of names)
+This property is where you define either a vanilla or custom Mesh for the Weapon. It must be the name of a Mesh, such as the ones below.
 
 A custom Mesh example would be: ``Catman-Homebrewery-Mesh-FryingPan``\
 You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-Mesh-FryingPan``
+
+<details><summary><b>(CLICK ME) Valid values:</b></summary>
+
+- **Swords**
+  - ``"sword_test"``
+  - ``"_lightWeapon_blade04"`` (Used by: Rude and Vile Blades.)
+  - ``"_mediumMelee_sword01"`` (Used by: Wood Sword.)
+  - ``"_mediumMelee_sword01HB"`` (Used by: Ironbark Sword.)
+  - ``""_mediumMelee_sword02"`` (Used by: Gilded Sword.)
+  - ``"_weapon_blade03"`` (Used by: Slimecrust Blade and Iron Sword.)
+  - ``"_weapon_blade03_alt00"`` (Used by: Mithril Sword.)
+  - ``"_weapon_blade05"`` (Used by: Demicrypt Blade.)
+  - ``"_weapon_blade05_alt00"`` (Used by: Nethercrypt Blade.)
+  - ``"_weapon_blade06"`` (Used by: Coldgeist Blade.)
+  - ``"_weapon_blade07"`` (Used by: Serrated Blade.)
+  - ``"_weapon_blade08"`` (Used by: Valdur Blade.)
+  - ``"_weapon_blade09"`` (Used by: Firebreath Blade.)
+  - ``"_weapon_blade10"`` (Used by: Amberite Sword.)
+  - ``"_weapon_blade11"`` (Used by: Fier Blade.)
+- **Maces**
+  - ``"_lightWeapon_mace01"`` (Used by: Dawn Mace.)
+  - ``"_weapon_mace02"`` (Used by: Nulrok Mace.)
+  - ``"_weapon_mace03"`` (Used by: Splitbark Club.)
+  - ``"_weapon_mace04"`` (Used by: Femur Club.)
+  - ``"_weapon_mace05"`` (Used by: Dense Mace.)
+- **Greatblades**
+  - ``"axe_test"``
+  - ``"_heavyWeapon_axe01"`` (Used by: Deadwood Axe.)
+  - ``"_heavyWeapon_axe01HB"`` (Seems to be a flipped version of Deadwood Axe.)
+  - ``"_heavyWeapon_axe02"`` (Used by: Dolkian's Axe.)
+  - ``"_heavyWeapon_axe03"`` (Used by: Ryzer Greataxe.)
+  - ``"_axeHammer_04HB"`` (Used by: Coldgeist Punisher.)
+  - ``"_axeHammer_04"`` (Used by: Mini Geist Scythe.)
+  - ``"_heavyWeapon_02"`` (Used by: Amberite Warstar.)
+  - ``"_geistScythe_big"`` (Used by: Geist and Poltergeist Scythes.)
+  - ``"_heavyWeapon_greatsword01"`` (Used by: Stone Greatblade.)
+  - ``"_heavyWeapon_greatsword01_alt00"`` (Used by: Mithril Greatsword.)
+  - ``"_playerDeathKnightSword"`` (Used by: Deathknight runeblade.)
+- **Hammers**
+  - ``"weapon.hammerBasic"``
+  - ``"_heavyWeapon_00"`` (Used by: Quake Pummeler.)
+  - ``"_heavyWeapon_01"`` (Used by: Dense Hammer.)
+  - ``"_heavyMelee_hammer01"`` (Used by: Wood Hammer.)
+  - ``"_axeHammer_01"``
+  - ``"_axeHammer_02"`` (Used by: Crypt Pounder.)
+  - ``"_axeHammer_03"`` (Used by: Slimek and Iron Axehammers.)
+- **Polearms**
+  - ``"polearm_01"`` (Used by: Wood and Iron Spears.)
+  - ``"polearm_02"`` (Used by: Cryptsinge Halberd.)
+  - ``"polearm_02_alt00"`` (Used by: Necroroyal Halberd.)
+  - ``"polearm_02_alt01"`` (Used by: Mithril Halberd.)
+  - ``"polearm_03"`` (Used by: Serrated Spear.)
+  - ``"polearm_04"`` (Used by: Mekspear.)
+  - ``"polearm_04_alt00"`` (Used by: Ragespear.)
+  - ``"polearm_05"`` (Used by: Cryotribe and Flametribe Spears.)
+  - ``"polearm_06"`` (Used by: Nulrok Spear.)
+  - ``"polearm_07"`` (Used by: Dense Spear.)
+  - ``"polearm_08"`` (Used by: Amberite Halberd.)
+  - ``"polearm_09"`` (Used by: Sapphite Spear.)
+  - ``"polearm_bardiche"`` (Used by: Sinner Bardiche.)
+- **Katars**
+  - ``"_lightMelee_dagger01"`` (Used by: Wood Daggers.)
+  - ``"katar_01"`` (Used by: Slimecrust, Cryptsinge, and Iron Katars.)
+  - ``"katar_02"`` (Used by: Runic Katars.)
+  - ``"katar_03"`` (Used by: Slimek, Deathgel, and Hellsludge Shivs.)
+  - ``"katar_04"`` (Used by: Geistlord and Frostbite Claws.)
+  - ``"katar_06"`` (Used by: Mithril Katars.)
+  - ``"katar_07"`` (Used by: Serrated Knuckles.)
+  - ``"katar_08"`` (Used by: Golemfist Katars.)
+  - ``"katar_09"`` (Used by: Rummok Bladerings.)
+  - ``"katar_10"`` (Used by: Dense Katars.)
+  - ``"katar_11"`` (Used by: Sapphite Katars.)
+- **Bows**
+  - ``"bow_01"`` (Used by: Wooden, Iron, and Mithril Bows.)
+  - ``"bow_02"`` (Used by: Crypt Bow.)
+  - ``"bow_02_alt00"`` (Used by: Necroroyal Bow.)
+  - ``"bow_03"`` (Used by: Mekspike Bow.)
+  - ``'bow_04"`` (Used by: Menance Bow.)
+  - ``"bow_05"`` (Used by: Petrified Bow.)
+  - ``"bow_05_alt00"`` (Used by: Coldgeist Bow.)
+  - ``"bow_06"`` (Used by: Serrated Longbow.)
+  - ``"bow_07"`` (Used by: Torrentius Longbow.)
+- **Shotguns**
+  - ``"gun_00"`` (Used by: Magitek Burstgun.)
+  - ``"gun_01"`` (Used by: Follycannon.)
+  - ``"gun_02"`` (Used by: Amberite Boomstick.)
+- **Scepters**
+  - ``"_magicScepter_scepter01"`` (Used by: Wood Scepter.)
+  - ``"_scepter02"`` (Used by: Splitbark and Iron Scepters.)
+  - ``"_scepter02_alt00"`` (Used by: Mithril Scepter.)
+  - ``"_scepter03"`` (Used by: Slime Diva Baton.)
+  - ``"_scepter04"`` (Used by: Cryo and Pyre Cane.)
+  - ``"_scepter05"`` (Used by: Marrow, Demicrypt, and Nethercrypt Baubles.)
+  - ``"_scepter06"`` (Used by: Aquapetal and Flamepetal Staffs.)
+  - ``"_scepter07"`` (Used by: Wizwand.)
+  - ``"_scepter08"`` (Used by: Voalstark Wand.)
+  - ``"_scepter09"`` (Used by: Sapphite Scepter.)
+- **Bells**
+  - ``"_bell_01"`` (Used by: Wooden and Iron Bells.)
+  - ``"_bell_02"`` (Used by: Cryptcall Bell.)
+  - ``"_bell_03"`` (Used by: Coldgeist Frostcaller.)
+  - ``"_bell_04"`` (Used by: Mithril Bell.)
+  - ``"_bell_05"`` (Used by: Colossus Tone.)
+  - ``"_bell_06"`` (Used by: Sapphite Bell.)
+</details>
 
 ---
 ### weaponType
@@ -97,7 +202,8 @@ Valid values: 0, 1 and 2, the value is clamped to the closest valid index.
 *String*\
 This value determines what kind of projectile the item fires, if it is actually supposed to, including this on a weaponType that does not fire anything will be redundant. Leaving this empty on a weaponType that is supposed to fire something will cause it to fire nothing at all. 
 
-Valid values:
+<details><summary><b>(CLICK ME) Valid values:</b></summary>
+
 - ``"arrow"`` (Used by: Wooden, Crypt, Iron, Demicrypt, Mekspike, Necroroyal, and Mithril Bows)
 - ``"arrow_pierce"`` (Used by Serrated Longbow)
 - ``"arrow_water"`` (Used by: Coldgeist Bow)
@@ -123,6 +229,7 @@ Valid values:
 - ``"bell_coldgeist"`` (Used by: Coldgeist Frostcaller)
 - ``"bell_colossusTone"`` (Used by: Colossus Tone)
 - ``"bell_shadow"`` (Used by: Cryptcall Bell)
+</details>
 
 ---
 ### _hitSound
