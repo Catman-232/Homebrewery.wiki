@@ -5,7 +5,7 @@
 Made through sheer force of will by Catman, with internal art content and some parts by Remedy (like that sweet logo up there), and inclusions of parts/items made by Saucy Goblin, Jaytwoster, Zoé, Cowpy, Kiruex, Descen, WolfKann and WilsonHough.\
 *<sup>(and some totally serious programmer art parts/items by myself!)</sup>*
 
-Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, Kita.
+Also thanks to all of these cool duders for helping out in some way, shape or form along the way: Marioalexsan, Remedy, DivergentDreams, Saucy Goblin, Nori, Shmaus, Zoé, Jaytwoster, Nyx, Zo¡!, Spicy~, Valerie, Nessie, Captain Baconator, Tea, Lone, TransientGuy, ScottyFox, Rainwolf, Hestia, Poonsplorer, Cowpy, Stone_slab442, Zeina, Rukio, Kiruex, Descen, Rune, Kita, Newt.
 
 Special thanks to Stoingularity for going to the trouble of sorting out the vanilla hairs for each race's part sharing, among other mesh contributions!
 
@@ -20,7 +20,7 @@ Special thanks to Stoingularity for going to the trouble of sorting out the vani
 * [How to make Anything](./How-to-make-Anything)
 
 ## What does this mod even do?
-Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race's parts to every other race**, so you can use skins, eyes, mouths and hairs from the other races. I did try to make the mod copy all the kind of mesh parts but so far only Hair actually worked, but it is also subject to disjoint jank since the meshes are set at the height to fit the scale of the races they are for. I will try to fix this eventually.
+Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race's parts to every other race**, so you can use skins, eyes, mouths and hairs from the other races. I did try to make the mod copy all the kind of mesh parts but so far only Hair and Tails actually worked, but it is also subject to disjoint jank since the meshes are set at the height to fit the scale of the races they are for. I will try to fix this eventually.
 
 HB has a **hotkey to reload existing textures and items, and attempt to import new ones (Ctrl + R)**, so that if you are in the process of making parts/items, you won't need to restart the game. Reloading items was a tricky implementation so I cannot guarantee it will work flawlessly, and new parts will be added to the end of the game's list, so they will likely be in a different place in the list when you next restart the game.
 
@@ -50,14 +50,14 @@ HB patches the game's blink animation method to make it actually set the eyes to
 Pay a visit to Skrit, around the back of Sally's shop.\
 ![Screenshot of Skrit (Gambler)](../raw/main/User%20Manual%20Images/HowToGetItems/01.png)
 
-When you talk to him (except for the first time) you will see this extra dialogue option.\
+When you talk to him (except for the first time, AKA introduction) you will see this extra dialogue option.\
 ![Skrit's main dialogue, highlighting Homebrewery selection](../raw/main/User%20Manual%20Images/HowToGetItems/02.png)
 
 This opens a new shop screen for you to get unlimited custom items for free!\
 ![Homebrewery Shop UI opened](../raw/main/User%20Manual%20Images/HowToGetItems/03.png)\
 In the dialogue options next to his textbox you should see "next" and "previous" buttons you can now use to go through pages of the shop items rather than the previous bodge implementation of the huge scrolling list that didn't fit the UI at all.
 
-I have also stocked him with the vanilla dyes, for convenience.\
+I have also stocked him all the vanilla dyes and starter clothes, for convenience.\
 ![Free vanilla dyes in the shop](../raw/main/User%20Manual%20Images/HowToGetItems/04.png)
 
 > [!CAUTION]
@@ -66,12 +66,12 @@ I have also stocked him with the vanilla dyes, for convenience.\
 
 ## What can I make?
 As of writing this you can make/import the following things using Homebrewery:
-* Gear: Capes, Chestpieces, Helms, Leggings, Shields, Weapons
+* Gear: Helms, Capes, Chestpieces, Leggings, Shields, Weapons
 * Dyes
 * Consumables
 * Trade Items
-* Parts (Textures): Eyes, Mouths, Skins, Byrdle Beak textures (Works like Mouths)
-* MP3 files for sound effects: Consumable item onuse, unsheathing weapons, swinging weapons, hitting with weapons (If I can get it to work)
+* Parts (Textures): Eyes, Mouths, Skins, Byrdle Beak textures (works like Mouths)
+* MP3/OGG files for sound effects: Consumable item onuse, unsheathing weapons, swinging weapons, hitting with weapons (If I can get it to work)
 * Hair meshes (via GLTF format GLB files)
 * Some gear model parts (via GLTF format GLB files) - so far we know how to get them to work for Helms (both kinds), Weapons, Capes, Shields, Collars & Shoulderpads (in Chestpieces)
 
