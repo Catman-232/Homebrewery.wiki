@@ -1,3 +1,6 @@
+<sup>This page was up to date as of version 4.6.40</sup>\
+I suggest [**r2modman**](https://thunderstore.io/c/atlyss/p/ebkr/r2modman/) over Thunderstore's Mod Manager. Besides being better, the other keeps running into issues, especially for Homebrewery. Such as missing folders or being unable to install at all.
+
 1. Go to Homebrewery's Thunderstore page and click the "Install with Mod Manager" button.\
 ![Install with Mod Manager](../raw/main/User%20Manual%20Images/r2mmMethod/01.png)\
 \
@@ -19,3 +22,9 @@ Go into BepInEx, into config, ContentPacks and then ``User-CustomStuff``\
 ![Inside config folder, highlighting ContentPacks folder](../raw/main/User%20Manual%20Images/r2mmMethod/07.png)\
 ![Inside ContentPacks folder, highlighting User-CustomStuff folder](../raw/main/User%20Manual%20Images/r2mmMethod/08.png)\
 This folder mimics a blank content pack without any of the Thunderstore metadata files, if you're after a template for your content pack then I'd instead recommend cloning ``Catman-ExamplePack`` and removing the example items.
+
+If you are using Thunderstore Mod Manager, you may notice some missing folders, this is because TSMM skips copying folders that are empty. You can go to
+```
+%APPDATA%\Thunderstore Mod Manager\DataFolder\ATLYSS\cache\Catman232-Homebrewery
+```
+(Or use Run), open the folder with the Homebrewery version you installed, and copy the ContentPacks folder from `\VERSION\config\ContentPacks` and drag it to the one in your local config folder instead, click replace if prompted.
