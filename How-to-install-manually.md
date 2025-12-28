@@ -17,12 +17,11 @@ Cut/paste the zip into there.\
 Unzip it to create a folder with the same name as the zip. Windows Explorer might do that automatically anyway, but if you use 7-zip like I do then there's a context menu shortcut for that as shown below.\
 ![7-zip context menu shortcut](../raw/main/User%20Manual%20Images/ManualMethod/06.png)\
 \
-Here it is installed in the BepInEx > plugins folder alongside Slap's Drag n Drop Texture Swapper\
+Here it is installed in the BepInEx > plugins folder alongside other content packs. I have removed the version number from the folder out of habit, which is what you want to be doing for content packs but HB shouldn't actually care about it's own folder name having the version number or not.\
 ![Homebrewery installed example](../raw/main/User%20Manual%20Images/ManualMethod/07.png)\
 And inside it:\
 ![Inside installed Homebrewery folder](../raw/main/User%20Manual%20Images/ManualMethod/08.png)
 
-4. Inside you will see the folder called "config", click into that and you will see "HomebreweryFiles", this is a folder you may work within if you want to make custom stuff.\
-![Highlighted config folder](../raw/main/User%20Manual%20Images/ManualMethod/09.png)\
-![Inside config folder, highlighting HomebreweryFiles](../raw/main/User%20Manual%20Images/ManualMethod/10.png)\
-It's also where you can manually install other people's parts/items, but I really recommend swapping to the content pack method instead.
+4. Inside you will see the folder called "plugins", click into that and you will see "HomebreweryFiles", this folder contains all of Homebrewery's own items/parts and also the Template items folder.\
+![Highlighted plugins folder](../raw/main/User%20Manual%20Images/ManualMethod/09.png)\
+![Inside plugins folder, highlighting HomebreweryFiles](../raw/main/User%20Manual%20Images/ManualMethod/10.png)
