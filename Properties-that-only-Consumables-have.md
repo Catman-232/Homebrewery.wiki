@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.5.13</sup>\
+<sup>This page was up to date as of version 4.6.40</sup>\
 An item's ``param.txthb`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -9,7 +9,56 @@ The file starts with a left brace: ``{``, property names go in speech marks with
 "_consumableObject": "",
 ```
 *String*\
-This property can be used to specify a particle effect object to be spawned when you use the item, the default for Consumables is the Bunbag's green burst effect. If you want the item to have no particle effect, set the value to ``"Nothing"``. I will get around to documenting the valid values eventually, there are a lot of them being loaded from the game's resources.
+This property can be used to specify a particle effect object to be spawned when you use the item, the default for Consumables is the Bunbag's green burst effect. If you want the item to have no particle effect, set the value to ``"Nothing"``.
+
+<details><summary><b>(CLICK ME) Valid values:</b></summary>
+
+- ``"Nothing"``
+- ``"redDye"``
+- ``"orangeDye"``
+- ``"greenDye"``
+- ``"limeDye"``
+- ``"blueDye"``
+- ``"cyanDye"``
+- ``"yellowDye"``
+- ``"brownDye"``
+- ``"pinkDye"``
+- ``"purpleDye"``
+- ``"greyDye"``
+- ``"whiteDye"``
+- ``"blackDye"``
+- ``"healthConsumable"``
+- ``"manaConsumable"``
+- ``"staminaConsumable"``
+- ``"experienceConsumable"``
+- ``"skillScroll"``
+- ``"unlearn"``
+- ``"stun"``
+- ``"recovery"``
+- ``"siphonLeech"``
+- ``"legup"``
+- ``"alacrity"``
+- ``"alacrityEnd"``
+- ``"innerFocus"``
+- ``"innerFocusEnd"``
+- ``"sturdy"``
+- ``"taunt"``
+- ``"lifeTap"``
+- ``"stomp"``
+- ``"Blood Gush"`` (It is spaced.)
+- ``"rage"``
+- ``"venomShot"``
+- ``"KillerJab"``
+- ``"payday"``
+- ``"deviousSignet"``
+- ``"mistVeil"``
+- ``"crossFlash"``
+- ``"prism"``
+- ``"imbue"``
+- ``"haste"``
+- ``"genesis"``
+- ``"shadowWard"``
+</details>
 
 ---
 ### food
@@ -17,15 +66,7 @@ This property can be used to specify a particle effect object to be spawned when
 "food": 2,
 ```
 *Integer (no decimal place allowed)*\
-This defines the "size" of the consumable, I guess, you need to have spare capacity to consume the item. By default your capacity for food is 5, and the current value is decreased at a default rate of 1 per 40 seconds. There are config options in ``BepInEx > config > Homebrewery.cfg`` that you can use to customise those values, or just bypass this entirely. The food value is allowed to be negative, which would act like erasing food you had consumed, but the minimum is capped to 0 (empty) of course.
-
----
-### damage
-```json
-"damage": 0,
-```
-*Integer (no decimal place allowed)*\
-This acts like a negative heal when consuming the item, it drains your health directly, this only works due to a patch I added because the vanilla behaviour is to ignore any 0 or lower value. I also added the aspect of it setting your character to the hurt eyes for a bit. Positive values will be turned into negative values. This does not spawn a damage numbers particle on you.
+This defines the "size" of the consumable, I guess, you need to have spare capacity to consume the item. By default your capacity for food is 5, and the current value is decreased at a default rate of 1 per 40 seconds. There are config options in ``BepInEx > config > Homebrewery.cfg`` that you can use to customise those values, or just bypass this entirely, you could also do it with [chat commands](https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands#food). The food value is allowed to be negative, which would act like erasing food you had consumed, but the minimum is capped to 0 (empty) of course.
 
 ---
 ### cooldown
@@ -55,201 +96,89 @@ A custom SFX example would be: ``Catman-Homebrewery-SFX-MeteorSmash-UseSound``\
 You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-SFX-MeteorSmash-UseSound``
 
 ---
-### cond1name
+### damage
+```json
+"damage": 0,
+```
+*Integer (no decimal place allowed)*\
+This acts like a negative heal when consuming the item, it drains your health directly, this only works due to a patch I added because the vanilla behaviour is to ignore any 0 or lower value. I also added the aspect of it setting your character to the hurt eyes for a bit. Positive values will be turned into negative values. This does not spawn a damage numbers particle on you.
+
+---
+### condXname
 ```json
 "cond1name": "",
 ```
 *String*\
-Used to specify the name of a consumable effect. See: [Consumable Effects List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List)
+Used to specify the name of a consumable effect. See: [Consumable Effects List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List)\
+You can have up to 5 of these.
+```json
+"cond1name": "",
+"cond2name": "",
+"cond3name": "",
+"cond4name": "",
+"cond5name": ""
+```
 
 ---
-### cond1duration
+### condXduration
 ```json
 "cond1duration": 0,
 ```
 *Float (decimal places allowed)*\
-Used to specify a duration for the effect, some effects do not use this property. For properties that can have a Duration, leaving this set to 0 will invoke a single tick of the effect. Setting this to a negative value will prompt HB to choose a random value when the effect is being created (before being synced), this range is 2 - 3.5 seconds.
+Used to specify a duration for the effect, some effects do not use this property. For properties that can have a Duration, leaving this set to 0 will invoke a single tick of the effect. Setting this to a negative value will prompt HB to choose a random value when the effect is being created (before being synced), this range is 2 - 3.5 seconds.\
+You can have up to 5 of these.
+```json
+"cond1duration": 0,
+"cond2duration": 0,
+"cond3duration": 0,
+"cond4duration": 0,
+"cond5duration": 0
+```
 
 ---
-### cond1power
+### condXpower
 ```json
-"cond1power": 1,
+"condXpower": 1,
 ```
 *Float (decimal places allowed)*\
-Used to set the strength of the effect, some effects do not use this property. Effects that *increase* something, can be made to *decrease* instead by using a negative value. Effects that concern character proportions will check if the value would push the relevant proportion value outside of the range specified in the race's yours and others limits CFG files, which you can find in ``BepInEx > config > HBLimitCFGs``
+Used to set the strength of the effect, some effects do not use this property. Effects that *increase* something, can be made to *decrease* instead by using a negative value. Effects that concern character proportions will check if the value would push the relevant proportion value outside of the range specified in the race's yours and others limits CFG files, which you can find in ``BepInEx > config > HBLimitCFGs``\
+You can have up to 5 of these.
+```json
+"cond1power": 1,
+"cond2power": 1,
+"cond3power": 1,
+"cond4power": 1,
+"cond5power": 1
+```
 
 ---
-### cond1interval
+### condXinterval
 ```json
 "cond1interval": 0.0166666667,
 ```
 *Float (decimal places allowed)*\
-Used to set a specific interval for the tick rate of effects that last for a duration. The default is vaguely 1/60, so about every frame at 60fps, this is also the minimum. A value of 1 would be roughly once per second, although the effect may not tick as many times total as you expect it to. Effects that don't use duration also do not use this.
+Used to set a specific interval for the tick rate of effects that last for a duration. The default is vaguely 1/60, so about every frame at 60fps, this is also the minimum. A value of 1 would be roughly once per second, although the effect may not tick as many times total as you expect it to. Effects that don't use duration also do not use this.\
+You can have up to 5 of these
+```json
+"cond1interval": 0.0166666667,
+"cond2interval": 0.0166666667,
+"cond3interval": 0.0166666667,
+"cond4interval": 0.0166666667,
+"cond5interval": 0.0166666667
+```
 
 ---
-### cond1delayed
+### condXdelayed
 ```json
 "cond1delayed": false,
 ```
 *Boolean (true or false, no speechmarks)*\
-When set to true, HB won't apply the effect until it has counted up to the first tick of the interval rather than beginning the effect immediately.
-
----
-### cond2name
+When set to true, HB won't apply the effect until it has counted up to the first tick of the interval rather than beginning the effect immediately.\
+You can have up to 5 of these
 ```json
-"cond2name": "",
-```
-*String*\
-The name for a second effect the consumable applies when using it.
-
----
-### cond2duration
-```json
-"cond1duration": 0,
-```
-*Float (decimal places allowed)*\
-Duration of the second effect.
-
----
-### cond2power
-```json
-"cond1power": 1,
-```
-*Float (decimal places allowed)*\
-Power of the second effect.
-
----
-### cond2interval
-```json
-"cond1interval": 0.0166666667,
-```
-*Float (decimal places allowed)*\
-Interval of the second effect.
-
----
-### cond2delayed
-```json
+"cond1delayed": false,
 "cond2delayed": false,
-```
-*Boolean (true or false, no speechmarks)*\
-Delay property of the second effect.
-
----
-### cond3name
-```json
-"cond3name": "",
-```
-*String*\
-The name for a third effect the consumable applies when using it.
-
----
-### cond3duration
-```json
-"cond3duration": 0,
-```
-*Float (decimal places allowed)*\
-Duration of the third effect.
-
----
-### cond3power
-```json
-"cond3power": 1,
-```
-*Float (decimal places allowed)*\
-Power of the third effect.
-
----
-### cond3interval
-```json
-"cond3interval": 0.0166666667,
-```
-*Float (decimal places allowed)*\
-Interval of the third effect.
-
----
-### cond3delayed
-```json
 "cond3delayed": false,
-```
-*Boolean (true or false, no speechmarks)*\
-Delay property of the third effect.
-
----
-### cond4name
-```json
-"cond4name": "",
-```
-*String*\
-The name for a fourth effect the consumable applies when using it.
-
----
-### cond4duration
-```json
-"cond4duration": 0,
-```
-*Float (decimal places allowed)*\
-Duration of the fourth effect.
-
----
-### cond4power
-```json
-"cond4power": 1,
-```
-*Float (decimal places allowed)*\
-Power of the fourth effect.
-
----
-### cond4interval
-```json
-"cond4interval": 0.0166666667,
-```
-*Float (decimal places allowed)*\
-Interval of the fourth effect.
-
----
-### cond4delayed
-```json
 "cond4delayed": false,
+"cond5delayed": false
 ```
-*Boolean (true or false, no speechmarks)*\
-Delay property of the fourth effect.
-
----
-### cond5name
-```json
-"cond5name": "",
-```
-*String*\
-The name for a fifth effect the consumable applies when using it. This is the last "slot" for now.
-
----
-### cond5duration
-```json
-"cond5duration": 0,
-```
-*Float (decimal places allowed)*\
-Duration of the fifth effect.
-
----
-### cond5power
-```json
-"cond5power": 1,
-```
-*Float (decimal places allowed)*\
-Power of the fifth effect.
-
----
-### cond5interval
-```json
-"cond5interval": 0.0166666667,
-```
-*Float (decimal places allowed)*\
-Interval of the fifth effect.
-
----
-### cond5delayed
-```json
-"cond5delayed": false,
-```
-*Boolean (true or false, no speechmarks)*\
-Delay property of the fifth effect.
