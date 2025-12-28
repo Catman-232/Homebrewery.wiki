@@ -104,7 +104,7 @@ You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#loc
 This acts like a negative heal when consuming the item, it drains your health directly, this only works due to a patch I added because the vanilla behaviour is to ignore any 0 or lower value. I also added the aspect of it setting your character to the hurt eyes for a bit. Positive values will be turned into negative values. This does not spawn a damage numbers particle on you.
 
 ---
-### condXname
+### cond1name
 ```json
 "cond1name": "",
 ```
@@ -120,7 +120,7 @@ You can have up to 5 of these.
 ```
 
 ---
-### condXduration
+### cond1duration
 ```json
 "cond1duration": 0,
 ```
@@ -136,9 +136,9 @@ You can have up to 5 of these.
 ```
 
 ---
-### condXpower
+### cond1power
 ```json
-"condXpower": 1,
+"cond1power": 1,
 ```
 *Float (decimal places allowed)*\
 Used to set the strength of the effect, some effects do not use this property. Effects that *increase* something, can be made to *decrease* instead by using a negative value. Effects that concern character proportions will check if the value would push the relevant proportion value outside of the range specified in the race's yours and others limits CFG files, which you can find in ``BepInEx > config > HBLimitCFGs``\
@@ -152,7 +152,7 @@ You can have up to 5 of these.
 ```
 
 ---
-### condXinterval
+### cond1interval
 ```json
 "cond1interval": 0.0166666667,
 ```
@@ -168,7 +168,7 @@ You can have up to 5 of these
 ```
 
 ---
-### condXdelayed
+### cond1delayed
 ```json
 "cond1delayed": false,
 ```
