@@ -92,6 +92,26 @@ When true, the helm will cause the character's hair to swap to an alternate vani
 Funnily enough that mesh doesn't appear if you're bald.
 
 ---
+### _blendHelmValue
+```json
+"_blendHelmValue": 0,
+```
+*Float (decimal places allowed)*\
+A value from 0 to 100 that's exclusive to Kubolds and Byrdles. It overrides the shapekey value of the Byrdle's back of head feather spiky bits, which they have a slider for. 100 is completely flattened. It also kind of does the same thing for Kubolds, the spikes on the back of their head become more blunt the closer the setting is to 100. The meshes and armorrenders list shows the values the game's own items are using with the meshes. Below is a general list of values:
+
+<details><summary><b>(CLICK ME) General ranges:</b></summary>
+
+- ``0`` (Most things lol)
+- ``44.4`` (Used by: Wizard Hat, this is common for override meshes so a lot of helmets use 44.4)
+- ``55.6`` (Used by: Sapphite Mindhat)
+- ``73.2`` (Used by: Acolyte and Necromancer Hoods)
+- ``80.4`` (Used by: Festive Hat, Dire Helm, Fishin, Orefinder, and Top Hats.)
+- ``80.5`` (Used by: Dense Helm.)
+- ``84.5`` (Used by: Amberite Helm.)
+- ``100`` (Used by: Spooky Hat, Leather and Leathen Caps, Wizlad Hood, Guardel, Deathknight, Boarus and Frogkicker Helms.)
+</details>
+
+---
 ### _isFullHelm
 ```json
 "_isFullHelm": false,
@@ -116,24 +136,12 @@ When True, the helm will hide the character's ears. This doesn't affect Byrdles.
 When True, the helm will hide the character's misc parts. Imp & Kubold horns, and Poon Antlers, does not affect Byrdles and Changs.
 
 ---
-### _blendHelmValue
+### _hideHair
 ```json
-"_blendHelmValue": 0,
+"_hideHair": false,
 ```
-*Float (decimal places allowed)*\
-A value from 0 to 100 that's exclusive to Kubolds and Byrdles. It overrides the shapekey value of the Byrdle's back of head feather spiky bits, which they have a slider for. 100 is completely flattened. It also kind of does the same thing for Kubolds, the spikes on the back of their head become more blunt the closer the setting is to 100. The meshes and armorrenders list shows the values the game's own items are using with the meshes. Below is a general list of values:
-
-<details><summary><b>(CLICK ME) General ranges:</b></summary>
-
-- ``0`` (Most things lol)
-- ``44.4`` (Used by: Wizard Hat, this is common for override meshes so a lot of helmets use 44.4)
-- ``55.6`` (Used by: Sapphite Mindhat)
-- ``73.2`` (Used by: Acolyte and Necromancer Hoods)
-- ``80.4`` (Used by: Festive Hat, Dire Helm, Fishin, Orefinder, and Top Hats.)
-- ``80.5`` (Used by: Dense Helm.)
-- ``84.5`` (Used by: Amberite Helm.)
-- ``100`` (Used by: Spooky Hat, Leather and Leathen Caps, Wizlad Hood, Guardel, Deathknight, Boarus and Frogkicker Helms.)
-</details>
+*Boolean (true or false, no speechmarks)*\
+When True, this custom property will make HB disable the hair renderer for the wearer, effectively hiding their hair. This used to be a vanilla property but was removed for some reason, I don't think my implementation has much in common with Kiseff's though.
 
 ---
 ### _noFlip
@@ -142,11 +150,3 @@ A value from 0 to 100 that's exclusive to Kubolds and Byrdles. It overrides the 
 ```
 *Boolean (true or false, no speechmarks)*\
 When True, this custom property will make HB check if a player wearing the helm has the left handed toggle on (which mirrors the whole character) and then flip the helm to unmirror it.
-
----
-### _hideHair
-```json
-"_hideHair": false,
-```
-*Boolean (true or false, no speechmarks)*\
-When True, this custom property will make HB disable the hair renderer for the wearer, effectively hiding their hair. This used to be a vanilla property but was removed for some reason, I don't think my implementation has much in common with Kiseff's though.
