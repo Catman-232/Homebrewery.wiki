@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.6.19</sup>\
+<sup>This page was up to date as of version 4.6.40</sup>\
 In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
 
 Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
@@ -31,20 +31,20 @@ Use ``/hb scale save`` to prompt HB to collect up the current values on each of 
 Use ``/hb scale reset`` to prompt HB to reload the values from your save file and send an appearance resync to the server. These values are by default left unedited by effects, so they are generally whatever they were when you loaded or last used the Vanity Mirror.
 
 Valid Subcommands:
-- butt, ass
-- boobs, tits
-- torso, chest
-- belly, tummy
-- arms, biceps
-- muzzle, face
-- voice
-- head
-- height
-- width
-- depth
-- size (uses the HeightWidthDepth consumable effect)
-- save (Store current values into the save file)
-- reset (Reload the save file's values)
+- ``butt``, ``ass``
+- ``boobs``, ``tits``
+- ``torso``, ``chest``
+- ``belly``, ``tummy``
+- ``arms``, ``biceps``
+- ``muzzle``, ``face``
+- ``voice``
+- ``head``
+- ``height``
+- ``width``
+- ``depth``
+- ``size`` (Uses the HeightWidthDepth consumable effect)
+- ``save`` (Store current values into the save file)
+- ``reset`` (Reload the save file's values)
 
 ---
 ### look / eyes
@@ -56,14 +56,14 @@ Valid Subcommands:
 Use this command to mess with your eye state, this uses the Consumable Effect system as well, so that other HB users should see your eyes change too. Using a duration of 0 will make it last forever, at least until something else forces them to a different state, which is only a few things like jump attacking. The names are the same as the aliases for custom eyes, with some extra short ones added. Technically neither parameter is mandatory, but it will complain at you for not specifying a state to use, and then do Center for 2 seconds, if the state isn't recognised it will use Center in that case as well. The default duration is 2 seconds, like the hotkeys do in the UIs where they work.
 
 Valid Eye State names:
-- center, centre, open, opened, o
-- shut, closed, c
-- left, l
-- right, r
-- up, u
-- down, d
-- pissed, angry, mad, p
-- hurt, oof, damage, damaged, h
+- ``center``, ``centre``, ``open``, ``opened``, ``o``
+- ``shut``, ``closed``, ``c``
+- ``left``, ``l``
+- ``right``, ``r``
+- ``up``, ``u``
+- ``down``, ``d``
+- ``pissed``, ``angry``, ``mad``, ``p``
+- ``hurt``, ``oof``, ``damage``, ``damaged``, ``h``
 
 ---
 ### mouth
@@ -82,29 +82,29 @@ As above, but for the mouth, there's only a closed and an open state for the mou
 This command controls the config values for the CameraDX feature added in 4.1.0, it vaguely mimics how Appearance+ handled the camera overriding, but has been optimised slightly, it is off by default and the values of the settings match the vanilla camera properties. If you use the command without a subcommand, it will just toggle the whole thing on or off. These commands update the config settings in the ``Homebrewery.cfg`` file.
 
 Valid Subcommands:
-- on : Turns CameraDX on
-- off : Turns CameraDX off
-- cull, show, hide : Toggles the AlwaysShowPlayer function, which means the player is never culled when the camera is close.
-- fps, orbit, head : Toggles CameraOrbitsHead, which uses an alternate camera follow position that tries to better match where the head is even if your character scale is very high or low.
-- clip, collide : Toggles IgnoreCollision, which should prevent the camera from being pushed towards you when it would normally hit something.
-- min : Followed by a value to set the minimum zoom value, which can be negative to put the camera in front of you like a binoculars effect. Using it without a value will just tell you the current value.
-- max : As above but for the maximum zoom out value.
-- minmax, zoom : combines the two above into one command, with min first then max.
-- step : Followed by a value to set the amount the camera moves when using the scroll wheel to zoom.
-- speed : Followed by a value to set the speed the camera moves when using a controller Dpad to zoom.
-- far, farclip, farclipplane : Using this subcommand without a value will toggle whether the far clipping plane distance is being overridden by a config value or not. Followed by a value it will set the distance, minimum is set to 10 since any closer than that and you risk not being able to see the entire game. Value is 10000 by default. The vanilla setting in the options for this is the Render Distance one.
-- reset : Sets the value back to defaults - Min 0.6, Max 60, Step 35.5, Speed 65.5, other options False.
-- offset : This command lets you change the ranges of the camera position sliders in the Options menu. Without an argument this prints the current settings. The valid arguments are:
-  - up : Followed by a value to set the maximum Vertical offset.
-  - down : Followed by a value to set the minimum Vertical offset.
-  - left : Followed by a value to set the minimum Horizontal offset.
-  - right : Followed by a value to set the maximum Horizontal offset.
-  - reset : Sets the four properties to their default values - Up: 0.15, Down: -0.1, Left: -0.25, Right: 0.25.
-- key, keys, bind : Without an argument this toggles whether the extra zoom keys are on or off. The valid arguments are:
-  - in : Followed by the case sensitive string name of a KeyCode to set the extra key for zooming in.
-  - out : Followed by the case sensitive string name of a KeyCode to set the extra key for zooming out.
-  - step : Toggles whether the extra keys work like the scrollwheel or the controller Dpad, by default it's the Dpad style.
-  - reset: Sets the keybinds to be the defaults of PageDown for zoom in and PageUp for zoom out.
+- ``on``: Turns CameraDX on
+- ``off``: Turns CameraDX off
+- ``cull``, ``show``, ``hide``: Toggles the AlwaysShowPlayer function, which means the player is never culled when the camera is close.
+- ``fps``, ``orbit``, ``head``: Toggles CameraOrbitsHead, which uses an alternate camera follow position that tries to better match where the head is even if your character scale is very high or low.
+- ``clip``, ``collide``: Toggles IgnoreCollision, which should prevent the camera from being pushed towards you when it would normally hit something.
+- ``min``: Followed by a value to set the minimum zoom value, which can be negative to put the camera in front of you like a binoculars effect. Using it without a value will just tell you the current value.
+- ``max``: As above but for the maximum zoom out value.
+- ``minmax``, ``zoom``: combines the two above into one command, with min first then max.
+- ``step``: Followed by a value to set the amount the camera moves when using the scroll wheel to zoom.
+- ``speed``: Followed by a value to set the speed the camera moves when using a controller Dpad to zoom.
+- ``far``, ``farclip``, ``farclipplane``: Using this subcommand without a value will toggle whether the far clipping plane distance is being overridden by a config value or not. Followed by a value it will set the distance, minimum is set to 10 since any closer than that and you risk not being able to see the entire game. Value is 10000 by default. The vanilla setting in the options for this is the Render Distance one.
+- ``reset``: Sets the value back to defaults - Min 0.6, Max 60, Step 35.5, Speed 65.5, other options False.
+- ``offset``: This command lets you change the ranges of the camera position sliders in the Options menu. Without an argument this prints the current settings. The valid arguments are:
+  - ``up``: Followed by a value to set the maximum Vertical offset.
+  - ``down``: Followed by a value to set the minimum Vertical offset.
+  - ``left``: Followed by a value to set the minimum Horizontal offset.
+  - ``right``: Followed by a value to set the maximum Horizontal offset.
+  - ``reset``: Sets the four properties to their default values - Up: 0.15, Down: -0.1, Left: -0.25, Right: 0.25.
+- ``key``, ``keys``, ``bind``: Without an argument this toggles whether the extra zoom keys are on or off. The valid arguments are:
+  - ``in``: Followed by the case sensitive string name of a KeyCode to set the extra key for zooming in.
+  - ``out``: Followed by the case sensitive string name of a KeyCode to set the extra key for zooming out.
+  - ``step``: Toggles whether the extra keys work like the scrollwheel or the controller Dpad, by default it's the Dpad style.
+  - ``reset``: Sets the keybinds to be the defaults of PageDown for zoom in and PageUp for zoom out.
 
 Here's a list of the KeyCodes, I cannot guarantee all of them will actually work.\
 https://docs.unity3d.com/ScriptReference/KeyCode.html#:~:text=Properties  
@@ -123,10 +123,10 @@ This command controls the config values for the consumables' silly food capacity
 I feel like stating here that I do not care about food related kinks at all, I just noticed months ago when patching Use_Consumable() that I could make a custom error message pop-up and felt it was a funny excuse to have a whimsical food stat for consumables. If it's aided your roleplays, then I am glad, if it's annoyed you, then sorry. At least now it's even easier to configure it to your liking.
 
 Valid Subcommands:
-- rate : Followed by a value to set the "digestion" rate, if used without a value it will set itself to the default of 40 seconds, which roughly means -1 every in-game hour. Minimum of 1.
-- cap : Followed by a value to set the "capacity", if used without a value it will set itself to the default of 5. Minimum is 2, since the default food stat for consumables is 2, so it would be a bit of a problem lower than that.
-- bypass : Toggles BypassFoodCapacity on/off, this will make HB ignore the food level and capacity entirely.
-- *value* : Putting a value instead of a subcommand will add/subtract from your food level, but will still clamp to the range of 0 and capacity.
+- ``rate``: Followed by a value to set the "digestion" rate, if used without a value it will set itself to the default of 40 seconds, which roughly means -1 every in-game hour. Minimum of 1.
+- ``cap``: Followed by a value to set the "capacity", if used without a value it will set itself to the default of 5. Minimum is 2, since the default food stat for consumables is 2, so it would be a bit of a problem lower than that.
+- ``bypass``: Toggles BypassFoodCapacity on/off, this will make HB ignore the food level and capacity entirely.
+- ``*value*``: Putting a value instead of a subcommand will add/subtract from your food level, but will still clamp to the range of 0 and capacity.
 
 ---
 ### blink
@@ -140,10 +140,10 @@ This command controls the config values for the BlinkPatch, which I wonder how m
 The default value for BlinkPercent used to be 87, which means it applies when the shapekey value for the eyes is above 87, but some people had not been noticing it working at all, which is why I added it as a config setting in the first place. Since adding this command and testing it, I tried a much lower value and realised I could hardly tell the difference until about 20, where it would look like they were closed too long, so I settled for 30.
 
 Valid Subcommands:
-- on : Turns BlinkPatch on.
-- off : Turns BlinkPatch off.
-- *value* : Sets the value for BlinkPercent, which changes the point where HB tells the eyes to use the closed state during the eye squish animation. Clamped to the range 1 to 99.
-- reset : Sets the value for BlinkPercent to the default of 30.
+- ``on``: Turns BlinkPatch on.
+- ``off``: Turns BlinkPatch off.
+- ``*value*``: Sets the value for BlinkPercent, which changes the point where HB tells the eyes to use the closed state during the eye squish animation. Clamped to the range 1 to 99.
+- ``reset``: Sets the value for BlinkPercent to the default of 30.
 
 ---
 ### unstuck / nudge
@@ -158,13 +158,38 @@ Not much to say about this one, it just lets you manually invoke the nudge that 
 ``/hb call`` (Repeats the previous successful call, or opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
 ``/hb call enok`` (Starts a dialogue with Enok, if he's loaded in your game)\
 <sub>Details:</sub>\
-This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts (which also means in singleplayer) can still contact the Sanctum NPCs while outside of Sanctum. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map.
+This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts can contact the other NPCs if another player is in the zone, loading it for them. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map. Do note it's a little cap sensitive cause of Unity, ideally use uncapitalised!
 
-For convenience I have added an alias for Torta the fisher, whose data name is actually ``_npc_fisher``, to be honest I had no idea his name was Torta before this. So you can use either "torta" or "fisher" to contact him.
+<details><summary><b>(CLICK ME) Valid values:</b></summary>
 
-Similarly you can contact the Vanity Mirror (if you really want to do that instead of just using HB Phone's shortcut) by using "vanity mirror", "vanity" or "mirror" since its data name is actually ``_npc_vanityMirror``
-
-You can specifically call HB Phone or Based Department by using "hb" or "based" as the contact.
+- **Anywhere**
+  - ``hb``,  (Call: Homebrewery Phone.)
+  - ``based`` (Call: Based Department.)
+- **Sanctum**
+  - ``angela`` (Call: Angela Flux, Mystic Guardian.)
+  - ``enok`` (Call: Enok, Fighter Guardian.)
+  - ``sally`` (Call: Sally, Grand Merchant.)
+  - ``vivian`` (Call: Vivian, Enchanter.)
+  - ``torta``, ``fisher`` (Call: Torta, Fisherman.)
+  - ``ruka`` (Call: Ruka, Ore Artisan.)
+  - ``spike`` (Call: Spike, Item Storage.)
+  - ``vanity mirror``, ``vanity``, ``mirror`` (Call: Mirror of Illusion.)
+  - ``trip`` (Call: Trip, Dye Merchant.)
+- **Arcwood Pass**
+  - ``zuula`` (Call: Zuula, Ghost of the Chapel.)
+  - ``frankie`` (Call: Frankie, Merchant.)
+  - ``tesh`` (Call: Tesh, LV6-12 Badge Merchant.)
+  - ``nesh`` (Call: Nesh, LV12-18 Badge Merchant.)
+  - ``trip`` (Call: Trip, Dye Merchant.)
+- **Crescent Keep**
+  - ``rikko`` (Call: Rikko, LV15-20 Badge Merchant.)
+  - ``cotoo`` (Call: Cotoo, LV20-25 Badge Merchant.)
+- **Bularr Fortress**
+  - ``ammagon``, ``porky`` (Call: Ammagon, The Lone.)
+- **Wall of the Stars**
+  - ``craig`` (Call: Craig, Merchant.)
+  - ``trip`` (Call: Trip, Dye Merchant.)
+</details>
 
 ---
 ### wiki
@@ -176,16 +201,16 @@ You can specifically call HB Phone or Based Department by using "hb" or "based" 
 Using this command will open the wiki at a page related to the keyword you entered, or it will try to search the repo's wiki pages for the text you entered. If you don't write a keyword, it will just open the wiki's homepage.
 
 Valid Keywords (so far):
-- commands, cmd : Opens [Chat Commands](https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands)
-- effects, effect, fx : Opens [Consumable-Effects-List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List)
-- guide : Opens [How-to-make-Anything](https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything)
-- item, items : Opens [Properties-that-all-items-can-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have)
-- armor, armour, gear, clothes, clothing : Opens [Properties-that-all-armor-can-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have)
-- cape, capes : Opens [Properties-that-only-Capes-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have)
-- consumables, consumable, food : Opens [Properties-that-only-Consumables-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)
-- dye, dyes : Opens [Properties-that-only-Dyes-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)
-- weapon, weapons : Opens [Properties-that-only-Weapons-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)
-- *any other input* : HB will URLEncode the input, insert it into the Github Repo search URL, preconfigured for this Repo and Wiki pages, and open it.
+- ``commands``, ``cmd``: Opens [Chat Commands](https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands)
+- ``effects``, ``effect``, ``fx``: Opens [Consumable-Effects-List](https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List)
+- ``guide``: Opens [How-to-make-Anything](https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything)
+- ``item``, ``items``: Opens [Properties-that-all-items-can-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have)
+- ``armor``, ``armour``, ``gear``, ``clothes``, ``clothing``: Opens [Properties-that-all-armor-can-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have)
+- ``cape``, ``capes``: Opens [Properties-that-only-Capes-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have)
+- ``consumables``, ``consumable``, ``food``: Opens [Properties-that-only-Consumables-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)
+- ``dye``, ``dyes``: Opens [Properties-that-only-Dyes-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)
+- ``weapon``, ``weapons``: Opens [Properties-that-only-Weapons-have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)
+- ``*any other input*``: HB will URLEncode the input, insert it into the Github Repo search URL, preconfigured for this Repo and Wiki pages, and open it.
 
 ---
 ### xyz
@@ -249,9 +274,9 @@ This command lets you use the emote that shows off an item, the one that happens
 This command lets you use a freecam implementation I put together, and it doesn't involve the character flying around. You can toggle locking the camera in place and allowing your character to move. You can also toggle the movement to be world aligned rather than camera direction based. The controls are the same as the movement controls, with jump being up and dash being down. You can also use the zoom inputs to move the camera forward and backwards at a quarter of the movement speed.
 
 Valid Subcommands:
-- lock : Toggles the camera movement to be locked and the character movement to be unlocked. If freecam is not on, this subcommand will turn on freecam and toggle this setting at the same time.
-- axis : Toggles whether the camera moves relative to the world orientation or the camera's direction. By default it is the camera direction, which is to say moving forward goes in the direction the camera is facing in even if you point it up or down.
-- speed : Followed by a value to set the movement speed of the camera flight. Default is 40, which matches the base movement speed of players. Minimum is 1.
+- ``lock``: Toggles the camera movement to be locked and the character movement to be unlocked. If freecam is not on, this subcommand will turn on freecam and toggle this setting at the same time.
+- ``axis``: Toggles whether the camera moves relative to the world orientation or the camera's direction. By default it is the camera direction, which is to say moving forward goes in the direction the camera is facing in even if you point it up or down.
+- ``speed``: Followed by a value to set the movement speed of the camera flight. Default is 40, which matches the base movement speed of players. Minimum is 1.
 
 ---
 ### time
@@ -265,15 +290,15 @@ Valid Subcommands:
 This command lets you mess with the day/night cycle, it can only be used as a server host or in singleplayer since the time of day property is handled serverside.
 
 Valid Subcommands:
-- stop : Stops time by setting the cycle speed to 0.
-- go : Resumes time by setting the cycle speed back to normal.
-- morning : Sets the time to 6am.
-- day : Sets the time to 12pm.
-- evening : Sets the time to 8pm.
-- night : Sets the time to 0/12am.
-- A value suffixed with "am" : HB will try to parse the value to a time within 1 to 12 inclusive and use it to set the time E.g. "4am".
-- A value suffixed with "pm" : As above but for PM times E.g. "6pm".
-- A value on its own : HB will try to parse the value to a time within 1 to 24 inclusive, and convert it from 24 Hour to 12 Hour E.g. "22" => 10pm.
+- ``stop``: Stops time by setting the cycle speed to 0.
+- ``go``: Resumes time by setting the cycle speed back to normal.
+- ``morning``: Sets the time to 6am.
+- ``day``: Sets the time to 12pm.
+- ``evening``: Sets the time to 8pm.
+- ``night``: Sets the time to 0/12am.
+- ``A value suffixed with "am"``: HB will try to parse the value to a time within 1 to 12 inclusive and use it to set the time E.g. "4am".
+- ``A value suffixed with "pm"``: As above but for PM times E.g. "6pm".
+- ``A value on its own``: HB will try to parse the value to a time within 1 to 24 inclusive, and convert it from 24 Hour to 12 Hour E.g. "22" => 10pm.
 
 ---
 ### jiggle
@@ -291,7 +316,7 @@ Valid Subcommands:
 - ``boob``, ``boobs``, ``tits``, ``breasts``
 - ``ear``, ``ears``
 - ``tail``
-- ``reload`` (Tells BepInEx to reload the config file itself, loading any changes you might have made to it outside of the game)
+- ``reload`` (Tells BepInEx to reload the config file itself, loading any changes you might have made to it outside of the game.)
 
 Property Names:
 - ``S``, ``stiff``, ``stiffness``
