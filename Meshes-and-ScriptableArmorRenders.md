@@ -8,11 +8,15 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ---
 ## Capes
 [Shortcut back to capeMesh](./How-do-I-make-a-Cape%3F#capemesh)
+
+<details open><summary><b>(CLICK ME) Capes</b></summary>
+
 ### cape01
 ![cape01](../raw/main/User%20Manual%20Images/ModelRefs/cape01.png)
 
 ### cape02
 ![cape02](../raw/main/User%20Manual%20Images/ModelRefs/cape02.png)
+</details>
 
 ---
 ## Collars
@@ -285,9 +289,13 @@ Removed in 72025.a4. HB will be reimplementing it eventually.\
 ---
 ## Robeskirts
 [Shortcut back to robeSkirtRender](./How-do-I-make-a-Chestpiece%3F#robeskirt)
+
+<details open><summary><b>(CLICK ME) Robeskirts</b></summary>
+
 ### robeSkirt
 Was called ``robeSkirt01`` in 1.6.2b.\
 ![robeSkirt](../raw/main/User%20Manual%20Images/ModelRefs/robeSkirt01.png)
+</details>
 
 ---
 ## Hipmeshes
