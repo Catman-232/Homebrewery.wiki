@@ -1,28 +1,30 @@
-<sup>This page was up to date as of version 4.6.3</sup>\
+<sup>This page was up to date as of version 4.6.40</sup>\
 [Shortcut back to Consumables "cond1name"](./Properties-that-only-Consumables-have#cond1name)
 ### "removeall" or "clearall" or "clear"
 Ends and removes all other effects immediately, same as if you die.
 
 ### "damage"
-Does a self-damage effect with the damage number particle. With a Duration setting, this will apply the Power amount per Interval. I think a negative Power here would just do nothing.
+Does a self-damage effect with the damage number particle. With a Duration setting, this will apply the Power amount per Interval. Setting it to 0 or negative will just make it "Miss", it can occasionally get blocked as well.
 
-### "hurt" or "gash"
-Applies the Gash condition effect to you. Does not use Duration or Interval.
+### "gash" or "hurt"
+Applies the Gash condition effect to you. Does not use Duration, Power or Interval.
 
 ### "cold"
-Applies the Cold condition effect to you. Does not use Duration or Interval.
+Applies the Cold condition effect to you. Does not use Duration, Power or Interval.
 
-### "spicy" or "burn"
+### "burn" or "spicy"
 Applies the Burn condition effect to you. Does not use Duration or Interval.
 
 ### "gravity"
-Alters your gravity, positive or negative values accepted. I don't know what would happen if you used an Interval for this effect. This effect is Safe Zone Only. I reccomend low values like 0.15 for lowered gravity.
+Alters your gravity, positive or negative values accepted. Interval works on this effect but no clue what its actually doing. This effect is Safe Zone Only. I recommend low values like 0.15 for lowered gravity.
 
 ### "speed" or "hyper"
-Alters your movement speed. Low or negative values will stop you from being able to move. I don't know what an Interval would do for this effect. This effect is Safe Zone Only. I reccomend not going too high with the value as this scales as a multiplier, something high can cause you to crash from going too fast. Don't make me have to implement a limit!
+Alters your movement speed. Low values only give a small boost while negative boosts reduce your speed. Interval works on this effect but no clue what its actually doing. This effect is Safe Zone Only. I recommend not going too high with the value as this scales as a multiplier, something high can cause you to crash from going too fast. Don't make me have to implement a limit!\
+The game directly adds this float to your "Mov Spd%" stat in-game on top of your current Movement Speed: ``0.01 = 1%`` ``0.1 = 10%``, ``1 = 100%``, ``10 = 1000%``, etc, same applies to negative.
 
 ### "jump" or "superjump"
-Alters your jump strength. Low or negative values will probably stop you from being able to jump. I don't know what an Interval would do for this effect. This effect is Safe Zone Only. Like "speed" above, this will probably be problematic for your game if you set it too high.
+Alters your jump strength. Low values only give a small boost while negative boosts reduce your jump strength.
+Interval works on this effect but no clue what its actually doing. This effect is Safe Zone Only. Similar to "speed" above in both problematic and scaling. (I think)
 
 ### "hide" or "invis" or "invisible"
 Sets you to the invisible state like Mist Veil does. Does not use Power or Interval. This effect is Safe Zone Only.
@@ -31,7 +33,7 @@ Sets you to the invisible state like Mist Veil does. Does not use Power or Inter
 Effectively just a macro for sending "/sit" in chat. Does not use Duration, Power or Interval.
 
 ### "sit2"
-Effectively just a macro for sending "/sit2" in chat. Does not use Duration, Power or Interval. (Normally this would just become /sit for non-Chang, but if a mod alters that, who knows?)
+Effectively just a macro for sending "/sit2" in chat. Does not use Duration, Power or Interval. (Normally this would just become /sit for non-Imp & non-Chang, but if a mod alters that, who knows?)
 
 ### "dance" or "bustamove"
 Effectively just a macro for sending "/dance" in chat. Does not use Duration, Power or Interval.
@@ -58,7 +60,7 @@ Effectively just a macro for sending "/shrug" in chat. Does not use Duration, Po
 Effectively just a macro for sending "/clap" in chat. Does not use Duration, Power or Interval.
 
 ### "drunk"
-Applies a special stacking debuff that progressively gets worse with shaking and swaying the camera, changing your movement speed, pulsing the FOV, and increasing the chance that your attacks will miss. It's pretty awful imo haha. Each instance of the effect adds its own Power to the Drunk stat in the CondEffectManager, the same amount is removed when the instance wears off. I don't know what Interval would do for this effect.
+Applies a special stacking debuff that progressively gets worse with shaking and swaying the camera, changing your movement speed, pulsing the FOV, and increasing the chance that your attacks will miss. It's pretty awful imo haha. Each instance of the effect adds its own Power to the Drunk stat in the CondEffectManager, the same amount is removed when the instance wears off. Does not use Interval.
 
 ### "sober"
 Removes all drunk effects. Does not use Duration, Power or Interval.
@@ -73,7 +75,7 @@ Applies a permanent* sliding Hue wheel effect to your body and hair. Does not us
 Applies a permanent* sliding Hue wheel effect to your misc thing. Does not use Duration, Power or Interval.
 
 ### "hairwash"
-Searches for hair/fur dye effects like the two above and ends them immediately. Does not use Duration, Power or Interval.
+Searches for rainbow dye effects like the three above and ends them immediately. Does not use Duration, Power or Interval.
 
 ### "chestbinded"
 Toggles the boobs on/off. Does not use Duration, Power or Interval.
@@ -89,7 +91,7 @@ Applies the flattened state to your character. Does not use Power or Interval.\
 **Currently disabled due to Kiseff removing the code it was operating with!**
 
 ### "knockback"
-Hits your character in a random generally upwards direction, does not deal damage. Power scales the force of the hit, but it caps at something like 80 I think. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you. Hopefully. Does not use Duration or Interval.
+Hits your character in a random generally upwards direction, does not deal damage. Power scales the force of the hit, but it caps at something like 80 I think. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you, hopefully. Does not use Duration or Interval.
 
 ### "fallforwards"
 Rotates your character to face straight down. Does not use Duration, Power or Interval.
@@ -98,18 +100,18 @@ Rotates your character to face straight down. Does not use Duration, Power or In
 Rotates your character to face straight up. Does not use Duration, Power or Interval.
 
 ### "flip"
-Rotates your character to frontflip or backflip, will stop when hitting the ground unless the power is very high. Power is how much you move per Interval, negative will reverse the direction. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you. Hopefully.
+Rotates your character to frontflip or backflip, will stop when hitting the ground unless the power is very high, where it gets violent. Power is how much you move per Interval, negative will reverse the direction. Strafe will try to counteract its effects but it just struggles at higher strengths. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you, hopefully.
 
 ### "spin"
 Rotates your character to spin around. Power is how much you move per Interval, negative will reverse the direction.
 
 ### "roll"
-Rotates your character to roll, like a barrel roll, will stop when hitting the ground unless the power is very high. Power is how much you move per Interval, negative will reverse the direction. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you. Hopefully.
+Rotates your character to roll, like a barrel, will stop when hitting the ground unless the power is very high, where it gets violent. Power is how much you move per Interval, negative will reverse the direction. Strafe will try to counteract its effects but it just struggles at higher strengths. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you, hopefully.
 
 ### "boobs" or "megamilk"
 Alters your boobs size. Obviously you won't see anything happen if the boobs *are not* toggled on. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
 
-### "butt" , "cakedup"
+### "butt" or "cakedup"
 Alters your butt size. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
 
 ### "belly" or "muffintop"
@@ -140,7 +142,7 @@ Alters your depth, this applies to the Z axis of your character's Transform (You
 Alters your arms size. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
 
 ### "torso"
-Alters your arms size. Obviously you won't see anything happen if the boobs *are* toggled on. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
+Alters your torso size. Obviously you won't see anything happen if the boobs *are* toggled on. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
 
 ### "voicepitch"
 Alters your voice pitch. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
