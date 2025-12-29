@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.0.0</sup>\
+<sup>This page was up to date as of version 4.6.40</sup>\
 This guide will cover things that are also on [Thunderstore's wiki.](https://wiki.thunderstore.io/)
 
 Assuming you have set up your metadata files accordingly (See [How to configure your content pack mod package](./How-to-configure-your-content-pack-mod-package)), you are now ready to make the zip package and upload it to Thunderstore. 
@@ -6,7 +6,7 @@ Assuming you have set up your metadata files accordingly (See [How to configure 
 # Make the zip
 Select the four metadata files and the plugins folder, right click on them, find ``Send to >`` and then click on ``Compressed (zipped) folder``. 
 
-This will make a new zip file and have name edit mode active so you can rename it immediately, I don't think it particularly matters what you call it but you might as well name it the same as your content pack folder anyway. For example: making a zip for ``Catman-ExamplePack``, and naming it ``Catman-ExamplePack.zip`` (If you have file extensions set to hidden, you don't need to add .zip to the filename, it should already be there!)
+This will make a new zip file and have name edit mode active so you can rename it immediately, It doesn't particularly matter what you call it but you might as well name it the same as your content pack folder anyway. For example: making a zip for ``Catman-ExamplePack``, and naming it ``Catman-ExamplePack.zip`` (If you have file extensions set to hidden, you don't need to add .zip to the filename, it should already be there!)
 
 ---
 # Log in to Thunderstore and make a "team"
@@ -22,7 +22,7 @@ Thunderstore defaults to Risk of Rain 2 on all of the settings pages, so you'll 
 
 - Team : Select your Team from the first dropdown.
 - Communities: Select ``ATLYSS``, it'll be right at the top by default since we're on the Atlyss page already, do not select any others, obviously.
-- Categories: Select ``Mods`` at the very least, we don't have any specialised categories yet.
+- Categories: Select ``Assets`` at the very least, you can add other tags if you'd like but don't add ``modpacks`` or ``bundles``, especially not modpacks!
 - Contains NSFW content: You must check this box if your content pack contains nudity or any other adult content!
 
 Now drag your zip onto the button labelled ``Choose or drag file here``, or click on it and use the File Explorer to select your zip file. 
@@ -34,9 +34,13 @@ Assuming you've gotten everything sorted out correctly, you shouldn't run into a
 > It can take an hour or two for the Thunderstore API to offer the mod to mod manager users, so please be patient!
 ---
 # Updating a mod
-When you want to update a mod, you have to make sure that the "name" in the ``manifest.json`` is the same, and that the "version_number" is higher than the current version. On the Upload Package page, you need to select the same Team that you used previously, and select ATLYSS in the communities again of course. You don't need to reselect the Categories, if you leave it empty, Thunderstore will keep the previously selected ones.
+When you want to update a mod, you have to make sure that the "name" in the ``manifest.json`` is the same, and that the "version_number" is higher than the current version. On the Upload Package page, you need to select the same Team that you used previously, and select ATLYSS in the communities again of course.
 
 > [!IMPORTANT]
 > _You **do** need to check the NSFW box again if you had it checked previously._
+
+> [!TIP]
+> Categories are sticky and won't need to be added every upload, instead adding new ones during upload is merely additional!\
+> You can go to your mod's page and click on ``Mod Package`` at the top right, where you can change the categories there yourself, add, remove, or reorder! Here is also where you deprecate and undeprecate your mod, unless you have a reason to do this, I advise against it!
 
 Remember to update your ``CHANGELOG.md`` and your ``README.md`` if neccesary!
