@@ -4,6 +4,8 @@ All of these screenshots are of items I made purely for this purpose, and I have
 
 # Meshes
 These parts are all **Mesh** type, they will work in **any field that requires a Mesh**. They **will not** work where a **ScriptableArmorRender** is expected.
+
+---
 ## Capes
 [Shortcut back to capeMesh](./How-do-I-make-a-Cape%3F#capemesh)
 ### cape01
@@ -12,8 +14,12 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 ### cape02
 ![cape02](../raw/main/User%20Manual%20Images/ModelRefs/cape02.png)
 
+---
 ## Collars
 [Shortcut back to neckCollarMesh](./How-do-I-make-a-Chestpiece%3F#neckcollarmesh)
+
+<details><summary><b>(CLICK ME) Collars</b></summary>
+
 ### _collar_00
 ![_collar_00](../raw/main/User%20Manual%20Images/ModelRefs/_collar_00.png)
 
@@ -60,10 +66,15 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 
 ### vikingArmor_shoulderPad
 ![vikingArmor_shoulderPad](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_shoulderPad.png)
+</details>
 
+---
 ## _helmOverrideMesh (Previously just "Halos")
 These meshes are most commonly used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property, but Kiseff has started using this for other things like fullHelm.\
 [Shortcut back to helmOverrideMesh](./How-do-I-make-a-Helm%3F#helmoverridemesh)
+
+<details><summary><b>(CLICK ME) _helemOverrideMesh</b></summary>
+
 ### helm_bumpHat
 ![helm_bumpHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_bumpHat.png)
 
@@ -180,9 +191,14 @@ These meshes are most commonly used in the _helmOverrideMesh field by Helms that
 
 ### helm_wizardHat
 ![helm_wizardHat](../raw/main/User%20Manual%20Images/ModelRefs/helm_wizardHat.png)
+</details>
 
+---
 ## Shields
 [Shortcut back to shieldMesh](./How-do-I-make-a-Shield%3F#shieldmesh)
+
+<details><summary><b>(CLICK ME) Shields</b></summary>
+
 ### _shield_01
 ![_shield_01](../raw/main/User%20Manual%20Images/ModelRefs/_shield_01.png)
 
@@ -221,11 +237,18 @@ These meshes are most commonly used in the _helmOverrideMesh field by Helms that
 
 ### _shield_12
 ![_shield_12](../raw/main/User%20Manual%20Images/ModelRefs/_shield_12.png)
+</details>
 
+---
 # ScriptableArmorRenders
 These parts are all **ScriptableArmorRender** type, they will work in **any field that requires a ScriptableArmorRender**. They **will not** work where a **Mesh** is expected.
+
+---
 ## Chestrenders
 [Shortcut back to chestRenderDisplay](./How-do-I-make-a-Chestpiece%3F#chestrender)
+
+<details><summary><b>(CLICK ME) Chestrenders</b></summary>
+
 ### chestpads01
 Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![chestpads01](../raw/main/User%20Manual%20Images/ModelRefs/chestpads01.png)
@@ -257,15 +280,21 @@ Was called ``chestTabard03`` in 1.6.2b.\
 ### chestVest01
 Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![chestVest01](../raw/main/User%20Manual%20Images/ModelRefs/chestVest01.png)
+</details>
 
+---
 ## Robeskirts
 [Shortcut back to robeSkirtRender](./How-do-I-make-a-Chestpiece%3F#robeskirt)
 ### robeSkirt
 Was called ``robeSkirt01`` in 1.6.2b.\
 ![robeSkirt](../raw/main/User%20Manual%20Images/ModelRefs/robeSkirt01.png)
 
+---
 ## Hipmeshes
 [Shortcut back to hipMeshDisplay](./How-do-I-make-a-Chestpiece%3F#hipmeshdisplay)
+
+<details><summary><b>(CLICK ME) Hipmeshes</b></summary>
+
 ### hipMesh_00
 Was called ``legPads03`` in 1.6.2b.\
 ![hipMesh_00](../raw/main/User%20Manual%20Images/ModelRefs/legPads03.png)
@@ -287,13 +316,18 @@ Was called ``armCuff02`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS
 ### armCuffs_02
 Was called ``armCuff03`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS A NEW PICTURE.\
 ![armCuffs_02](../raw/main/User%20Manual%20Images/ModelRefs/armCuff03.png)
+</details>
 
+---
 ## Helms
 [Shortcut back to helmRenderDisplay](./How-do-I-make-a-Helm%3F#helmrender)
+
+<details><summary><b>(CLICK ME) Helms</b></summary>
+
 ### carbuncleHat
 Added in 72025.a4. NEEDS A PICTURE.\
 ![carbuncleHat](../raw/main/User%20Manual%20Images/ModelRefs/carbuncleHat.png)\
-Items using this should have a blendHelmValue of XX
+Items using this should have a blendHelmValue of 44.4
 
 ### crown
 *Seems to be nothing, maybe unfinished or forgotten?*\
@@ -310,11 +344,11 @@ Items using this should have a blendHelmValue of 80.4
 ### fullHelm
 Added in 72025.a4. NEEDS A PICTURE.\
 ![fullHelm](../raw/main/User%20Manual%20Images/ModelRefs/fullHelm.png)\
-Items using this should have a blendHelmValue of XX
+Items using this should have a blendHelmValue of 100
 
 ### glasses01
 ![glasses01](../raw/main/User%20Manual%20Images/ModelRefs/glasses01.png)\
-Items using this should have a blendHelmValue of 0.
+Items using this should have a blendHelmValue of 0
 
 ### halo and halo_01
 These two are used by all the Halos, it has no physical appearance by itself, it merely acts as a placement point for the override mesh. Items using them should have a blendHelmValue of 0.
@@ -331,9 +365,14 @@ Items using this should have a blendHelmValue of 100.0
 ### wizardHat01
 ![wizardHat01](../raw/main/User%20Manual%20Images/ModelRefs/wizardHat01.png)\
 Items using this should have a blendHelmValue of 44.4
+</details>
 
+---
 ## Legpieces
 [Shortcut back to legPieceRender](./How-do-I-make-Leggings%3F#legpiecerender)
+
+<details><summary><b>(CLICK ME) Legpieces</b></summary>
+
 ### beltSash01
 Removed in 72025.a4. HB will be reimplementing it eventually.\
 ![beltSash01](../raw/main/User%20Manual%20Images/ModelRefs/beltSash01.png)
@@ -369,3 +408,4 @@ Removed in 72025.a4. HB will be reimplementing it eventually.\
 ### legCuffs_01
 Was called ``shinPads01`` in 1.6.2b. The UV layout was changed in 72025.a4!\
 ![legCuffs_01](../raw/main/User%20Manual%20Images/ModelRefs/shinPads01.png)
+</details>
