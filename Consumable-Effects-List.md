@@ -106,7 +106,7 @@ Rotates your character to frontflip or backflip, will stop when hitting the grou
 Rotates your character to spin around. Power is how much you move per Interval, negative will reverse the direction.
 
 ### "roll"
-Rotates your character to roll, like a barrel, will stop when hitting the ground unless the power is very high, where it gets violent. Power is how much you move per Interval, negative will reverse the direction. Strafe will try to counteract its effects but it just struggles at higher strengths. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you, hopefully.
+Rotates your character to roll, like a barrel, it will clip through the ground like flip. Power is how much you move per Interval, negative will reverse the direction. Strafe will try to counteract its effects but it just struggles at higher strengths. It has a tendency to get you stuck in the ground, if this happens, jumping a couple times will hopefully activate the nudge to save you, hopefully.
 
 ### "boobs" or "megamilk"
 Alters your boobs size. Obviously you won't see anything happen if the boobs *are not* toggled on. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
