@@ -1,5 +1,4 @@
-<sup>This page was up to date as of version 4.1.0</sup>
-
+<sup>This page was up to date as of version 4.6.40</sup>\
 *Anything? That's a bit vague!*
 
 Homebrewery is designed with a "folder structure as context" mentality, to keep things intuitive (I hope). The ``HomebreweryFiles`` folder inside a content pack may contain a folder for every type of thing that HB can import.
@@ -8,6 +7,7 @@ At the moment this list of folder names is:
 * ArmorRender
 * Cape
 * Chestpiece
+* Consumable
 * Dye
 * Eyes
 * Hair
@@ -37,11 +37,13 @@ Additonally, inside of Eyes, Mouth and Skin are these Race folders:
 
 ---
 ## The ThingFolder
-Inside of the Type folders (or Race folders) is where you put folders representing the thing itself. So for example ``BunhostEars`` inside ``Helm``; or ``SaucyGoblin_MeatsDSLs`` inside ``Imp``, inside ``Mouth``. This folder name is generally used as part of the internal naming of the thing, this is important for ``ArmorRender``, ``Mesh`` and ``SFX`` imports especially as you will need to refer to them by their internal name in the params files of items.
+Inside of the Type folders (or Race folders) is where you put subfolders representing the thing itself. So for example ``BunhostEars`` inside ``Helm``; or ``SaucyGoblin_MeatsDSLs`` inside ``Imp``, inside ``Mouth``. This folder name is generally used as part of the internal naming of the thing, this is important for ``ArmorRender``, ``Mesh`` and ``SFX`` imports especially as you will need to refer to them by their internal name in the params files of items.
 
 The Bunhost Ears Helm's param file has the line ``"_helmRender": "Catman-Homebrewery-ArmorRender-BunhostEars",``. This naming convention states the name of the content pack folder, the type of thing it is, and the name of the thing's folder. Indeed, Homebrewery (referred to by its alias ``Catman-Homebrewery``) contains the ``ArmorRender`` folder, and inside it is a ``BunhostEars`` folder (containing the glb file for the model).
 
 The Can of Whoop Ass Consumable's param file has the line ``"usesound": "Catman-Homebrewery-SFX-MeteorSmash-UseSound",``. This is the same naming convention as above except that things in the ``SFX`` folder can contain more than one file, so you have to specify which one by its file name.
+
+You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#local#-ArmorRender-BunhostEars`` or ``#local#-SFX-MeteorSmash-UseSound``.
 
 > [!CAUTION]
 >**ThingFolder names should ideally not be changed!**\
@@ -58,7 +60,7 @@ The Can of Whoop Ass Consumable's param file has the line ``"usesound": "Catman-
 
 ---
 ## The Template Folders
-Inside Homebrewery's own ``HomebreweryFiles``, you can find an extra folder called ``Template``. This folder contains a prefab ThingFolder for each item you can make with HB (e.g. Capes, Chestpieces, Consumables, Dyes, Helms, Leggings, Shields, Trade Items, Weapons). You can copy and paste these to use as the basis of custom items you are making, they all contain a ``param.txt`` with examples of the properties each item type can have, as well as an ``icon.png``, and a filler texture for every model part for the gear items. The Chestpiece and Leggings templates feature edits of Kiseff's own UV map textures for body and legs.\
+Inside Homebrewery's own ``HomebreweryFiles``, you can find an extra folder called ``Template``. This folder contains a prefab ThingFolder for each item you can make with HB (e.g. Capes, Chestpieces, Consumables, Dyes, Helms, Leggings, Shields, Trade Items, Weapons). You can copy and paste these to use as the basis of custom items you are making, they all contain a ``param.txthb`` with examples of the properties each item type can have, as well as an ``icon.png``, and a filler texture for every model part for the gear items. The Chestpiece and Leggings templates feature edits of Kiseff's own UV map textures for body and legs.\
 ![HomebreweryFiles folder, highlighting the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/01.png)
 ![Inside the Template folder](../raw/main/User%20Manual%20Images/MakeAnything/02.png)
 
