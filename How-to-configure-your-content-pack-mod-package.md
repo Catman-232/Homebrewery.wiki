@@ -1,9 +1,9 @@
-<sup>This page was up to date as of version 4.3.0</sup>\
+<sup>This page was up to date as of version 4.6.40</sup>\
 This guide will cover things that are also on [Thunderstore's wiki.](https://wiki.thunderstore.io/)
 
 Thunderstore mods are uploaded as ``zip`` files containing four metadata files, plus whatever the mod's content is, which will be inside the ``plugins`` folder, your ``HomebreweryFiles`` should be inside this folder. It is <ins>**mandatory**</ins> that it is a ``zip`` file, it <ins>**cannot**</ins> be one of those fancy alternatives like ``7z`` or ``rar`` because those require specific programs to be handled, r2Modman uses your operating system's innate ability to handle ``zip`` files in order to install mods. 
 
-The four metadata files are ``manifest.json``, ``icon.png``, ``README.md`` and ``CHANGELOG.md``. The Changelog file is optional but reccomended so people can know what has even been changed/added in an update.
+The four metadata files are ``manifest.json``, ``icon.png``, ``README.md`` and ``CHANGELOG.md``. The Changelog file is optional but recommended so people can know what has even been changed/added in an update.
 
 ---
 # manifest.json
@@ -16,7 +16,7 @@ This is what the content of this file typically looks like. All of these propert
   "website_url": "https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual",
   "description": "This is an example of a Homebrewery content pack!",
   "dependencies": [
-    "Catman232-Homebrewery-4.0.0"
+    "Catman232-Homebrewery-4.6.40"
   ]
 }
 ```
@@ -32,15 +32,15 @@ This is not actually a property that Thunderstore uses, rather this is the equiv
 Must be in that three numbers separated by periods format which represents a count of Major . Minor . Patch updates. It is conventional to set one to 0 if you have increased the one to its left. (E.g. 1.2.13 becomes 1.3.0). When you want to update the mod, you need this version number to be at least 1 Patch higher than the current version. You obviously cannot submit a lower version or the same version. It doesn't matter what version number you start with, 0.0.1 is fine, and is good for representing something that is work in progress.
 
 ### website_url
-Use this to link to a social media account, or whatever else you want. You must leave this set to ``""`` if you have no website you want to link to, but I reccomend linking to [this Github wiki](https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual), or the [Atlyss Modding Central Discord server.](https://discord.gg/hQceRJ7pEW)
+Use this to link to a social media account, or whatever else you want. You must leave this set to ``""`` if you have no website you want to link to, but I recommend linking to [this Github wiki](https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual), or the [Atlyss Modding Central Discord server.](https://discord.gg/hQceRJ7pEW)
 
 ### description
 This is the tagline description that appears in the mods list under the mod's name and icon. Keep it brief, you can use the readme file for in-depth description of the mod's contents.
 
 ### dependencies
-This is an array of the dependency strings of mods that your mod requires in order to function, which in your case will just be ``Catman232-Homebrewery-4.0.0``. You don't really need to add or remove anything from here unless you feel the need to raise the version number of Homebrewery to the current one, but the mod manager will automatically get the latest version of any dependencies anyway, so you do not need to update this string just because Homebrewery has updated. Reasonably, you could add someone else's content pack's dependency string here if you were using a custom model from their pack, you can easily find the dependency string on the mod's page on Thunderstore.
+This is an array of the dependency strings of mods that your mod requires in order to function, which in your case will just be ``Catman232-Homebrewery-4.6.40``. You don't really need to add or remove anything from here unless you feel the need to raise the version number of Homebrewery to the current one, but the mod manager will automatically get the latest version of any dependencies anyway, so you do not need to update this string just because Homebrewery has updated. Reasonably, you could add someone else's content pack's dependency string here if you were using a custom model from their pack, you can easily find the dependency string on the mod's page on Thunderstore.
 
-**You should not have the dependency strings for AtlyssGLTF or CodeYapper! The mod manager will pull those through the dependencies that Homebrewery itself has, adding them to your content pack will cause unexpected behaviour to occur when handling the mod installs!**
+**You should not have the dependency strings for AtlyssGLTF, CodeYapper, or anything else Homebrewery depends on! The mod manager will pull those through the dependencies that Homebrewery itself has, adding them to your content pack will cause unexpected behaviour to occur when handling the mod installs!**
 
 ---
 # icon.png
