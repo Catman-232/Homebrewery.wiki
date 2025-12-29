@@ -13,14 +13,15 @@ Applies the Gash condition effect to you. Does not use Duration, Power or Interv
 Applies the Cold condition effect to you. Does not use Duration, Power or Interval.
 
 ### "burn" or "spicy"
-Applies the Burn condition effect to you. Does not use Duration or Interval.
+Applies the Burn condition effect to you. Does not use Duration, Power or Interval.
 
 ### "gravity"
 Alters your gravity, positive or negative values accepted. Interval works on this effect but no clue what its actually doing. This effect is Safe Zone Only. I recommend low values like 0.15 for lowered gravity.
 
 ### "speed" or "hyper"
 Alters your movement speed. Low values only give a small boost while negative boosts reduce your speed. Interval works on this effect but no clue what its actually doing. This effect is Safe Zone Only. I recommend not going too high with the value as this scales as a multiplier, something high can cause you to crash from going too fast. Don't make me have to implement a limit!\
-The game directly adds this float to your "Mov Spd%" stat in-game on top of your current Movement Speed: ``0.01 = 1%`` ``0.1 = 10%``, ``1 = 100%``, ``10 = 1000%``, etc, same applies to negative.
+The game directly adds this float to your "Mov Spd%" stat in-game on top of your current Movement Speed: \
+```0.01 = 1%, 0.1 = 10%, 1 = 100%, 10 = 1000%```, etc, same applies to negative.
 
 ### "jump" or "superjump"
 Alters your jump strength. Low values only give a small boost while negative boosts reduce your jump strength.
