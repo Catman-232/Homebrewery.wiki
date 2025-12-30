@@ -178,9 +178,14 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 ### maidArmor_collar
 Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.\
 ![maidArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/maidArmor_collar.png)
+</details>
 
+---
 ## Shoulderpads
 [Shortcut back to shoulderpadMesh](./How-do-I-make-a-Chestpiece%3F#shoulderpad)
+
+<details><summary><b>(CLICK ME) Shoulderpads</b></summary>
+
 ### _shoulderpad_00
 ![_shoulderpad_00](../raw/main/User%20Manual%20Images/ModelRefs/_shoulderpad_00.png)
 
@@ -202,7 +207,7 @@ Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Sto
 ## Capes
 [Shortcut back to capeMesh](./How-do-I-make-a-Cape%3F#capemesh)
 
-<details open><summary><b>(CLICK ME) Capes</b></summary>
+<details><summary><b>(CLICK ME) Capes</b></summary>
 
 ### cape01
 ![cape01](../raw/main/User%20Manual%20Images/ModelRefs/cape01.png)
@@ -351,7 +356,7 @@ Removed in 72025.a4. HB will be reimplementing it eventually.\
 ## Robeskirts
 [Shortcut back to robeSkirtRender](./How-do-I-make-a-Chestpiece%3F#robeskirt)
 
-<details open><summary><b>(CLICK ME) Robeskirts</b></summary>
+<details><summary><b>(CLICK ME) Robeskirts</b></summary>
 
 ### robeSkirt
 Was called ``robeSkirt01`` in 1.6.2b.\
@@ -362,7 +367,7 @@ Was called ``robeSkirt01`` in 1.6.2b.\
 ## Armcuffs
 [Shortcut back to armCuffRender](./How-do-I-make-a-Chestpiece%3F#armcuff)
 
-<details open><summary><b>(CLICK ME) Armcuffs</b></summary>
+<details><summary><b>(CLICK ME) Armcuffs</b></summary>
 
 ### armCuffs_00
 Was called ``armCuff01`` in 1.6.2b. The UV layout was changed in 72025.a4! NEEDS A NEW PICTURE.\
@@ -424,7 +429,7 @@ Removed in 72025.a4. HB will be reimplementing it eventually.\
 ## Hipmeshes
 [Shortcut back to hipMeshDisplay](./How-do-I-make-a-Chestpiece%3F#hipmeshdisplay)
 
-<details open><summary><b>(CLICK ME) Hipmeshes</b></summary>
+<details><summary><b>(CLICK ME) Hipmeshes</b></summary>
 
 ### hipMesh_00
 Was called ``legPads03`` in 1.6.2b.\
