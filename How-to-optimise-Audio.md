@@ -1,7 +1,7 @@
 <sup>This page was up to date as of version 4.6.40</sup>\
-Generally speaking, 96kbps OGG sounds as good as 128kbps MP3.\
-Ideally use Mono when using SFXs for Homebrewery, otherwise you can make Music Stereo and Sound Effects Mono when using them for other things like ModAudio.\
-It is worth noting that we're aiming to optimise file size here. RAM usage from non-streamed audio is dependent only on the sample rate and channel count.
+Generally speaking, 96kbps OGG sounds as good as 128kbps MP3. [Here's a study demonstrating this.](https://listening-test.coresv.net/results.htm)\
+Ideally use Mono (only one audio channel) when making SFXs for Homebrewery. The majority of sound effects are played in the 3D space around the camera so Stereo channels do not matter, they just waste file space, HB does not have any audio events that play from the speakers directly (Like background music would). If you're preparing files for use with ModAudio, keep this in mind too, since if you're replacing music or UI sounds you can keep it Stereo, but otherwise it's more efficient to make it Mono.\
+It is also worth noting that we're aiming to optimise file size here. RAM usage from non-streamed audio is dependent only on the sample rate and channel count, since the whole file is loaded into memory uncompressed in that case.
 
 ---
 ### FFMPEG
@@ -40,3 +40,9 @@ Putting it in User Variables should be fine enough.
 
 ### Optimising the Audio
 Once you're done with setup, you should then be able to drag and drop audio files onto the .bat files wherever you've got them, and they will do the job and put the converted files right next to the originals. Where you put the bat scripts doesn't matter like FFMPEG, but I'll suggest putting all of these together in a folder to keep yourself organised.
+
+What the FFMPEG command is actually doing:
+- Stripping the metadata from the file, we don't need any of that track info since we're just using the audio data.
+- If using the Mono batch file: Downmixing all audio channels into a single mono channel, so left and right stereo channels will be mixed together into one.
+- If using the Stereo batch file: Downmixing channels above Left and Right into conventional 2 channel Stereo, or maintaining the existing Stereo channels. If the file is Mono, it will convert it into Stereo by duplicating the single channel to the Left and Right channels, this is probably not very good when done this way and you shouldn't likely need to be doing that anyway.
+- Encoding the file as Vorbis OGG at 96Kbps VBR. You could also use Opus OGG ("libopus") but I don't think it would make much difference on the file size ultimately.
