@@ -35,7 +35,7 @@ Click the "Advanced" and then "Environment Variables" at the bottom right. There
 
 When a path to a program is added to this variable, it acts as a CMD shortcut to it, allowing you to use the exe from anywhere (which is important since CMD always has an active directory of somewhere, and anything you try to do is relative to that).
 
-So with the Path variable selected, click "Edit...", in the popup window click "New" and then paste into it the path to the folder that you put FFMPEG into, in my case the folder my ``ffmpeg.exe`` is inside is just called FFMPEG and it's in my Documents - So the path is just ``C:\Users\Catman\Documents\ffmpeg``\
+So with the Path variable selected, click "Edit...", in the popup window click "New" and then paste into it the path to the folder that you put FFMPEG into, in my case the folder my ``ffmpeg.exe`` is inside is just called ``ffmpeg`` and it's in my Documents folder - So the path is just ``C:\Users\Catman\Documents\ffmpeg``\
 Putting it in User Variables should be fine enough.
 
 ### Optimising the Audio
