@@ -147,3 +147,30 @@ Alters your torso size. Obviously you won't see anything happen if the boobs *ar
 
 ### "voicepitch"
 Alters your voice pitch. 0 duration will apply the Power in one tick only. Interval will add a delay between each application of Power. This effect cannot push your proportions beyond the values defined for the race you are playing as in either ``BepInEx/config/HBLimitCFGs/`` ``HB_*race*_YourLimits.cfg`` or ``HB_*race*_OthersLimits.cfg``
+
+### EYESCENTER
+Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### EYESCLOSED
+Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### EYESUP
+Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### EYESDOWN
+Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### EYESLEFT
+Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### EYESRIGHT
+Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### EYESPISSED
+Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### EYESHURT
+Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### MOUTHOPEN
+Alters your mouth state. 0 duration will make it permanent. Does not use Power or Interval.
