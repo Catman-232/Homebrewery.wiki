@@ -1,6 +1,6 @@
 <sup>This page was up to date as of version 4.6.40</sup>\
 Generally speaking, 96kbps OGG sounds as good as 128kbps MP3.\
-Music can stay Stereo, but we'll make sound effects Mono.
+Ideally use Mono when using SFXs for Homebrewery, otherwise you can make Music Stereo and Sound Effects Mono when using them for other things like ModAudio.
 
 ---
 ### FFMPEG
@@ -11,20 +11,19 @@ Extract the zip and put the "bin" folder somewhere permanent, since we'll be usi
 ### Batch Scripts
 You'll need these batch script files, you can either paste them into a text editor and save them as .bat or download this: [Batch Scripts.zip](https://github.com/user-attachments/files/24394061/Batch.Scripts.zip)
 
-
-**Stero**
-```bat
-@echo off
-echo on
-for %%a in (%*) do ffmpeg -i %%a -vn -map_metadata -1 -acodec libvorbis -b:a 96k -ac 2 "%%~na.ogg"
-pause
-```
-
-**Mono**
+**MP3 -> OGG (Mono)**
 ```bat
 @echo off
 echo on
 for %%a in (%*) do ffmpeg -i %%a -vn -map_metadata -1 -acodec libvorbis -b:a 96k -ac 1 "%%~na.ogg"
+pause
+```
+
+**MP3 -> OGG (Stereo)**
+```bat
+@echo off
+echo on
+for %%a in (%*) do ffmpeg -i %%a -vn -map_metadata -1 -acodec libvorbis -b:a 96k -ac 2 "%%~na.ogg"
 pause
 ```
 
@@ -40,3 +39,5 @@ Putting it in User Variables should be fine enough.
 
 ### Optimising the Audio
 Once you're done with setup, you should then be able to drag and drop audio files onto the .bat files wherever you've got them, and they will do the job and put the converted files right next to the originals. Where you put the bat scripts doesn't matter like FFMPEG, but I'll suggest putting all of these together in a folder to keep yourself organised.
+
+Should note that you should only use these scripts on MP3s, using them on OGGs or other file formats will probably break. Homebrewery only supports MP3 an OGG anyway.
