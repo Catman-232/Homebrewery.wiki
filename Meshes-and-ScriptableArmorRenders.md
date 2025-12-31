@@ -1,8 +1,9 @@
-Please note that as of version 72025.a3, many of these have changed name or been removed entirely, and I am pretty swamped with life and fixing the mod being broken or otherwise non-functional in key areas to be able to go through this documentation just yet. Sorry!
+<sup>This page is semi-up to date as of version 4.6.40 but missing images!</sup>\
+This page has all the meshes, ScriptArmorRenders, and other important information. But lacks documentation for other parts of the game and Homebrewery, I advise using the Homebrewery Reference Pack which is better maintained and has more information than I could add: [**HB Reference Items Pack | Thunderstore**](https://thunderstore.io/c/atlyss/p/Catman232/HB_Reference_Items_Pack/)\
+-Zeina
 
-All of these screenshots are of items I made purely for this purpose, and I have turned them into a content pack you can get here: [HB Reference Items Pack | Thunderstore](https://thunderstore.io/c/atlyss/p/Catman232/HB_Reference_Items_Pack/)
-
-Zeina: I am trying to maintain this in place of Catman, it's very WIP and I can't really do pictures, you may notice the page is smaller, that is because I used collapse sections and currently reordering some things to better match the reference pack.
+Please note that as of version 72025.a3, many of these have changed name or been removed entirely, and I am pretty swamped with life and fixing the mod being broken or otherwise non-functional in key areas to be able to go through this documentation just yet. Sorry!\
+-Catman
 
 # Meshes
 These parts are all **Mesh** type, they will work in **any field that requires a Mesh**. They **will not** work where a **ScriptableArmorRender** is expected.
