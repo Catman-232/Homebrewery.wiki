@@ -6,7 +6,7 @@ It is also worth noting that we're aiming to optimise file size here. RAM usage 
 ---
 ### FFMPEG
 Before we start, you'll want to get FFMPEG first: https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.7z \
-Extract the zip and put the "bin" folder somewhere permanent, since we'll be using the path to it for the Environment Variables.
+Extract the zip and put the "bin" folder somewhere permanent, since we'll be using the path to it for the Environment Variables. We're only really using ``ffmpeg.exe``, I don't think you strictly need to keep any of the other files, which are for other usecases and file conversion templates. Just make sure you can get the file path for ``ffmpeg.exe`` itself.
 
 ---
 ### Batch Scripts
@@ -35,7 +35,7 @@ Click the "Advanced" and then "Environment Variables" at the bottom right. There
 
 When a path to a program is added to this variable, it acts as a CMD shortcut to it, allowing you to use the exe from anywhere (which is important since CMD always has an active directory of somewhere, and anything you try to do is relative to that).
 
-So with the Path variable selected, click "Edit...", in the popup window click "New" and then paste into it the path to the folder that you put FFMPEG into, in my case the folder is just called FFMPEG and it's in my Documents: ``So the path is just C:\Users\Catman\Documents\ffmpeg``\
+So with the Path variable selected, click "Edit...", in the popup window click "New" and then paste into it the path to the folder that you put FFMPEG into, in my case the folder my ``ffmpeg.exe`` is inside is just called FFMPEG and it's in my Documents - So the path is just ``C:\Users\Catman\Documents\ffmpeg``\
 Putting it in User Variables should be fine enough.
 
 ### Optimising the Audio
