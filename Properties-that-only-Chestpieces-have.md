@@ -51,7 +51,7 @@ The appropriate values for the property are:\
 ```2``` = Only the Left is displayed.\
 ```3``` = Only the Right is displayed.
 
-**_shoulderpadMesh** designates what <ins>Mesh</ins> is placed on the shoulders, you will want to ensure that _shoulderPadDisplayType is not set to 0 if you are wanting the chestpiece to display the shoulderpads. Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="shoulderpad"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Shoulderpads)
+**_shoulderpadMesh** designates what <ins>Mesh</ins> is placed on the shoulders, you will want to ensure that _shoulderPadDisplayType is not set to 0 if you are wanting the chestpiece to display the shoulderpads. <a name="shoulderpad"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Shoulderpads)
 ```json
 "_shoulderpadMesh": "",
 ```
@@ -117,7 +117,7 @@ This mesh is textured by neckCollar.png. It is 64x64px.
 ```json
 "_armCuffRender": "",
 ```
-Designates what <ins>ScriptableArmorRender</ins> is added atop the sleeves/wrists; these meshes do not get their own texture, and instead use **armor.png**. A yellow rectangle has been added in the bottom right of the texture to highlight the area they use. Empty the text in the speech marks if you don't want it to display this part. <a name="armcuff"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Armcuffs)
+Designates what <ins>ScriptableArmorRender</ins> is added atop the sleeves/wrists; these meshes do not get their own texture, and instead use **armor.png**. A yellow rectangle has been added in the bottom right of the texture to highlight the area they use. <a name="armcuff"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Armcuffs)
 
 <details><summary><b>(CLICK ME) Valid values:</b></summary>
 
@@ -131,7 +131,7 @@ Designates what <ins>ScriptableArmorRender</ins> is added atop the sleeves/wrist
 ```json
 "_hipMesh": "",
 ```
-Designates what <ins>ScriptableArmorRender</ins> the part around the waist displays in-game. Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="hipmeshdisplay"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#hipmeshes)
+Designates what <ins>ScriptableArmorRender</ins> the part around the waist displays in-game. <a name="hipmeshdisplay"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#hipmeshes)
 
 <details><summary><b>(CLICK ME) Valid values:</b></summary>
 
@@ -150,7 +150,7 @@ Special use-case 128x128px texture which is displayed on the legs of the body me
 ```json
 "_robeSkirtRender": "robeSkirt",
 ```
-Designates a skirt / robe / gown <ins>ScriptableArmorRender</ins> over the legs, currently there is only one of these in the game, called "robeSkirt". Empty the text in the speech marks if you don't want it to display this part, and remove the associated texture from the folder. <a name="robeskirt"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Robeskirts)
+Designates a skirt / robe / gown <ins>ScriptableArmorRender</ins> over the legs, currently there is only one of these in the game, called "robeSkirt". <a name="robeskirt"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Robeskirts)
 
 *When using this field, the game will hide the legs part of the body mesh to prevent them from clipping through the skirt, which unfortunately means making the skirt shorter with transparency may not look very good. You can add it as a legPiece part for a Leggings mind you, and that won't hide the legs, just make sure you remember the texture has to be named legPieceX!*\
 ![The bottom of robeSkirt01, where the feet poke out](../raw/main/User%20Manual%20Images/MakeChest/10.png)\
