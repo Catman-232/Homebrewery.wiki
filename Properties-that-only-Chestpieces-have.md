@@ -43,7 +43,7 @@ True / False\
 ```json
 "_shoulderPadDisplayType": 1,
 ```
-Enumerator (Basically a very minimal numbered list, where the indexes have context to them) that sets whether the chestpiece displays one, both or no shoulderpads. Represented by an integer in the JSON.
+Enum (Basically a very minimal numbered list, where the indexes have context to them) which sets whether the chestpiece displays one, both or no shoulderpads. Represented by an integer in the JSON.
 
 The appropriate values for the property are:\
 ```0``` = Nothing displayed.\
@@ -51,10 +51,13 @@ The appropriate values for the property are:\
 ```2``` = Only the Left is displayed.\
 ```3``` = Only the Right is displayed.
 
-**_shoulderpadMesh** designates what <ins>Mesh</ins> is placed on the shoulders, you will want to ensure that _shoulderPadDisplayType is not set to 0 if you are wanting the chestpiece to display the shoulderpads. <a name="shoulderpad"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Shoulderpads)
+---
+### _shoulderpadMesh
 ```json
 "_shoulderpadMesh": "",
 ```
+**_shoulderpadMesh** designates what <ins>Mesh</ins> is placed on the shoulders, you will want to ensure that _shoulderPadDisplayType is not set to 0 if you are wanting the chestpiece to display the shoulderpads. <a name="shoulderpad"></a> [Click here to jump to the list of meshes.](./Meshes-and-ScriptableArmorRenders#Shoulderpads)
+
 This mesh is textured by **shoulderpad.png**. It is 64x64px.
 
 <details><summary><b>(CLICK ME) Valid values:</b></summary>
@@ -65,6 +68,14 @@ This mesh is textured by **shoulderpad.png**. It is 64x64px.
 - ```"shoiulderpad_pad02"``` (Used by: Lord Breastplate.)
 - ```"vikingArmor_shoulderPad"``` (Used by: Tattered Battlerobe, Sleeper's, Witchlock, Witchwizard, and Carbuncle Robes, King Breastplate, Reaper Gi, Berserker Chestpiece, Fuguefall Duster, Magilord Overalls, Fortified and Executioner Vestments.)
 </details>
+
+---
+### _dyeAffectsShoulderpads
+```json
+"_dyeAffectsShoulderpads": false,
+```
+*Boolean (true or false, no speechmarks)*\
+Custom Chestpieces may opt-in to having the shader values from Dyes be applied to the Shoulderpads, which is something the vanilla code does not actually do for Shoulderpads and Collars. Setting this to true will prompt HB to recolour the Shoulderpads of this Chestpiece using the current Dye's values.
 
 ---
 ### armor.png
@@ -111,6 +122,14 @@ This mesh is textured by neckCollar.png. It is 64x64px.
 - ```"warlockArmor_collar"```
 - ```"maidArmor_collar"```
 </details>
+
+---
+### _dyeAffectsCollar
+```json
+"_dyeAffectsCollar": false,
+```
+*Boolean (true or false, no speechmarks)*\
+Custom Chestpieces may opt-in to having the shader values from Dyes be applied to the Collar, which is something the vanilla code does not actually do for Shoulderpads and Collars. Setting this to true will prompt HB to recolour the Collar of this Chestpiece using the current Dye's values.
 
 ---
 ### _armCuffRender
