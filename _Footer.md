@@ -7,9 +7,11 @@ How to:\
 
 Item Properties that:\
 [...all Items can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have)\
-[...only Dyes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)\
-[...only Consumables have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)\
 [...all Armor can have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have)\
-[...only Capes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have)\
 [...only Helms have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Helms-have)\
-[...only Weapons have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)
+[...only Capes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have)\
+[...only Chestpieces have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Chestpieces-have)\
+[...only Leggings have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Leggings-have)\
+[...only Weapons have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have)\
+[...only Consumables have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have)\
+[...only Dyes have](https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have)
