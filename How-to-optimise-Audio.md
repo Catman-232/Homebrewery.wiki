@@ -1,6 +1,7 @@
 <sup>This page was up to date as of version 4.6.40</sup>\
 Generally speaking, 96kbps OGG sounds as good as 128kbps MP3.\
-Ideally use Mono when using SFXs for Homebrewery, otherwise you can make Music Stereo and Sound Effects Mono when using them for other things like ModAudio.
+Ideally use Mono when using SFXs for Homebrewery, otherwise you can make Music Stereo and Sound Effects Mono when using them for other things like ModAudio.\
+It is worth noting that we're aiming to optimise file size here. RAM usage from non-streamed audio is dependent only on the sample rate and channel count.
 
 ---
 ### FFMPEG
