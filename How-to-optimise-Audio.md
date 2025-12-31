@@ -12,7 +12,7 @@ Extract the zip and put the "bin" folder somewhere permanent, since we'll be usi
 ### Batch Scripts
 You'll need these batch script files, you can either paste them into a text editor and save them as .bat or download this: [Batch Scripts.zip](https://github.com/user-attachments/files/24394061/Batch.Scripts.zip)
 
-**MP3 -> OGG (Mono)**
+**Mono**
 ```bat
 @echo off
 echo on
@@ -20,7 +20,7 @@ for %%a in (%*) do ffmpeg -i %%a -vn -map_metadata -1 -acodec libvorbis -b:a 96k
 pause
 ```
 
-**MP3 -> OGG (Stereo)**
+**Stereo**
 ```bat
 @echo off
 echo on
@@ -40,5 +40,3 @@ Putting it in User Variables should be fine enough.
 
 ### Optimising the Audio
 Once you're done with setup, you should then be able to drag and drop audio files onto the .bat files wherever you've got them, and they will do the job and put the converted files right next to the originals. Where you put the bat scripts doesn't matter like FFMPEG, but I'll suggest putting all of these together in a folder to keep yourself organised.
-
-Should note that you should only use these scripts on MP3s, using them on OGGs or other file formats will probably break. Homebrewery only supports MP3 an OGG anyway.
