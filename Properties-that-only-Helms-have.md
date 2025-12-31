@@ -88,8 +88,7 @@ You can use ``#local#`` instead of your mod's name as a convenience, e.g. ``#loc
 "_useHelmHairDisplay": false,
 ```
 *Boolean (true or false, no speechmarks)*\
-When true, the helm will cause the character's hair to swap to an alternate vanilla hair mesh specific to each race that's designed to not clip with helmets. Those meshes are simply modified versions of existing ones so they will look familiar or repetitive.\
-Funnily enough that mesh doesn't appear if you're bald.
+When true, the helm will cause the character's hair to swap to an alternate vanilla hair mesh specific to each race that's designed to not clip with helmets. Those meshes are simply modified versions of existing ones so they will look familiar or repetitive. Funnily enough that mesh doesn't appear if you're bald.
 
 ---
 ### _blendHelmValue
@@ -101,10 +100,10 @@ A value from 0 to 100 that's exclusive to Kubolds and Byrdles. It overrides the 
 
 <details><summary><b>(CLICK ME) General ranges:</b></summary>
 
-- ``0`` (Most things lol)
+- ``0`` (Most things.)
 - ``44.4`` (Used by: Wizard Hat, this is common for override meshes so a lot of helmets use 44.4)
-- ``55.6`` (Used by: Sapphite Mindhat)
-- ``73.2`` (Used by: Acolyte and Necromancer Hoods)
+- ``55.6`` (Used by: Sapphite Mindhat.)
+- ``73.2`` (Used by: Acolyte and Necromancer Hoods.)
 - ``80.4`` (Used by: Festive Hat, Dire Helm, Fishin, Orefinder, and Top Hats.)
 - ``80.5`` (Used by: Dense Helm.)
 - ``84.5`` (Used by: Amberite Helm.)
@@ -117,7 +116,7 @@ A value from 0 to 100 that's exclusive to Kubolds and Byrdles. It overrides the 
 "_isFullHelm": false,
 ```
 *Boolean (true or false, no speechmarks)*\
-When True, the character's entire head, hair and face will be hidden while wearing the helm. You'll require the next two properties for full effect.
+When true, the character's entire head, hair and face will be hidden while wearing the helm. You'll require the next two properties for full effect.
 
 ---
 ### _hideEars
@@ -125,7 +124,7 @@ When True, the character's entire head, hair and face will be hidden while weari
 "_hideEars": false,
 ```
 *Boolean (true or false, no speechmarks)*\
-When True, the helm will hide the character's ears. This doesn't affect Byrdles.
+When true, the helm will hide the character's ears. This doesn't affect Byrdles.
 
 ---
 ### _hideMisc
@@ -133,7 +132,7 @@ When True, the helm will hide the character's ears. This doesn't affect Byrdles.
 "_hideMisc": false,
 ```
 *Boolean (true or false, no speechmarks)*\
-When True, the helm will hide the character's misc parts. Imp & Kubold horns, and Poon Antlers, does not affect Byrdles and Changs.
+When true, the helm will hide the character's misc parts. Imp & Kubold horns, and Poon Antlers, does not affect Byrdles and Changs.
 
 ---
 ### _hideHair
@@ -141,7 +140,7 @@ When True, the helm will hide the character's misc parts. Imp & Kubold horns, an
 "_hideHair": false,
 ```
 *Boolean (true or false, no speechmarks)*\
-When True, this custom property will make HB disable the hair renderer for the wearer, effectively hiding their hair. This used to be a vanilla property but was removed for some reason, I don't think my implementation has much in common with Kiseff's though.
+When true, this custom property will make HB disable the hair renderer for the wearer, effectively hiding their hair. This used to be a vanilla property but was removed for some reason, I don't think my implementation has much in common with Kiseff's though.
 
 ---
 ### _noFlip
@@ -149,4 +148,4 @@ When True, this custom property will make HB disable the hair renderer for the w
 "_noFlip": false,
 ```
 *Boolean (true or false, no speechmarks)*\
-When True, this custom property will make HB check if a player wearing the helm has the left handed toggle on (which mirrors the whole character) and then flip the helm to unmirror it.
+When true, this custom property will make HB check if a player wearing the helm has the left handed toggle on (which mirrors the whole character) and then flip the helm to unmirror it.
