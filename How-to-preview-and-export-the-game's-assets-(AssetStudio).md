@@ -1,6 +1,7 @@
-To do this we can use Asset Studio, you can get it from the most recently active repo for it here: https://github.com/zhangjiequan/AssetStudio/releases/latest
-
-In the Assets section, click on one of the three zips named ``AssetStudio.net etc``. The ``.net6.0-windows`` one will probably be the best one to pick. This zip contains the program itself, not an installer, so put it somewhere you want it to be and extract it.\
+<sup>This page was up to date as of version 4.6.40</sup>\
+To do this we can use Asset Studio, you can get it from the most recently active repo for it here:\
+https://github.com/zhangjiequan/AssetStudio/releases/latest
+In the Assets section, click on one of the three zips named ``AssetStudio.net etc``. The ``net472_v0.16.53`` one will probably be the best one to pick. This zip contains the program itself, not an installer, so put it somewhere you want it to be and extract it.\
 ![AssetStudio folder in some random folder](../raw/main/User%20Manual%20Images/AssetStudio/01.png)\
 ![Inside AssetStudio folder](../raw/main/User%20Manual%20Images/AssetStudio/02.png)
 
@@ -18,14 +19,14 @@ Don't worry about that, instead click on ``Asset List`` to see the big list of g
 ![Asset List tab](../raw/main/User%20Manual%20Images/AssetStudio/07.png)\
 This might be overwhelming as this is every single object in the resources, no matter if it's even particularly readable, you can preview Texture2D and Mesh objects in here though.
 
-Use the ``Filter Type`` dropdown menu to specify the data type to show in the Asset List. So for example, click Mesh to make the list only show Mesh type objects. Use the arrows at the top and bottom to scroll the list, which you'll need to do to find Texture2D.\
+Use the ``Filter Type`` dropdown menu to specify the data type to show in the Asset List. So for example, click Mesh to make the list only show Mesh type objects. Do the same to Texture2D as well.\
 ![Filter Type dropdown, hovering Mesh](../raw/main/User%20Manual%20Images/AssetStudio/08.png)\
 ![Filter Type dropdown, hovering Mesh](../raw/main/User%20Manual%20Images/AssetStudio/09.png)
 
 A lot of that is still useless junk to you though, so sort by the ``Container`` field (Click on it, twice so it will put blanks to the bottom) to be able to find the files that are actually properly defined as assets. This container string represents the folder tree in Unity Editor, developers use this to keep their assets organised!\
 ![Container field sorted](../raw/main/User%20Manual%20Images/AssetStudio/10.png)
 
-Generally, all the meaningful assets can be found inside the container ``_graphic/_mesh/0``, so you can use the search bar to filter to the objects that have that as part of their container path.\
+Generally, all the meaningful assets can be found inside the container ``_graphic/_mesh/0``, so you can use the search bar to filter to the objects that have that as part of their container path. You can hover over the little boxes like "Container" and stretch them to display the paths in full.\
 ![Using the search field](../raw/main/User%20Manual%20Images/AssetStudio/11.png)\
 Kiseff has named the sub-containers accordingly:
 - ``00_player`` - Meshes and textures for bodies, body parts (3D and 2D), gear parts and ScriptableArmorRender meshes
