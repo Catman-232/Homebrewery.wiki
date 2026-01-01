@@ -1,6 +1,8 @@
+<sup>This page was up to date as of version 4.6.40</sup>\
 ***Unless you have a specific reason to install the mod this way, I very much DO NOT recommend it!***
 
-1. Have BepInEx installed, makes sense right? - Those highlighted files below are the ones you'll have put into the game's install folder if you got it from their Github.\
+1. Have BepInEx installed, makes sense right? - Those highlighted files below are the ones you'll have put into the game's install folder if you got it from their Github:\
+https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.4.\
 ![BepInEx install example](../raw/main/User%20Manual%20Images/ManualMethod/01.png)
 
 2. Download Homebrewery from the Manual Download button on Thunderstore.\
