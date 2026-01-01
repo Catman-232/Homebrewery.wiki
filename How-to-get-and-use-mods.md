@@ -1,18 +1,19 @@
-This will be a guide on how to get r2Modman, install it, and set it up. You should use this method instead of manually installing BepInEx, there is no reason to use the manual installation method unless you are techsmart and have an actual legitimate reason to. If you just want to use mods, the mod manager can do all you need.
+<sup>This page was up to date as of version 4.6.40</sup>\
+This will be a guide on how to get r2Mmdman, install it, and set it up. You should use this method instead of manually installing BepInEx, there is no reason to use the manual installation method unless you are techsmart and have an actual legitimate reason to. If you just want to use mods, the mod manager can do all you need.
 
-1. Go to the page for r2Modman on Thunderstore: https://thunderstore.io/c/atlyss/p/ebkr/r2modman/
-![r2Modman's page on Thunderstore](../raw/main/User%20Manual%20Images/GetModMan/01.png)\
+1. Go to the page for r2modman on Thunderstore: https://thunderstore.io/c/atlyss/p/ebkr/r2modman/
+![r2modman's page on Thunderstore](../raw/main/User%20Manual%20Images/GetModMan/01.png)\
 Click on Manual Download!\
 ![Red circle on the Manual Download button](../raw/main/User%20Manual%20Images/GetModMan/02.png)
 
-2. Find the downloaded zip, open it, and double click on ``r2Modman-Setup-3.2.1.exe`` to start the installer. You don't need to unzip it, it should work anyway.\
+2. Find the downloaded zip, open it, and double click on ``r2modman-Setup-3.2.1.exe`` to start the installer. You don't need to unzip it, it should work anyway.\
 ![The downloaded zip, with the installer executable highlighted](../raw/main/User%20Manual%20Images/GetModMan/03.png)
 
-3. When it's installed, open it and you'll be met with a list of all the games that have lists of mods on Thunderstore. Scroll down to find Atlyss or use the search bar at the top. Click on Select game, or click Set as default - which will make r2Modman skip this page next time and go straight to the profiles page.\
-![r2Modman games list, hovering over ATLYSS](../raw/main/User%20Manual%20Images/GetModMan/04.png)
+3. When it's installed, open it and you'll be met with a list of all the games that have lists of mods on Thunderstore. Scroll down to find Atlyss or use the search bar at the top. Click on Select game, or click Set as default - which will make r2modman skip this page next time and go straight to the profiles page.\
+![r2modman games list, hovering over ATLYSS](../raw/main/User%20Manual%20Images/GetModMan/04.png)
 
 4. The profile selection list lets you create extra profiles in case you sometimes wanted different sets of mods, you don't need to make a profile for playing the game without mods, there is always an option to launch the game unmodded anyway! If you don't need any of that, you can just use the Default profile, click on Select profile to go to the Mods list screen.
-![r2Modman profile list, showing Default](../raw/main/User%20Manual%20Images/GetModMan/05.png)
+![r2modman profile list, showing Default](../raw/main/User%20Manual%20Images/GetModMan/05.png)
 
 5. This is where the mod manager will list what mods you have, on the left side there are the buttons to launch the game modded or vanilla, under them is this screen's button and the Online page, which is where you will find the listings from the Thunderstore website.
 ![Empty mod list screen](../raw/main/User%20Manual%20Images/GetModMan/06.png)\
