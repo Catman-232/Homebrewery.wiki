@@ -12,7 +12,7 @@ These parts are all **Mesh** type, they will work in **any field that requires a
 These meshes are most commonly used in the _helmOverrideMesh field by Helms that have "halo" as their _helmRender property, but Kiseff has started using this for other things like fullHelm.\
 [Shortcut back to helmOverrideMesh](./How-do-I-make-a-Helm%3F#helmoverridemesh)
 
-<details><summary><b>(CLICK ME) _helemOverrideMesh</b></summary>
+<details><summary><b>(CLICK ME) _helmOverrideMesh</b></summary>
 
 ### _helm_glasses01
 ![_helm_glasses01](../raw/main/User%20Manual%20Images/ModelRefs/_helm_glasses01.png)
