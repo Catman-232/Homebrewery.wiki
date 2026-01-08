@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.6.40</sup>\
+<sup>This page was up to date as of version 4.7.0</sup>\
 In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
 
 Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
@@ -165,6 +165,8 @@ This command was fun to implement! You can type the name of an NPC and attempt t
 - **Anywhere**
   - ``hb``,  (Call: Homebrewery Phone.)
   - ``based`` (Call: Based Department.)
+- **Anywhere with a World Portal**
+  - ``portal``, ``worldportal``, ``world portal`` (Call: A World Portal, if there is one and it's attuned already.)
 - **Sanctum**
   - ``angela`` (Call: Angela Flux, Mystic Guardian.)
   - ``enok`` (Call: Enok, Fighter Guardian.)
@@ -323,3 +325,22 @@ Property Names:
 - ``E``, ``elast``, ``elasticity``
 - ``D``, ``damp``, ``dampen``, ``damping``, ``dampening``
 - ``I``, ``in``, ``inert``, ``inertia``
+
+---
+### weather
+``/hb weather``\
+<sub>Details:</sub>\
+Host/Singleplayer only command, toggles the weather on/off if the map you are in is able to have weather.
+
+---
+### tail / tailmode / capetailmode
+``/hb tail [state, string]``\
+<sub>Example:</sub>\
+``/hb tail down`` (Forces your tail to always be down, like when you have a vanilla cape equipped)\
+<sub>Details:</sub>\
+Allows you to force the tail to stay up or down. The default state is "cape", which will follow whatever the cape wants, vanilla capes will push the tail down. Custom capes using the ``_keepTailUp`` property will not push the tail down. Using the up or down state will override that behaviour in both cases.
+
+Valid States: 
+- ``cape``
+- ``up``
+- ``down``
