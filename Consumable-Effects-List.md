@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.6.40</sup>\
+<sup>This page was up to date as of version 4.7.0</sup>\
 [Shortcut back to Consumables "cond1name"](./Properties-that-only-Consumables-have#cond1name)
 ### "removeall" or "clearall" or "clear"
 Ends and removes all other effects immediately, same as if you die.
@@ -8,12 +8,18 @@ Does a self-damage effect with the damage number particle. With a Duration setti
 
 ### "gash" or "hurt"
 Applies the Gash condition effect to you. Does not use Duration, Power or Interval.
+> [!IMPORTANT]
+> This effect was a vanilla ScriptableCondition that was being applied using a vanilla method that was removed in 12026.a1, so currently it does nothing, I do not yet know if I will be able to reimplement it.
 
 ### "cold"
 Applies the Cold condition effect to you. Does not use Duration, Power or Interval.
+> [!IMPORTANT]
+> This effect was a vanilla ScriptableCondition that was being applied using a vanilla method that was removed in 12026.a1, so currently it does nothing, I do not yet know if I will be able to reimplement it.
 
 ### "burn" or "spicy"
 Applies the Burn condition effect to you. Does not use Duration, Power or Interval.
+> [!IMPORTANT]
+> This effect was a vanilla ScriptableCondition that was being applied using a vanilla method that was removed in 12026.a1, so currently it does nothing, I do not yet know if I will be able to reimplement it.
 
 ### "gravity"
 Alters your gravity, positive or negative values accepted. Interval works on this effect but no clue what its actually doing. This effect is Safe Zone Only. I recommend low values like 0.15 for lowered gravity.
