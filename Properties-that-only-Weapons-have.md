@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.6.40</sup>\
+<sup>This page was up to date as of version 4.7.0</sup>\
 An item's ``param.txthb`` file is a JSON formatted set of properties that HB will try to parse into data. You do not need to have every single property in a file, as any you don't have will be given its default value, which is displayed in each code block below.
 
 The file starts with a left brace: ``{``, property names go in speech marks with a colon afterwards: ``"property": ``, values go after the colon and will have a comma after them: ``10,`` or ``"stringvalue",`` *unless* it is the last one in the file: ``10`` or ``"stringvalue"``, and finally the file ends with a right brace ``}``
@@ -129,7 +129,7 @@ This value determines what kind of weapon the game considers the item.
 
 Valid values:
 - ``Unarmed``
-- ``Sword``
+- ``Blade`` (formerly "Sword")
 - ``Mace``
 - ``Greatblade``
 - ``Hammer``
@@ -184,29 +184,29 @@ This value determines what kind of projectile the item fires, if it is actually 
 <details><summary><b>(CLICK ME) Valid values:</b></summary>
 
 - ``"arrow"`` (Used by: Wooden, Crypt, Iron, Demicrypt, Mekspike, Necroroyal, and Mithril Bows)
-- ``"arrow_pierce"`` (Used by Serrated Longbow)
-- ``"arrow_water"`` (Used by: Coldgeist Bow)
 - ``"arrow_nature"`` (Used by: Menace Bow)
-- ``"arrow_torrentius"`` (Used by: Torrentius Longbow)
+- ``"arrow_pierce"`` (Used by Serrated Longbow)
 - ``"arrow_shadow"`` (Used by: Petrified Bow)
+- ``"arrow_torrentius"`` (Used by: Torrentius Longbow)
+- ``"arrow_water"`` (Used by: Coldgeist Bow)
+- ``"follycannon"`` (Used by: Follycannon)
 - ``"gun_00"`` (Used by: Amberite Boomstick)
 - ``"magitekBurstGun"`` (Used by: Magitek Burstgun)
-- ``"follycannon"`` (Used by: Follycannon)
-- ``"scepter(ele_normal)"`` (Used by: Wood, Splitbark, Iron, and Mithril Scepters)
-- ``"slmDivaBaton"`` (Used by: Slime Diva Baton)
-- ``"scepter(wizscepter)"`` (Used by: Wizwand)
-- ``"scepter(sapphite)"`` (Used by: Sapphite Scepter)
 - ``"scepter(ele_fire)_00"`` (Used by: Pyre Cane)
 - ``"scepter(ele_fire)_01"`` (Used by: Flamepetal Staff)
-- ``"scepter(ele_water)_00"`` (Used by: Cryo Cane)
-- ``"scepter(ele_water)_01"`` (Used by: Aquapetal Staff)
-- ``"scepter(voalstark)"`` (Used by: Voalstark Wand)
+- ``"scepter(ele_normal)"`` (Used by: Wood, Splitbark, Iron, and Mithril Scepters)
 - ``"scepter(ele_shadow)"`` (Used by: Marrow and Demicrypt Bauble)
 - ``"scepter(ele_shadow)_alt00"`` (Used by: Nethercrypt Bauble)
-- ``"bell_normal"`` (Used by: Wood, Iron, and Mithril Bells)
-- ``"bell_sapphite"`` (Used by: Sapphite Bell)
+- ``"scepter(ele_water)_00"`` (Used by: Cryo Cane)
+- ``"scepter(ele_water)_01"`` (Used by: Aquapetal Staff)
+- ``"scepter(sapphite)"`` (Used by: Sapphite Scepter)
+- ``"slmDivaBaton"`` (Used by: Slime Diva Baton)
+- ``"scepter(voalstark)"`` (Used by: Voalstark Wand)
+- ``"scepter(wizscepter)"`` (Used by: Wizwand)
 - ``"bell_coldgeist"`` (Used by: Coldgeist Frostcaller)
 - ``"bell_colossusTone"`` (Used by: Colossus Tone)
+- ``"bell_normal"`` (Used by: Wood, Iron, and Mithril Bells)
+- ``"bell_sapphite"`` (Used by: Sapphite Bell)
 - ``"bell_shadow"`` (Used by: Cryptcall Bell)
 </details>
 
@@ -287,6 +287,8 @@ Valid values:
 
 ---
 ### _scriptableCondition
+> [!IMPORTANT]
+> This property and the associated ones below (chance, duration, power), have been removed from the Scriptable type in version 12026.a1, so they currently do nothing. They might return or they might just be gone, I don't know yet.
 ```json
 "_scriptableCondition": "",
 ```
