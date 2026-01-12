@@ -160,9 +160,9 @@ Items using this should have a blendHelmValue of 55.6
 ### _collar_ballCollar
 ![_collar_ballCollar](../raw/main/User%20Manual%20Images/ModelRefs/_collar_ballCollar.png)
 
-### vikingArmor_collar
-Was removed in 72025.a4, has been aliased to ``_collar_00`` since they look almost identical.\
-![vikingArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/vikingArmor_collar.png)
+### thiefArmor_collar
+Was removed in 72025.a4, reimported by Homebrewery via AtlyssGLTF, thanks to Stoingularity.\
+![thiefArmor_collar](../raw/main/User%20Manual%20Images/ModelRefs/thiefArmor_collar.png)
 
 ### vikingArmor_collar
 Was removed in 72025.a4, has been aliased to ``_collar_00`` since they look almost identical.\
