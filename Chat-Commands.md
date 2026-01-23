@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.7.0</sup>\
+<sup>This page was up to date as of version 4.7.13</sup>\
 In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
 
 Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
@@ -153,12 +153,15 @@ Not much to say about this one, it just lets you manually invoke the nudge that 
 
 ---
 ### call / phone
-``/hb call [contact, string]``\
+``/hb call [contact, string] [index, integer]``\
 <sub>Examples:</sub>\
 ``/hb call`` (Repeats the previous successful call, or opens the HB Phone dialogue, otherwise accessed with ``Ctrl + P``)\
 ``/hb call enok`` (Starts a dialogue with Enok, if he's loaded in your game)\
+``/hb call skrit 3`` (Starts a dialogue with Skrit and skips to branch index 3, if he's loaded in your game, index 3 for Skrit _should_ be the custom item shop UI)\
 <sub>Details:</sub>\
-This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts can contact the other NPCs if another player is in the zone, loading it for them. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map. Do note it's a little cap sensitive cause of Unity, ideally use uncapitalised!
+This command was fun to implement! You can type the name of an NPC and attempt to remotely interact with them, I make the loading screen appear during the dialogue to simulate the effect of having magic long distance conversation, and totally not to mask the fact that the camera will fly to the NPC from wherever you are. This only works on NPCs that are currently loaded in your game, so NPCs who reside outside of Sanctum cannot be reached while inside Sanctum, but hosts can contact the other NPCs if another player is in the zone, loading it for them. It's pretty amusing because the NPC will turn to face you, even if you are on the other side of the map. Do note it's a little case sensitive because of Unity's method for finding GameObjects, HB will automatically set the first letter to a capital, but the NPC object names are inconsistent and this might not always work, hence some of the aliases below.
+
+You can optionally add a number after the contact name (e.g. ``/hb call skrit 3``) to attempt to skip to a specific dialog branch the NPC has, assuming they have one for the index you try. This allows you to skip directly to a specific point of their dialogue tree and not have to go through multiple options to get there, such as branch 3 on Skrit, which is normally where Homebrewery's custom item shop UI branch is placed. Homebrewery will also cache this branch number for when you use the command without an argument (redo last successful call).
 
 <details><summary><b>(CLICK ME) Valid values:</b></summary>
 
@@ -175,8 +178,9 @@ This command was fun to implement! You can type the name of an NPC and attempt t
   - ``torta``, ``fisher`` (Call: Torta, Fisherman.)
   - ``ruka`` (Call: Ruka, Ore Artisan.)
   - ``spike`` (Call: Spike, Item Storage.)
-  - ``vanity mirror``, ``vanity``, ``mirror`` (Call: Mirror of Illusion.)
+  - ``vanity mirror``, ``vanitymirror``, ``vanity``, ``mirror`` (Call: Mirror of Illusion.)
   - ``trip`` (Call: Trip, Dye Merchant.)
+  - ``madstatue``, ``mad statue`` (Call: The Mad Statue)
 - **Arcwood Pass**
   - ``zuula`` (Call: Zuula, Ghost of the Chapel.)
   - ``frankie`` (Call: Frankie, Merchant.)
@@ -226,17 +230,20 @@ Prints your X, Y and Z coordinates, for what purpose? Who knows? You decide.
 <sub>Examples:</sub>\
 ``/hb testdye hue 200`` (Sets TEST Dye's Hue to 200)\
 ``/hb testdye 200 1.2 0.1 0.9`` (Sets TEST Dye's properties to H:200, S:1.2, B:0.1, C:0.9)\
+``/hb testdye drop`` (Spawns an copy of the TEST Dye item)\
 <sub>Details:</sub>\
 Use this for a direct way to alter the values of TEST Dye instead of the hotkeys that only do it by steps. Without any subcommands, this will just print the current values.
+
+Using the subcommand ``drop``/``give``/``spawn`` will spawn a copy of the dye in your game instance (as in it only drops for you).
 
 ---
 ### log
 ``/hb log [subcommand, string or value, int]``\
 <sub>Examples:</sub>\
-``/hb log 2`` (Sets LogLevel value to 2)\
-``/hb log cmd`` (Toggles the LogCommands setting)\
+``/hb log 2`` (Sets the value of the ``LogLevel`` setting to 2)\
+``/hb log cmd`` (Toggles the ``BepinConsole`` flag in the ``Chat Command Output`` setting)\
 <sub>Details:</sub>\
-This command is for altering the config values of LogLevel and LogCommands, if used without a subcommand it will print what the current log level is and what kind of logging it would cover.
+This command is for altering the config value of LogLevel and also for toggling the ``BepinConsole`` flag in the ``Chat Command Output`` setting, if used without a subcommand it will print what the current log level is and what kind of logging it would cover.
 
 ---
 ### mylimits
@@ -292,8 +299,8 @@ Valid Subcommands:
 This command lets you mess with the day/night cycle, it can only be used as a server host or in singleplayer since the time of day property is handled serverside.
 
 Valid Subcommands:
-- ``stop``: Stops time by setting the cycle speed to 0.
-- ``go``: Resumes time by setting the cycle speed back to normal.
+- ``stop``, ``freeze``, ``pause``: Stops time by setting the cycle speed to 0.
+- ``go``, ``resume``, ``start``: Resumes time by setting the cycle speed back to normal.
 - ``morning``: Sets the time to 6am.
 - ``day``: Sets the time to 12pm.
 - ``evening``: Sets the time to 8pm.
@@ -328,9 +335,17 @@ Property Names:
 
 ---
 ### weather
-``/hb weather``\
+``/hb weather [subcommand, string]``\
+<sub>Example:</sub>\
+``/hb weather`` (Toggles the state of the weather)\
+``/hb weather on`` (Forces the weather to be on, and suspends the weather change interval)\
 <sub>Details:</sub>\
-Host/Singleplayer only command, toggles the weather on/off if the map you are in is able to have weather.
+Host/Singleplayer only command, without an argument it toggles the weather on/off. Not every map has a weather system or a valid chance to ever change weather, on these maps this command will not work.
+
+Valid Subcommands:
+- ``on``: Forces the weather state to be *on*, and pauses the cycle (by setting the interval extremely high).
+- ``off``: Forces the weather state to be *off*, and pauses the cycle (by setting the interval extremely high).
+- ``reset``: Unpauses the weather cycle (by setting the interval back to 0, where it normally resets to when the weather change roll is done).
 
 ---
 ### tail / tailmode / capetailmode
