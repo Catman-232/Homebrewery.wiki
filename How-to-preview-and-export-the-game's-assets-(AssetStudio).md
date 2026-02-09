@@ -1,7 +1,8 @@
 <sup>This page was up to date as of version 4.6.40</sup>\
 To do this we can use Asset Studio, you can get it from the most recently active repo for it here:\
-https://github.com/zhangjiequan/AssetStudio/releases/latest
-In the Assets section, click on one of the three zips named ``AssetStudio.net etc``. The ``net472_v0.16.53`` one will probably be the best one to pick. This zip contains the program itself, not an installer, so put it somewhere you want it to be and extract it.\
+https://github.com/Razviar/assetstudio/releases/latest
+
+In the Assets section, click on one of the zips named ``AssetStudio-Net etc``. The ``AssetStudio-net8.0-win.zip `` one will probably be the best one to pick. This zip contains the program itself, not an installer, so put it somewhere you want it to be and extract it.\
 ![AssetStudio folder in some random folder](../raw/main/User%20Manual%20Images/AssetStudio/01.png)\
 ![Inside AssetStudio folder](../raw/main/User%20Manual%20Images/AssetStudio/02.png)
 
