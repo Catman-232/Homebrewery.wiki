@@ -20,9 +20,9 @@ Don't worry about that, instead click on ``Asset List`` to see the big list of g
 ![Asset List tab](../raw/main/User%20Manual%20Images/AssetStudio/07.png)\
 This might be overwhelming as this is every single object in the resources, no matter if it's even particularly readable, you can preview Texture2D and Mesh objects in here though.
 
-Use the ``Filter Type`` dropdown menu to specify the data type to show in the Asset List. So for example, click Mesh to make the list only show Mesh type objects. Do the same to Texture2D as well.\
+Use the ``Filter Type`` dropdown menu to specify the data type to show in the Asset List. So for example, click Mesh to make the list only show Mesh type objects. Do the same for Texture2D as well.\
 ![Filter Type dropdown, hovering Mesh](../raw/main/User%20Manual%20Images/AssetStudio/08.png)\
-![Filter Type dropdown, hovering Mesh](../raw/main/User%20Manual%20Images/AssetStudio/09.png)
+![Asset list filtered](../raw/main/User%20Manual%20Images/AssetStudio/09.png)
 
 A lot of that is still useless junk to you though, so sort by the ``Container`` field (Click on it, twice so it will put blanks to the bottom) to be able to find the files that are actually properly defined as assets. This container string represents the folder tree in Unity Editor, developers use this to keep their assets organised!\
 ![Container field sorted](../raw/main/User%20Manual%20Images/AssetStudio/10.png)
