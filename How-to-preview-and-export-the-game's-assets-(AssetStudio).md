@@ -6,7 +6,7 @@ In the Assets section, click on one of the zips named ``AssetStudio-Net etc``. T
 ![AssetStudio folder in some random folder](../raw/main/User%20Manual%20Images/AssetStudio/01.png)\
 ![Inside AssetStudio folder](../raw/main/User%20Manual%20Images/AssetStudio/02.png)
 
-Double click on ``AssetStudioGUI.exe`` to open it up. You see two things appear, a cmd window you can leave alone, and the GUI itself.
+Double click on ``AssetStudio.GUI.exe`` to open it up. You see two things appear, a cmd window you can leave alone, and the GUI itself.
 ![AssetStudioGUI and the cmd window](../raw/main/User%20Manual%20Images/AssetStudio/03.png)
 
 Click on ``File`` and ``Load Folder``, then find your game install location, select the ``ATLYSS_Data`` folder and click ``Select Folder`` in the bottom right.\
