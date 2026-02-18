@@ -19,5 +19,8 @@ For comparison, this is my r2Modman profile's BepInEx > plugins folder, this is 
 ---
 ### ContentPacks folder
 A fancier way to install packs is through the ContentPacks folder that Homebrewery comes with. **You do still need to remove the version number.** Depending on where you installed it's either in\
-``ATLYSS\BepInEx\plugins\Catman232-Homebrewery/config/ContentPacks`` (when manually installed) OR ``ATLYSS\BepInEx\config\ContentPacks`` (When installed via mod manager)\
+``ATLYSS\BepInEx\plugins\Catman232-Homebrewery/config/ContentPacks`` (when manually installed)\
+OR\
+``ATLYSS\BepInEx\config\ContentPacks`` (When installed via mod manager)
+
 This folder works the same way for both install methods, it's convenient if you want your plugins folder to be spared from a few hundred content pack folders. It's especially convenient for mod manager users since this lets you load and test a content pack while you are making it, while ensuring it is still set up the right way for when you upload it to Thunderstore, which is by far the biggest issue people have had!
