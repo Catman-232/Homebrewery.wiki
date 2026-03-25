@@ -61,7 +61,7 @@ These four meshes are textured by **legPiece1.png**, **legPiece2.png**, **legPie
 True / False\
 ![textureUpperLegOnly true vs false](../raw/main/User%20Manual%20Images/MakeLegs/06.png)
 
-**_textureFeet **is a boolean (true/false) which sets whether the **armor.png** texture is applied to the feet or not.
+**_textureFeet** is a boolean (true/false) which sets whether the **armor.png** texture is applied to the feet or not.
 ```json
 "_textureFeet": true,
 ```
