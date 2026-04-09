@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.7.13</sup>\
+<sup>This page was up to date as of version 4.7.22</sup>\
 In version 4.1.0, chat commands were added! You can start a message with ``/hb`` followed by a command's alias and parameters if any, if you try to send a message that starts with ``/hb``, it will be grabbed by Homebrewery instead of being sent as a chat message, so don't worry about making spelling mistake as long as you got ``/hb`` at the start!
 
 Below are the commands with reference examples and a bit of technical explanation if I have anything worth mentioning. In the example commands that list the argument names, anything in braces ``{ }`` is mandatory, while anything in brackets ``[ ]`` is optional and will have a default value used if nothing is specified.
@@ -359,3 +359,11 @@ Valid States:
 - ``cape``
 - ``up``
 - ``down``
+
+---
+### reload
+``/hb reload [subcommand, string]``\
+<sub>Example:</sub>\
+``/hb reload force`` (Forces all files to be reloaded even if no changed were detected)\
+<sub>Details:</sub>\
+This command replaces the Ctrl+R hotkey when in-game, since inputting it unintentionally was kind of problematic, meshes and sounds were not guaranteed to actually reassign themselves properly so you could easily end up blanking out a lot of custom meshes. Add a subcommand to make it do what Ctrl+Shift+R does, which reloads all files without checking if they had been updated. The hotkeys still work in the menu scene mind you, since there's no chatbox there to type theses commands in.
