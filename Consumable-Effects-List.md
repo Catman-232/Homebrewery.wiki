@@ -1,4 +1,4 @@
-<sup>This page was up to date as of version 4.7.0</sup>\
+<sup>This page was up to date as of version 4.7.22</sup>\
 [Shortcut back to Consumables "cond1name"](./Properties-that-only-Consumables-have#cond1name)
 ### "removeall" or "clearall" or "clear"
 Ends and removes all other effects immediately, same as if you die.
@@ -179,4 +179,7 @@ Alters your eye state. 0 duration will make it permanent. Does not use Power or 
 Alters your eye state. 0 duration will make it permanent. Does not use Power or Interval.
 
 ### MOUTHOPEN
+Alters your mouth state. 0 duration will make it permanent. Does not use Power or Interval.
+
+### MOUTHCLOSED
 Alters your mouth state. 0 duration will make it permanent. Does not use Power or Interval.
