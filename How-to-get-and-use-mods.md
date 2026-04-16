@@ -1,5 +1,5 @@
 <sup>This page was up to date as of version 4.6.40</sup>\
-This will be a guide on how to get r2Mmdman, install it, and set it up. You should use this method instead of manually installing BepInEx, there is no reason to use the manual installation method unless you are techsmart and have an actual legitimate reason to. If you just want to use mods, the mod manager can do all you need.
+This will be a guide on how to get r2Modman, install it, and set it up. You should use this method instead of manually installing BepInEx, there is no reason to use the manual installation method unless you are techsmart and have an actual legitimate reason to. If you just want to use mods, the mod manager can do all you need.
 
 1. Go to the page for r2modman on Thunderstore: https://thunderstore.io/c/atlyss/p/ebkr/r2modman/
 ![r2modman's page on Thunderstore](../raw/main/User%20Manual%20Images/GetModMan/01.png)\
