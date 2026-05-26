@@ -1,10 +1,11 @@
 <sup>This page was up to date as of version 4.6.40</sup>\
-To do this we can use Asset Studio, you can get it from the most recently active repo for it here:\
-https://github.com/Razviar/assetstudio/releases/latest
+To do this we can use AssetStudioMod, you can get it from the most recently active repo for it here:\
+https://github.com/aelurum/AssetStudio/releases/latest
 
-In the Assets section, click on one of the zips named ``AssetStudio-Net etc``. The ``AssetStudio-net8.0-win.zip `` one will probably be the best one to pick. This zip contains the program itself, not an installer, so put it somewhere you want it to be and extract it.\
+In the Assets section, click on one of the zips named ``AssetStudioModGUI-Net etc``. The ``AssetStudioModGUI_net9_win64.zip`` one will probably be the best one to pick. This zip contains the program itself, not an installer, so put it somewhere you want it to be and extract it.\
 ![AssetStudio folder in some random folder](../raw/main/User%20Manual%20Images/AssetStudio/01.png)\
-![Inside AssetStudio folder](../raw/main/User%20Manual%20Images/AssetStudio/02.png)
+![Inside AssetStudio folder](../raw/main/User%20Manual%20Images/AssetStudio/02.png)\
+Don't worry if the folder name and the files are not the same as shown here, these pics were from a different fork of AssetStudio that doesn't 100% work with the Unity version that Atlyss is now using.
 
 Double click on ``AssetStudio.GUI.exe`` to open it up. You see two things appear, a cmd window you can leave alone, and the GUI itself.
 ![AssetStudioGUI and the cmd window](../raw/main/User%20Manual%20Images/AssetStudio/03.png)
@@ -14,7 +15,7 @@ Click on ``File`` and ``Load Folder``, then find your game install location, sel
 ![Select Folder on ATLYSS_Data](../raw/main/User%20Manual%20Images/AssetStudio/05.png)
 
 You should now see this stuff in the ``Scene Hierarchy`` tab:\
-![Scene Hierachy populated](../raw/main/User%20Manual%20Images/AssetStudio/06.png)
+![Scene Hierarchy populated](../raw/main/User%20Manual%20Images/AssetStudio/06.png)
 
 Don't worry about that, instead click on ``Asset List`` to see the big list of game assets!\
 ![Asset List tab](../raw/main/User%20Manual%20Images/AssetStudio/07.png)\
