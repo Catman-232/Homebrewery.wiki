@@ -20,7 +20,7 @@ Special thanks to Stoingularity for going to the trouble of sorting out the vani
 * [How to make Anything](./How-to-make-Anything)
 
 ## What does this mod even do?
-Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race's parts to every other race**, so you can use skins, eyes, mouths and hairs from the other races. I did try to make the mod copy all the kind of mesh parts but so far only Hair and Tails actually worked, but it is also subject to disjoint jank since the meshes are set at the height to fit the scale of the races they are for. I will try to fix this eventually.
+Homebrewery enables you to **add new parts to character customisation**, and **new items for the purpose of cosmetic gear and custom dye colours**. The mod comes with a selection of parts and items and will probably gain more things over time. The mod also **copies and spreads every race's parts to every other race**, so you can use skins, eyes, mouths, tails, ears, static miscs and hairs from the other races.
 
 HB has a **hotkey to reload existing textures and items, and attempt to import new ones (Ctrl + R)**, so that if you are in the process of making parts/items, you won't need to restart the game. Reloading items was a tricky implementation so I cannot guarantee it will work flawlessly, and new parts will be added to the end of the game's list, so they will likely be in a different place in the list when you next restart the game.
 
