@@ -167,7 +167,7 @@ Special use-case 128x128px texture which is displayed on the legs of the body me
 ---
 ### _robeSkirtRender
 ```json
-"_robeSkirtRender": "robeSkirt",
+"_robeSkirtRender": "",
 ```
 Designates a skirt / robe / gown <ins>ScriptableArmorRender</ins> over the legs, currently there is only one of these in the game, called "robeSkirt". <a name="robeskirt"></a> [Click here to jump to the list of ScriptableArmorRenders.](./Meshes-and-ScriptableArmorRenders#Robeskirts)
 
