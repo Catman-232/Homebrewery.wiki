@@ -75,9 +75,7 @@ These will be made for you when you use prefabs, and meshes you import from else
 
 Bit difficult without any texture in there though huh? Well, you can put an image into the UV Editing viewport for a start.\
 ![image](https://github.com/user-attachments/assets/91d5658f-704d-4405-bb4e-a590c3f177b0)\
-Pro strat, find the "Backfill" folder inside Homebrewery's "Internal" folder. HB uses these to fill in gaps in SkinTextureGroups, which is quite often the case when custom skins are just body and legs. The PNGs here are vanilla textures, though duplicated to cover every field, since the vanilla game reuses many of them across multiple fields. Such as Poon skins generally having the Head texture also used for the Hair, Ear and Tail.\
-![image](https://github.com/user-attachments/assets/590435ad-f738-4456-9a5d-2fef39cc9918)\
-Since I have the Hair models loaded in Blender, I guess I will put in the Poon Hair texture from the backfill folder.\
+So here's one of Poon's skin textures that's used for the hair part...
 ![image](https://github.com/user-attachments/assets/591312ce-8a4e-44a8-ac19-a61292b64976)\
 Wonderful, as you can see, this texture includes their face with the nose, the ears and a tail bit too. I have no idea what the vanilla hairs' UV layout looks like, and I didn't even try to edit it for this simple Mohawk, maybe in the future I will get a proper one for each race.
 
