@@ -263,31 +263,31 @@ Removed in 72025.a4, restored by Homebrewery via AtlyssGLTF thanks to Stoingular
 ![_shield_05_alt00](../raw/main/User%20Manual%20Images/ModelRefs/_shield_05_alt00.png)
 #
 ### _shield_06
-NEEDS A PICTURE.\
+Added in 102025.a1. NEEDS A PICTURE.\
 ![_shield_06](../raw/main/User%20Manual%20Images/ModelRefs/_shield_06.png)
 #
 ### _shield_07
-NEEDS A PICTURE.\
+Added in 102025.a1. NEEDS A PICTURE.\
 ![_shield_07](../raw/main/User%20Manual%20Images/ModelRefs/_shield_07.png)
 #
 ### _shield_08
-NEEDS A PICTURE.\
+Added in 102025.a1. NEEDS A PICTURE.\
 ![_shield_08](../raw/main/User%20Manual%20Images/ModelRefs/_shield_08.png)
 #
 ### _shield_09
-NEEDS A PICTURE.\
+Added in 102025.a1. NEEDS A PICTURE.\
 ![_shield_09](../raw/main/User%20Manual%20Images/ModelRefs/_shield_09.png)
 #
 ### _shield_10
-NEEDS A PICTURE.\
+Added in 102025.a1. NEEDS A PICTURE.\
 ![_shield_10](../raw/main/User%20Manual%20Images/ModelRefs/_shield_10.png)
 #
 ### _shield_11
-NEEDS A PICTURE.\
+Added in 102025.a1. NEEDS A PICTURE.\
 ![_shield_11](../raw/main/User%20Manual%20Images/ModelRefs/_shield_11.png)
 #
 ### _shield_12
-NEEDS A PICTURE.\
+Added in 102025.a1. NEEDS A PICTURE.\
 ![_shield_12](../raw/main/User%20Manual%20Images/ModelRefs/_shield_12.png)
 </details>
 
@@ -314,7 +314,7 @@ Items using this should use `"blendHelmValue": 100`.\
 ![nubCap](../raw/main/User%20Manual%20Images/ModelRefs/nubCap.png)
 #
 ### wizardHat01
-Items using this should use `"blendHelmValue": 44.4`.\s
+Items using this should use `"blendHelmValue": 44.4`.\
 ![wizardHat01](../raw/main/User%20Manual%20Images/ModelRefs/wizardHat01.png)
 #
 ### carbuncleHat
